@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "verified_at": "2026-10-20T04:41:35.081057+00:00",
+  "manifest_sha256": "99fc83e14c3d61416f40f4fcb26340d5a4e7339ae78f0fe9859d47584d8b0e24",
+  "ending_sha256": "1984f14180251b4637baf6a0dc7df45bf634cebc4fee3a4714aea436199b58d8",
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "wall_seconds": 6.8203471668530256,
+    "peak_tree_rss_bytes": 384860160,
+    "cleanup": null,
+    "output": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/feedback-prototype-prepared-20261019/pilot",
+    "config_sha256": "b425da7590e2f0356be7f5f09e2bbaf88a86f153a24fdc96a0fa3639e7d41e8f",
+    "qa": false,
+    "limits": {
+      "window_seconds": 1767.0056631565094,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "worker_result": {
+    "status": "complete",
+    "mode": "timing_only",
+    "real_labeled_fits": 0,
+    "quality_metrics_computed": false,
+    "scientific_training_authorized": false,
+    "real_cache_cases": 8,
+    "load_seconds": 2.1265326659195125,
+    "repetitions": [
+      {
+        "seed": 531,
+        "warmup_steps": 5,
+        "warmup_seconds": 0.09743029088713229,
+        "timed_steps": 100,
+        "timed_seconds": 0.9156703320331872,
+        "maximum_step_seconds": 0.014550874941051006,
+        "mean_step_seconds": 0.00915670332033187,
+        "last_preclip_gradient_norm": 20.86309814453125
+      },
+      {
+        "seed": 532,
+        "warmup_steps": 5,
+        "warmup_seconds": 0.0374250840395689,
+        "timed_steps": 100,
+        "timed_seconds": 0.7004129993729293,
+        "maximum_step_seconds": 0.009161165915429592,
+        "mean_step_seconds": 0.007004129993729294,
+        "last_preclip_gradient_norm": 13.665453910827637
+      },
+      {
+        "seed": 533,
+        "warmup_steps": 5,
+        "warmup_seconds": 0.036736708134412766,
+        "timed_steps": 100,
+        "timed_seconds": 0.7891102933790535,
+        "maximum_step_seconds": 0.023360833059996367,
+        "mean_step_seconds": 0.007891102933790535,
+        "last_preclip_gradient_norm": 16.34978485107422
+      }
+    ],
+    "synthetic_updates": 315,
+    "reload_seconds": 0.038643250009045005,
+    "reload_exact": true,
+    "original_state_unchanged": true,
+    "trainable_parameters": 182596,
+    "frozen_parameters": 4228873,
+    "synthetic_shape": {
+      "video_length": 75,
+      "text_length": 77,
+      "batch_size": 1,
+      "target_spans": 5
+    },
+    "full_study_runtime_estimated": false
+  },
+  "charged_seconds": 11.820347166853026,
+  "owned_exits": [
+    {
+      "role": "supervisor",
+      "pid": 94899,
+      "create_time": 1792471249.873571,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "worker",
+      "pid": 94912,
+      "create_time": 1792471250.444107,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "sleep_guard",
+      "pid": 94911,
+      "create_time": 1792471250.433609,
+      "owned_identity_alive": false
+    }
+  ],
+  "all_frozen_bindings_unchanged": true,
+  "quality_computed": false,
+  "real_labeled_fits": 0,
+  "overnight_continuation_authorization": "you have all night free if you can find valuable stuff to do if not, just use teh 30 min",
+  "next_study_requires_new_frozen_plan_and_ledger": true
+}

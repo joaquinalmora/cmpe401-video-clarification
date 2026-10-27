@@ -1,0 +1,57 @@
+Download 1/24: ready
+Download 2/24: ready
+Download 3/24: ready
+Download 4/24: ready
+Download 5/24: ready
+Download 6/24: ready
+Download 7/24: ready
+Download 8/24: ready
+Download 9/24: ready
+Download 10/24: ready
+Download 11/24: ready
+Download 12/24: ready
+Download 13/24: ready
+Download 14/24: ready
+Download 15/24: ready
+Download 16/24: ready
+Download 17/24: ready
+Download 18/24: ready
+Download 19/24: ready
+Download 20/24: ready
+Download 21/24: ready
+Download 22/24: ready
+Download 23/24: ready
+Download 24/24: ready
+/Users/joaquinalmora/Desktop/CMPE 401/video-clarification/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+Loading CLIP models
+Features 1/24: ready
+Features 2/24: ready
+Features 3/24: ready
+Features 4/24: ready
+Features 5/24: ready
+Features 6/24: ready
+Features 7/24: ready
+Features 8/24: ready
+Features 9/24: ready
+Features 10/24: ready
+Features 11/24: ready
+Features 12/24: ready
+Features 13/24: ready
+Features 14/24: ready
+Features 15/24: ready
+Features 16/24: ready
+Features 17/24: ready
+Features 18/24: ready
+Features 19/24: ready
+Features 20/24: ready
+Features 21/24: ready
+Features 22/24: ready
+Features 23/24: ready
+Features 24/24: ready
+Epoch 1/5: loss=1.4776, dev R@1=0.875
+Epoch 2/5: loss=1.5703, dev R@1=0.875
+Epoch 3/5: loss=1.5305, dev R@1=0.875
+Epoch 4/5: loss=1.4406, dev R@1=1.000
+Epoch 5/5: loss=1.5787, dev R@1=1.000
+Complete. Selected epoch 5; retained best.pt and final.pt in /Users/joaquinalmora/Desktop/CMPE 401/video-clarification/outputs/cpu-adaptation-v1

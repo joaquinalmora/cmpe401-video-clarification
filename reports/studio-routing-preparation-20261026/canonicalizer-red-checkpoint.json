@@ -1,0 +1,22 @@
+{
+  "status": "red_expected_missing_implementation",
+  "scope": "Canonicalizer test-first checkpoint; not production ready",
+  "command": "PYTHONDONTWRITEBYTECODE=1 ../time-series-benchmark/.venv/bin/python -B tests/e2e_studio_media.py --output outputs/studio-media-RED-20261026",
+  "test_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_media.py",
+  "test_sha256": "1fe486d4a00efc5cd01b38dfefe1d4876baf42aee38f0637a7929f1fc9c550c4",
+  "implementation_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/prepare_studio_media.py",
+  "implementation_exists": false,
+  "expected_failure": "Canonicalizer CLI does not exist yet",
+  "failure_log_sha256": "4797afea9fa2efeae78810be3ff7650c5f7a1dd9cdda1fc7e55ad57d4b11d177",
+  "synthetic_only": true,
+  "real_model_calls": 0,
+  "actual_original_media_access": false,
+  "processes_running": false,
+  "unfinished": [
+    "canonicalizer prepare/execute/verify implementation",
+    "owned rendering worker and immutable1800second ledger",
+    "metadata classification and derivative endpoint verification",
+    "remaining negative/lifecycle process checks",
+    "source-bound GREEN readiness receipt"
+  ]
+}

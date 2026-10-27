@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "stage": "media",
+      "controller_and_helper_ended": true
+    },
+    {
+      "stage": "benchmark",
+      "controller_and_helper_ended": true
+    }
+  ],
+  "identity_verified": true
+}

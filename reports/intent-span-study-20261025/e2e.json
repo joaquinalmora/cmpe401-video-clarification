@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "check_count": 16,
+  "checks": [
+    "target-free answer-independent grid repairs known absent intervals",
+    "exact final duration, deterministic deduplication and bank-size bound",
+    "actual synthetic paired listwise training resolves all four pairs",
+    "answer-zeroed invariance and matched initialization/order/parameter counts",
+    "truthful/swapped paired predictions and final checkpoint reload",
+    "target-free model interface and nonzero response-head learning",
+    "actual scoped workers, clean closure and immutable resource ledgers",
+    "cached reconstruction and consumed activation replay refusal",
+    "non-grid final duration is an actual selectable endpoint",
+    "target_input refused without a capacity endpoint",
+    "development refused without a capacity endpoint",
+    "confirmation refused without a capacity endpoint",
+    "wrong_query refused without a capacity endpoint",
+    "missing_pair refused without a capacity endpoint",
+    "uncoverable refused without a capacity endpoint",
+    "changed cached capacity endpoint refused"
+  ],
+  "synthetic_only": true,
+  "real_models_loaded": false,
+  "synthetic_tensor_training": true,
+  "development_scored": false,
+  "confirmation_scored": false
+}

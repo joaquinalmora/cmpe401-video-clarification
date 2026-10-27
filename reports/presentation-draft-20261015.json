@@ -1,0 +1,12 @@
+{
+  "prepared": true,
+  "recorded": false,
+  "narration_words": 339,
+  "target_seconds": 180,
+  "actual_speaking_time_measured": false,
+  "estimated_minutes_at_125_to_145wpm": [
+    2.3379310344827586,
+    2.712
+  ],
+  "no_new_model_or_human_outcomes": true
+}

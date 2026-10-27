@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "sources": 70,
+  "episodes": 140,
+  "plans": 1890,
+  "grid_cells": 243,
+  "episode_policy_rows": 136080,
+  "aggregate_rows": 972,
+  "no_favorable_outcome_gate": true,
+  "owned_processes_ended": 3
+}

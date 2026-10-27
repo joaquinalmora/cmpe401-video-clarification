@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "reviewer": "Astra",
+  "review_type": "independent read-only cached outcome audit",
+  "date": "2026-10-19",
+  "created_at": "2026-10-19T17:36:25.136975+00:00",
+  "checks": [
+    "Every candidate ranking and original-NMS choice reproduced",
+    "All pooled and per-fold method metrics reproduced",
+    "Strongest control, unrounded advancement gate and gains/losses reproduced",
+    "Both exact paired seed44710000-resample intervals reproduced",
+    "Hash-derived four outer/three inner partitions verified",
+    "All104 fitting/heldout memberships verified",
+    "Every inner-OOF alpha selection independently reproduced",
+    "Eight saved outer model configurations/memberships verified",
+    "All22 source hashes and receipt/ledger bindings reconciled"
+  ],
+  "model_fitting_or_inference": false,
+  "feature_npz_loaded": false,
+  "conclusion": "Do not advance this specific reranker; retain original first-answer ranking. Stop branch without grid expansion, deployment refit or follow-up experiment.",
+  "limitations": "Exploratory reused development sources, overlapping fitting sets, selected comparator. Offered-three secondary change is not primary success or evidence of human benefit.",
+  "result_sha256": "9f5aae62c3c47960b6aca99b863f5d4e4c470a8ba5c707a86a275c992ed6eed6",
+  "predictions_sha256": "8594a01a278d78236c9d26eb00256fec729f0902e6a75dc33b2730f14f81ef88"
+}

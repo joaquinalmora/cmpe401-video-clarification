@@ -1,0 +1,31 @@
+{
+  "status": "optimization_incomplete",
+  "synthetic": false,
+  "holdout_labels_opened": false,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "training_control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 102.17790933395736,
+    "peak_tree_rss_bytes": 1195474944,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "8a836a193ae224ecea2d9b63b8c3607cae113f072cd8f100ceb6373ef77ab141",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 1260.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "charged_seconds": 522.1779093339574,
+  "ledger_sha256": "540fd542298ca5bb0b224f441e9049c856547ad0f8b538dee4bda28c05f759df"
+}

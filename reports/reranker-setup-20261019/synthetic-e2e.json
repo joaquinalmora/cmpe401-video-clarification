@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "mode": "synthetic_only",
+  "checks": [
+    "public CLI fit/rank/reload",
+    "query changes top choice",
+    "five geometry plus semantic products",
+    "fractional-overlap pooling and known EOT projection",
+    "source-equal weights",
+    "original NMS/intervals and stable ties",
+    "heldout-reference and heldout-feature mutations cannot change model/scaler",
+    "existing output and source leakage refused",
+    "pilot refuses absent activation",
+    "tiny timing worker retains features and measures conservative projection"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_reranker.py",
+  "test_sha256": "fec41fcc4ad93195da907b373951dd468d01f4c16f9c423607fcb2eb3ad4c58a"
+}

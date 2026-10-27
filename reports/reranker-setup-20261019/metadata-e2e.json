@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "mode": "synthetic_metadata_only",
+  "checks": [
+    "399-source relocated preparation",
+    "invalid NPY bytes never decoded",
+    "numpy/torch/scipy imports blocked",
+    "deterministic 32-source timing sample and nested source folds",
+    "inference-only manifest contains no references/outcomes",
+    "all cache hashes frozen",
+    "no activation or job created",
+    "overwrite and source overlap refused",
+    "fresh activation validation without numerical imports",
+    "expired/wrong cap/scope/manifest/ledger/consumed/source-change activation refused"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_reranker_prepare.py",
+  "test_sha256": "4ed4a5d3f1175126869a77296e43a5059a9604d53fc12129312836945d31dd03"
+}

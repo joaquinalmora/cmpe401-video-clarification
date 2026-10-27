@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "check_count": 6,
+  "checks": [
+    "known high-positive-mass wrong-argmax case and entropy/loss arithmetic",
+    "actual two-checkpoint inference exactly reproduces frozen predictions",
+    "complete16episode/logit denominators, zero updates and unchanged checkpoint states",
+    "actual scoped process, immutable ledger, cached reconstruction",
+    "consumed activation refuses replay preserving receipt",
+    "incomplete/modified diagnostic denominator refused"
+  ],
+  "synthetic_only": true,
+  "pretrained_models_loaded": false
+}

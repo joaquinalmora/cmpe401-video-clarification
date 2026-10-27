@@ -1,0 +1,14 @@
+{
+  "scope": "399 permitted historical development rows only, no old evaluation or human answers",
+  "sources_sha256": {
+    "reports/policy-oracle-v1/dataset.json": "82a1ff2505bd3c9b5d1650a4731008c2a7f800ecc1f0244a3aebfd9ecc368ff6",
+    "reports/policy-followup-v2/dev.json": "e53df3a9bf412b0c14f8714d57d03ce04432991b85a9c46dceb595eef49cefc9"
+  },
+  "rows": 399,
+  "current_three_choice_coverage": 380,
+  "all_raw_proposal_coverage": 386,
+  "raw_proposal_only_rescues": 6,
+  "all_have_ten_raw_proposals": true,
+  "all_have_three_choices": true,
+  "no_model_execution": true
+}

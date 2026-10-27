@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "full70-source/140-intent metadata normalizes in fit order without decoding opaque closed sentinels",
+    "instrumented decoder receives exactly70 selected objects and scanner stops at final selected brace across escaped/nested containers",
+    "actual CLI opens aggregate bytes only after persisting selected-index lock and hashes it again before finalization",
+    "changed or missing selected media fails wholecohort with retained lock and no completed manifest",
+    "duplicate selected keys, reordered identity and truncation refuse without exposing skipped rows",
+    "privileged plan fields, nonTRAIN membership and stale aggregate hash refuse without a reduced cohort",
+    "Confidential paths and unlabelled fixture-to-production overrides refuse before output or evidence access",
+    "real aggregate byte mutation after initial hash is refused by final rehash without a completed manifest",
+    "header/object limits and malformed nested-container structure refuse with positional diagnostics only"
+  ],
+  "check_count": 9,
+  "synthetic_only": true,
+  "real_model_calls": 0
+}

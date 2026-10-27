@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "tests": 62,
+  "exit_code": 0,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
+    "-B",
+    "run.py",
+    "test"
+  ],
+  "seconds": 2.1361817501019686,
+  "bytecode_disabled": true,
+  "numerical_threads": 2,
+  "log_sha256": "cea983245ebbca667bd66c20cfd4d3d7a8e0e46013e14224ea147eb429b8efca"
+}

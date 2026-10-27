@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "copied_source_files": 8,
+  "commands": [
+    {
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/tests/e2e_question_value.py",
+        "--output",
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/outputs/core-QA"
+      ],
+      "returncode": 0,
+      "receipt": {
+        "status": "passed",
+        "check_count": 9,
+        "checks": [
+          "balanced disjoint analytical value and immutable input",
+          "geometry utility differs from identity; zero evidence refuses posterior",
+          "zero information and numerical cost ties skip",
+          "duplicate hypothesis weight splitting preserves temporal decisions",
+          "nine exhaustive rational channel/original geometry oracle fixtures",
+          "unknown target/candidate labels, invalid weights and shown identity refused",
+          "same category, covering action and exact touching-boundary semantics",
+          "nonfinite/ID fields rejected; fresh outputs and lexical Confidential refusal preserve artifacts",
+          "duplicate JSON keys cannot silently replace declared channel or cost assumptions"
+        ],
+        "synthetic_only": true,
+        "real_data_access": false,
+        "real_model_calls": 0,
+        "empirical_performance_claim": false,
+        "command": [
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+          "-B",
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/scripts/explain_question_value.py",
+          "--input",
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/outputs/core-QA/balanced-input.json",
+          "--output",
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/outputs/core-QA/balanced-result.json"
+        ]
+      }
+    },
+    {
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/tests/e2e_question_value_simulator.py",
+        "--output",
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/outputs/simulator-QA"
+      ],
+      "returncode": 0,
+      "receipt": {
+        "status": "passed",
+        "check_count": 5,
+        "checks": [
+          "known matched-channel and temporal-overlap values",
+          "wrong reply assumptions and wrong priors can reverse usefulness",
+          "compatible and conflicting uncovered targets remain distinct",
+          "synthetic truth stays separate from exact target-free method inputs",
+          "repeatable JSON/CSV artifacts and overwrite refusal"
+        ],
+        "synthetic_only": true,
+        "real_data_access": false,
+        "real_model_calls": 0,
+        "empirical_performance_claim": false,
+        "command": [
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+          "-B",
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/scripts/simulate_question_value.py",
+          "--output",
+          "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-portable-20261026/source/outputs/simulator-QA/simulation"
+        ]
+      }
+    }
+  ],
+  "dependencies": "Python3.12 stdlib only; NumPy/SciPy/Torch absent",
+  "real_data_access": false,
+  "real_model_calls": 0,
+  "archive_sha256": "ed471af40ad357765e7fc9daf8c4e5bd42f904db3d792637590ffc12a55f5553",
+  "source_bytes_unchanged": true
+}

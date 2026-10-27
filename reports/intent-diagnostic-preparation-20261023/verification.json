@@ -1,0 +1,24 @@
+{
+  "status": "frozen_ready",
+  "manifest_sha256": "770c8de36930181ad8fd714b56cb5da58784755dac234878f36b4fd9b109b024",
+  "sources": [
+    "ga8XMB5J-7o",
+    "I0DX-dCN9DM",
+    "FbIuv7yPoFc",
+    "c2zLFrMLktI"
+  ],
+  "answer_counts": {
+    "earlier": 2,
+    "overlap": 4,
+    "later": 2
+  },
+  "source_bindings": 67,
+  "input_bindings": 11,
+  "protocol": "video-clarification/docs/intent-train-diagnostic-20261023.md",
+  "process_e2e_checks": 10,
+  "required_regressions": 62,
+  "expired_activation_refused_before_consumption": true,
+  "changed_cap_refused_before_consumption": true,
+  "design_review": "Astra conditional GO; boundary/nested-target/exact-integrity fixes implemented and E2E passed",
+  "no_development_or_confirmation_evaluation": true
+}

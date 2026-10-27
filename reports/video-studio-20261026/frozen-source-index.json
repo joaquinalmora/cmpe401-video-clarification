@@ -1,0 +1,353 @@
+{
+  "scope": "Post-run archival copy of byte-identical executed source; original manifest/activation unchanged. Assets remain separate.",
+  "files": [
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/docs/video-studio-runtime-20261026.md",
+      "archive_path": "frozen-source/docs/video-studio-runtime-20261026.md",
+      "sha256": "2e182827aebac25ac3ad635f6b61d3a4514c5b905806711e0a06af8904689c9e",
+      "bytes": 5679
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/video_studio.py",
+      "archive_path": "frozen-source/scripts/video_studio.py",
+      "sha256": "afafd23271dc6b9d2046c74ed3f1081711e206d5b4c22765ea82473c60cc37ee",
+      "bytes": 3374
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_runtime.py",
+      "archive_path": "frozen-source/src/clarify_video/studio_runtime.py",
+      "sha256": "79d61b8296396b18dd59acfa195ab2b7de0ba33361e0a1d5fe00c451927cf26a",
+      "bytes": 21240
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_server.py",
+      "archive_path": "frozen-source/src/clarify_video/studio_server.py",
+      "sha256": "a4320a78fc83a105931f5092aec0a5de59a28136b0fc3476b9e729744515473b",
+      "bytes": 20927
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_model.py",
+      "archive_path": "frozen-source/src/clarify_video/studio_model.py",
+      "sha256": "e65df1cf7b24b374d22c382ce9d5225317691ed9600cecd743990c79d21132b1",
+      "bytes": 18566
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_session.py",
+      "archive_path": "frozen-source/src/clarify_video/studio_session.py",
+      "sha256": "7f1c3df721c32d3108b4ff154cbc2a84beec9adb2b73b40a810ac8063fa25587",
+      "bytes": 9935
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/feedback_protocol.py",
+      "archive_path": "frozen-source/src/clarify_video/feedback_protocol.py",
+      "sha256": "8a50f5b17da3e8469c468b1d38b3c5d99babcf66adab07c3d6c572765b4f2217",
+      "bytes": 2562
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/metrics.py",
+      "archive_path": "frozen-source/src/clarify_video/metrics.py",
+      "sha256": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1",
+      "bytes": 2110
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/scoped_supervision.py",
+      "archive_path": "frozen-source/src/clarify_video/scoped_supervision.py",
+      "sha256": "afcec4a97e669f78e28d9ce90ab6447304878a5f9f3e686bee3b782638e484f1",
+      "bytes": 15227
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/review.py",
+      "archive_path": "frozen-source/src/clarify_video/review.py",
+      "sha256": "2aa730340d4e86bf0e50da0382c48e22e5ed53babf32ab0b3f4d3e17c68340ff",
+      "bytes": 4676
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/data.py",
+      "archive_path": "frozen-source/src/clarify_video/data.py",
+      "sha256": "d8c06e78f94865b464149cf306dac486a2ebcc5e0a1985fb21b87705f869d5e5",
+      "bytes": 6728
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/__init__.py",
+      "archive_path": "frozen-source/src/clarify_video/__init__.py",
+      "sha256": "a07a4e941901ccdc692d5d247bd0ae4287cc594e1e9465be808e38c22dce89cd",
+      "bytes": 74
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/video_studio_model.py",
+      "archive_path": "frozen-source/scripts/video_studio_model.py",
+      "sha256": "94bac8643dcc0def5afa4b6263444bb29c168404f97995f081981897fe38915c",
+      "bytes": 832
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/video_studio_session.py",
+      "archive_path": "frozen-source/scripts/video_studio_session.py",
+      "sha256": "7c0750b218778e0da4bb6d570d6d2ad25b951e2652742a53dd60a2361e899731",
+      "bytes": 2322
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_video_studio.py",
+      "archive_path": "frozen-source/tests/e2e_video_studio.py",
+      "sha256": "3a887e365e983b59a6422b64637e760893d6d655476ec0497c7639b6cf560132",
+      "bytes": 10202
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_session.py",
+      "archive_path": "frozen-source/tests/e2e_studio_session.py",
+      "sha256": "0f83eb081981f20f96d365642e40dee4e96d7287a4f4fd60b0a4bce51b46c31c",
+      "bytes": 13015
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_model.py",
+      "archive_path": "frozen-source/tests/e2e_studio_model.py",
+      "sha256": "8cea008bdf8457657779d2c6e157b9dd78fd6c461fe199c2a6c49d91ce6256af",
+      "bytes": 7400
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_lifecycle.py",
+      "archive_path": "frozen-source/tests/e2e_studio_lifecycle.py",
+      "sha256": "2fbf36daad8759b12d953f61955762bdbf28b1662ada1952f746d205a05be3ad",
+      "bytes": 7426
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/check_video_studio_browser.py",
+      "archive_path": "frozen-source/scripts/check_video_studio_browser.py",
+      "sha256": "edd07d821335aa1f5aee1e3b8e1dfb87e2f7646250862368421f967b7d8f8588",
+      "bytes": 3911
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_view.mjs",
+      "archive_path": "frozen-source/tests/e2e_studio_view.mjs",
+      "sha256": "047590b0a22051f78e11d56eefb2d5736f8ad5c8a4bac0168d279760faa996e5",
+      "bytes": 3990
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_browser.mjs",
+      "archive_path": "frozen-source/tests/e2e_studio_browser.mjs",
+      "sha256": "e81650116612e43d248cca161cad74fafe423a92c77c06208c2d3e5ff2b33994",
+      "bytes": 6084
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/check_video_studio_pipeline.py",
+      "archive_path": "frozen-source/scripts/check_video_studio_pipeline.py",
+      "sha256": "faf3feeeff703c57378f32f48c073eab114536a29854bd4f9be6b0317dff6916",
+      "bytes": 6557
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_pipeline.py",
+      "archive_path": "frozen-source/tests/e2e_studio_pipeline.py",
+      "sha256": "b0aaad47c46914f8ae9570b616fe597286b8e13c7f3a263ac1c9f7ef71e740b2",
+      "bytes": 1899
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements-studio-control.lock.txt",
+      "archive_path": "frozen-source/requirements-studio-control.lock.txt",
+      "sha256": "f23eb6df968e5576e8f7880b45aaa9b9a29fefcb8e5ce1a832b3e99217755a37",
+      "bytes": 188
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/__init__.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/config.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/config.py",
+      "sha256": "90abc744b15f48c4c30da660156774077b3dbe8995f6fdbbae3c1cce68672dad",
+      "bytes": 13676
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/inference.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/inference.py",
+      "sha256": "31a99a2af7e6dd0c75b289dee03e53765639cb1deef98788beb4dd3ab176bfe8",
+      "bytes": 10971
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/matcher.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/matcher.py",
+      "sha256": "966ef0a7fe8060db4c836b08dfef0d09308558bc35642a45daeb81cd411ce7e4",
+      "bytes": 5534
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/misc.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/misc.py",
+      "sha256": "dcb02d459d0db988f7bec7f2ef11320274456688ef19725b6e1aab68bd2ad8eb",
+      "bytes": 499
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/model.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/model.py",
+      "sha256": "44d8d53b4af42f0fcf2f2abdba86eb8029981c02b781510938195c9b128309bf",
+      "bytes": 22455
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/position_encoding.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/position_encoding.py",
+      "sha256": "73b08a01db79c44dacd6859514d504b943a76a3d3ac3067a1505ee41034ffa6d",
+      "bytes": 4293
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/postprocessing_moment_detr.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/postprocessing_moment_detr.py",
+      "sha256": "6202a2da1f2628175d82bc6322f95f6d733135b44a3eea3eb89d1eac69dda3b5",
+      "bytes": 3816
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/span_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/span_utils.py",
+      "sha256": "82ec89bdaca05cfb6382551597c3c60d2b79733e7e721b69eacb2cd02c6e001c",
+      "bytes": 3860
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/start_end_dataset.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/start_end_dataset.py",
+      "sha256": "072104a95e48f633fccc5b1b507f6a33272c66a66a46b875105a718237a6645a",
+      "bytes": 10921
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/text_encoder.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/text_encoder.py",
+      "sha256": "d3154e03fddb35397044af07c1e0eadab48757528bbf5a6959f7bf4ae6a66420",
+      "bytes": 1778
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/train.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/train.py",
+      "sha256": "60e8c13babf8cc73350d8a84cf319d67d8cdea6b39fbd9d268e0b721ef84688e",
+      "bytes": 10530
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/transformer.py",
+      "archive_path": "frozen-source/vendor/moment_detr/moment_detr/transformer.py",
+      "sha256": "ff5c08e7abfafae8845f925d4aa5fee3304a234810e5d528271fd9fef0a687cb",
+      "bytes": 20047
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/__init__.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/clip/__init__.py",
+      "sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+      "bytes": 20
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/clip.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/clip/clip.py",
+      "sha256": "479207dfc7562501ff231f98ca90b0e61569e5f7d5b985a0046e0d746ccc542a",
+      "bytes": 7351
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/model.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/clip/model.py",
+      "sha256": "e8e189318c30073ee3ed96cff5a606691738d10d529a7bef1b943f62f0030c41",
+      "bytes": 17291
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/simple_tokenizer.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/clip/simple_tokenizer.py",
+      "sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+      "bytes": 4632
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/data_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/data_utils.py",
+      "sha256": "c94810c048888af95496b56878adf93e600fb631d5aa7d319d7e5ce3404b7fb6",
+      "bytes": 6112
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/model_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/model_utils.py",
+      "sha256": "c54c34bad7dc2a7a6633116a86da61ef92979d906e2cfacdba139a5b8e020e51",
+      "bytes": 1012
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/run.py",
+      "archive_path": "frozen-source/vendor/moment_detr/run_on_video/run.py",
+      "sha256": "5915c3c344b4cd7a3f1f3a0da26b251b02b3357d24bc66b5ac091943aec25e1e",
+      "bytes": 5799
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/standalone_eval/eval.py",
+      "archive_path": "frozen-source/vendor/moment_detr/standalone_eval/eval.py",
+      "sha256": "679e43d8f83ca08a682dbe2e4e3f4629ddc2e6911981bcd0c0e54cf1c0cfabca",
+      "bytes": 15107
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/standalone_eval/utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/standalone_eval/utils.py",
+      "sha256": "7cb2f9733ffb3fe22d0b4044ef7ba82679b85972a3e7e0ac88b3eee44904d637",
+      "bytes": 8354
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/basic_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/utils/basic_utils.py",
+      "sha256": "ecf08301d11dadcf6e9e81a2719e3408b456b8f9cc022ba0d3d767e287c79e92",
+      "bytes": 7068
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/model_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/utils/model_utils.py",
+      "sha256": "af0a7a355e768da123b777425ff81b54b0899987fa2bbc2ccb2834aa1edc8cee",
+      "bytes": 583
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/temporal_nms.py",
+      "archive_path": "frozen-source/vendor/moment_detr/utils/temporal_nms.py",
+      "sha256": "5793a161f99692cd4ede98634da153eb532b9dad4b261facd75b9b9566da7b59",
+      "bytes": 2922
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/tensor_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/utils/tensor_utils.py",
+      "sha256": "66b4dda8e67ff2bcf36b324566958f5fea88273d2c44549269f01ac52ad342d1",
+      "bytes": 4516
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/windows_utils.py",
+      "archive_path": "frozen-source/vendor/moment_detr/utils/windows_utils.py",
+      "sha256": "44223a026968951494687c52dd2ac97ec03805d34750436cd375ee17fc0bea69",
+      "bytes": 1945
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements.lock.txt",
+      "archive_path": "frozen-source/requirements.lock.txt",
+      "sha256": "33ac080138c25d1a7135fae638a7c8fa480e5f1b8b806feae1d1020f22c3b69e",
+      "bytes": 466
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/index.html",
+      "archive_path": "frozen-source/web/studio/index.html",
+      "sha256": "18943804aab6e7f4d098e19a8f9216974c66b31ed0494a950a7f0f9a3eed6432",
+      "bytes": 7099
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/studio.css",
+      "archive_path": "frozen-source/web/studio/studio.css",
+      "sha256": "33499fa879f33ae2ea1db6ab3b77c6c592b3d8895b85d8c5d7122b5f3114bff1",
+      "bytes": 12709
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/tokens.css",
+      "archive_path": "frozen-source/web/studio/tokens.css",
+      "sha256": "a2c8b73539dde091c6eed028486eb58c81ca45d6c8d98eb9fbe7b56151a16b57",
+      "bytes": 2019
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/README.md",
+      "archive_path": "frozen-source/web/studio/README.md",
+      "sha256": "40440da91d4cff82e5098ec55982afa95594c187302004f70c0d7de1591d97de",
+      "bytes": 3988
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/app.mjs",
+      "archive_path": "frozen-source/web/studio/app.mjs",
+      "sha256": "63c161b3e08dac6aa043b4a952f770a777f292022a5f320275d1c6830fe2c422",
+      "bytes": 11787
+    },
+    {
+      "original_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/web/studio/base.css",
+      "archive_path": "frozen-source/web/studio/base.css",
+      "sha256": "a8815e4bd1e8aba26de27d5530d32a5939cd0e005c2aaf133e27e77bd6b9f879",
+      "bytes": 2329
+    }
+  ]
+}

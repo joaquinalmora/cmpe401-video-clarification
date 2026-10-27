@@ -1,0 +1,33 @@
+{
+  "status": "passed_complete_negative",
+  "reviewer": "Astra oracle intent_design",
+  "scope": "Independent cached scientific reconstruction; no tensor recreation or model forwards",
+  "source_bindings_checked": 67,
+  "input_bindings_checked": 139,
+  "output_bindings_checked": 110,
+  "selected_checkpoint_hashes_checked": 12,
+  "epoch_artifacts_checked": 78,
+  "selected_intervals_recomputed": 11856,
+  "update_receipts_checked": 13536,
+  "checks": [
+    "exact seeded episode permutations and paired order equality",
+    "paired initialization-hash consistency",
+    "independent raw/filtered epoch selection and output equality",
+    "stored post-reload output equality",
+    "pooled metrics and strongest comparator",
+    "all four failed gate conditions",
+    "harm counts and source bootstrap seed557/10000",
+    "activation/protocol bindings, ledger arithmetic, clean idle completion"
+  ],
+  "recommendation": "Stop this learned extension. No additional fits, grid, pool expansion, primary substitution or confirmation evaluation. Report the valid negative result.",
+  "limitations": [
+    "38 development source clusters after checkpoint selection; not228 independent observations",
+    "equal clean/swapped hit counts do not prove complete answer insensitivity",
+    "gradient/frozen-base claims are execution receipts corroborated by source and hashes; reviewer did not recreate tensors or forwards"
+  ],
+  "evidence_sha256": {
+    "outputs/intent-learning-main-20261023/experiment/result.json": "a2a9d3e03c217fcadb855bab5656746e7a7238d105b92a7fabf81da9846fce3a",
+    "outputs/intent-learning-main-20261023/ending.json": "e73c7afde5378f8c5c7296627edb24cf8e80a696804450f3e63880df3df5ba39",
+    "outputs/intent-learning-main-20261023/manifest.json": "b5cc36f3a3998adb2778f96180b4d31970949a278bff806214e1ff1627df0788"
+  }
+}

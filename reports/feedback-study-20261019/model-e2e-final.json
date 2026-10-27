@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "mode": "tiny_synthetic_only",
+  "checks": [
+    "actual tiny-model paired scientific CLI",
+    "source-disjoint fitting/development",
+    "changed development references leave training states identical",
+    "matched trainable parameter counts and nonzero adapter gradients",
+    "original and unsure preservation",
+    "same-feedback controls on identical cases",
+    "save/reload equality",
+    "overwrite and absent activation refusal"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_feedback_study.py"
+}

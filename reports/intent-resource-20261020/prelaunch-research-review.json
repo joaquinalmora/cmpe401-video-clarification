@@ -1,0 +1,23 @@
+{
+  "status": "GO_final_checks_satisfied",
+  "reviewer": "/root/video_next_research",
+  "model": "gpt-6-astra",
+  "scope": "eight_source_resource_only",
+  "manifest_sha256": "be8d19b496820a30e40b53502db5669b5de997fa073eabbd6574eb9b5ea21e17",
+  "reviewed_controls": [
+    "fixed first4train/4dev",
+    "no privileged labels or confirmation scoring",
+    "cold isolated media/features",
+    "one initialization",
+    "unchanged original prediction math",
+    "CPU2/limited decoder threads",
+    "600s with60QA/510worker/30report",
+    "per-source/payload/disk/memory stops",
+    "owned cleanup and committed partials",
+    "runtime and prelaunch stop refusal"
+  ],
+  "requested_decode_test_source_binding_present": true,
+  "final_process_e2e_sha256": "735697a2d6b3d3acc8394ddb56541049b12d0a662ac57fafb5ae21814bbc606b",
+  "decode_e2e_sha256": "f5e7e3fd28d0c702200aece8954db5ec5ca9349257116a186c5b998f0bfc0372",
+  "no_further_execution_after_resource_report": true
+}

@@ -1,0 +1,30 @@
+{
+  "status": "verified_local_review_candidate",
+  "source": "docs/presentation/studio-routing-20261027.tex",
+  "source_sha256": "4318202703a2908f6e9d0a8ac55e734e5eb3fcf760ea185856005cbc6854a42b",
+  "pdf_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/output/pdf/studio-routing-presentation-20261027.pdf",
+  "pdf_sha256": "1208d6a18ebfb3297f861569d20e6d1d2d08fd4a194cd5bd583c4aa5dff5a6c7",
+  "pages": 6,
+  "layout": "16:9 recording slides",
+  "references_resolved": true,
+  "warnings": [],
+  "all_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "render_sha256": {
+    "page-1.png": "e3fac908b6869a0e806d6af844cad5716ab90731fa700e558fd4e0dd18b2e9e9",
+    "page-2.png": "59965b12901e710bbda13a9412c31637b1c9eba26a916edcf6e4e510475ecf43",
+    "page-3.png": "a9e796a763937e9e7ae6770d691c7462321470f258a28c8fa4a9b11edfba7054",
+    "page-4.png": "71705a0db3e3a5db95faca5c96bc0be9a51c9e3448f11d719ba851d394405109",
+    "page-5.png": "4a9579aea549cbc6109500d9609fe11d3a1807d99728e2ae7e1d8a349b045547",
+    "page-6.png": "72a2fa295cc377291bca49f707f64322aecccf9aa390d8bdeeb5ac5ab4203a2f"
+  },
+  "benchmark_result": "43/83/83/79 hits of140; conditional141 logical calls versus filter140/always280; reusedTRAIN/simulated replies",
+  "actual_spoken_delivery_measured": false,
+  "publication_or_submission": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    "actual evidence and recorded labels",
+    "timeline geometry represents actual completed regions",
+    "real embedded video duration matches its record",
+    "shown and revised intervals seek and play",
+    "interval playback stops at the recorded end",
+    "download preserves exact replay bytes",
+    "desktop and phone layouts fit without hidden horizontal content",
+    "keyboard focus is visible and disclosures are accessible",
+    "no external requests, browser errors or storage access"
+  ],
+  "browserErrors": [],
+  "externalRequests": [],
+  "storageAccesses": [],
+  "screenshots": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/portfolio-browser-terminal-20261027/browser/desktop.png",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/portfolio-browser-terminal-20261027/browser/phone.png",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/portfolio-browser-terminal-20261027/browser/small-phone.png"
+  ],
+  "realModelCalls": 0,
+  "traceSha256": "6c172934a5931816a2e719e585937566aebb9646011b1ad12bd455bfeeee6e75",
+  "browserCloseCompleted": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "tests": 62,
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "run.py",
+    "test"
+  ],
+  "exit_code": 0,
+  "test_runner_seconds": 0.52,
+  "bytecode_writes": false,
+  "numerical_threads": 2,
+  "checked_at": "2026-10-26T18:32:41.308953+00:00",
+  "new_sources": {
+    "scripts/run_question_value_audit.py": "120ce1327de489a28c625b67eb5b18ef59523eab03ecc0f4c2c70d8dfde6c8f8",
+    "src/clarify_video/question_value_audit.py": "b2fa02240564a561c002aaaddc7876c400cb8e8b347cc8b2b9e0d2c3be0a2100",
+    "tests/e2e_question_value_audit.py": "6345ac40dad7fc7c46a81d8859476d88fa36365e1438d69fd6afc53e1e911b89"
+  }
+}

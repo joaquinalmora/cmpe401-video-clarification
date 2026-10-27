@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "source": "docs/paper/selective-clarification-20261023-diagnostic.tex",
+  "source_sha256": "acbbb2182761b83fe7ad61144ca920f56d6a714375ce206b8e10d1e86473dbd9",
+  "pdf": "output/pdf/selective-clarification-review-20261023-diagnostic.pdf",
+  "pdf_sha256": "1b1c446934f462c59c60a79a2b8c07604e9fff0d2b4b3c0628fba2f80dc7bd73",
+  "pages": 6,
+  "double_column": true,
+  "font_points": 10,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "change": "Completed TRAIN-only diagnosis adds partial1/4pair capacity, no held-out improvement; prior negative learning result and all historical papers preserved.",
+  "historical_versions_preserved": true
+}

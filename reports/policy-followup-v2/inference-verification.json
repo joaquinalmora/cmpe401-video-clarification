@@ -1,0 +1,16 @@
+{
+  "status": "matches_frozen_evaluation",
+  "qid": 4284,
+  "input_fields": [
+    "candidates",
+    "duration",
+    "checkpoint_sha256"
+  ],
+  "reference_annotations_supplied": false,
+  "expected_ask": true,
+  "observed_ask": true,
+  "probability": 0.8164530237486116,
+  "model_sha256": "9cbb7c093a8deb98bb3586c5955405c3c1cb645f9b82b2cf3f77b990ae506a92",
+  "input_sha256": "ddce84051458d288dc8360b9a0d091f13ba2ff41940ca8653ef0defc895d572e",
+  "command": ".venv/bin/python run.py decide-policy --prediction outputs/policy-followup-v2/reference-free-inference-input.json --model outputs/policy-followup-v2/policy.json"
+}

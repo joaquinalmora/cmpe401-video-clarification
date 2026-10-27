@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "sources": 70,
+  "episodes": 140,
+  "plans": 1890,
+  "grid_cells": 243,
+  "episode_policy_rows": 136080,
+  "aggregate_rows": 972,
+  "model_calls": 0,
+  "fits": 0,
+  "no_favorable_outcome_gate": true,
+  "source_ask_denominator": 70,
+  "intent_utility_denominator": 140,
+  "no_setting_selected": true,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "interpretation": "Fixed fitting-cohort descriptive assumed-channel audit; not calibrated probabilities, held-out performance or user behavior.",
+  "labels_before_lock_refused": true,
+  "episode_policy_sha256": "6e0ea28b958aa985754e46b9d12ae857921fa8a5074168f09e4c33756b64bb57",
+  "aggregate_grid_sha256": "55f24d66efa5c04c54fa801110cb272ca52f9382a8be00423c04e1c0b89af20a"
+}

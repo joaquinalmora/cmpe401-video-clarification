@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "checks": [
+    "tamper-controls.json",
+    "tamper-crop/result.json",
+    "tamper-predictions.json",
+    "tamper-original-job.json",
+    "tamper-crop-job.json",
+    "tamper-original/config.json",
+    "tamper-manifest.json",
+    "tamper-ledger/plan.json",
+    "tamper-ledger/state.json",
+    "tamper-activation-consumed.json",
+    "target-field",
+    "confirmation",
+    "wrong-source",
+    "complete",
+    "missing_media",
+    "support_failure",
+    "ceiling",
+    "no_episodes",
+    "failure",
+    "crop_failure",
+    "hard_exit",
+    "source_timeout",
+    "monitor_failure"
+  ],
+  "mode": "synthetic_processes_only",
+  "real_data_scored": false,
+  "output": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-audit-qa-reviewed-20261023",
+  "source_sha256": {
+    "scripts/run_intent_audit.py": "10488b920bd5fb1474b36c257d185b43fdab6b8611b6edbdbecc5227b3d7e1f3",
+    "tests/e2e_intent_audit.py": "0768238fe99a7b74c5d160605cb18c795353f323f27f65e09e9623d5d82df08b",
+    "docs/intent-audit-execution-20261023.md": "8a958c80f49ee446d02eb8923a3f6240d547448cc1926dc91ded0d6b2baf8106"
+  },
+  "source_freeze": "outputs/intent-audit-freeze-reviewed-20261023/freeze.json",
+  "source_freeze_sha256": "6851e3ddea69a4f29dd1cced3f7c53a9d3bf2aa5e37e12738ae714da8a11e4af",
+  "required_regression_tests": 62,
+  "regression_log_sha256": "62791fd60b54ad0f91d5a4d74fad36d8141857aa7bba6bdc8128e75b335d9eae",
+  "preflight_checks": 17,
+  "metadata_regression_checks": 22,
+  "tiny_tensor_integration": "passed: reports/intent-audit-tensor-integration-20261023.json",
+  "process_tree_supervision": "unavailable_in_current_sandbox",
+  "supervision_receipt": {
+    "status": "unavailable",
+    "reason": "[Errno 1] Operation not permitted (originated from sysctl() malloc 1/3)",
+    "source_sha256": {
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/run_intent_audit.py": "10488b920bd5fb1474b36c257d185b43fdab6b8611b6edbdbecc5227b3d7e1f3",
+      "/Users/joaquinalmora/code/ubc/cmpe401/research_stage.py": "d5c642ca51cc6ad29ca09c0ee933ff92f47f8f61a09d7eed1372f94f37fe4f24",
+      "/Users/joaquinalmora/code/ubc/cmpe401/time-series-benchmark/scripts/run_forda_study_queue.py": "fbdd7f4a19a81680d41b40657d5981b33767d2c7308e4fc179c0ef25239ced5c"
+    },
+    "workers_launched": false,
+    "real_models_loaded": false
+  },
+  "supervisor_exception_cleanup_guard": "creation-time-verified group cleanup; direct-child injected-monitor-failure regression passed",
+  "real_predictions_generated": false,
+  "real_quality_scored": false,
+  "fitting_activated": false,
+  "confirmation_outcomes_closed": true,
+  "limitations": [
+    "Direct-child synthetic tests do not establish production descendant cleanup or sampled process-tree memory enforcement.",
+    "Current-capable-runtime non-model supervision acceptance and new laptop window/runtime budget are required."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checks": [
+    "fresh real metadata preparation",
+    "frozen197 TRAIN/development rows and400-source plan",
+    "immutable2400s cap/600s debit/45s reserve/CPU2/3GB",
+    "launcher provenance retained",
+    "prepare-only never activates or launches",
+    "existing output refused"
+  ],
+  "real_models_loaded": false,
+  "network_used": false,
+  "command": "/Users/joaquinalmora/code/ubc/cmpe401/time-series-benchmark/.venv/bin/python -B /Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/launch_intent_audit.py --prepare-only --output /Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-terminal-launch-e2e-20261023/prepared",
+  "required_regression_tests": 62,
+  "regression_log_sha256": "19a3412986c716f4145e236d9da70cda0d544f021d81f39f8f63fcb832af332f",
+  "launcher_source_sha256": "8173d9a44ae880f87083725957e0a754e7db86c1421d0942887c1121a72ccd5e",
+  "core_source_freeze_sha256": "0fd1baa1e916f80ed3e22031d2100c49470a2a08ee78edd94a7ae45b0fe7c906",
+  "core_source_freeze_unchanged": true,
+  "terminal_network_receipt": {
+    "status": "passed",
+    "http_status": 200,
+    "content_length": "15011513",
+    "method": "HEAD",
+    "response_body_read": false,
+    "seconds": 0.6887802078854293,
+    "real_models_loaded": false,
+    "activation_consumed": false
+  },
+  "agent_worker_refusal": {
+    "status": "blocked_before_activation",
+    "run_dir": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-terminal-launch-worker-probe-20261023",
+    "activation_consumed": false,
+    "worker_launch_recorded": false,
+    "error_type": "RuntimeError",
+    "reason": "Media network unavailable before activation; no worker launched",
+    "automatic_retry": false,
+    "fitting_activated": false,
+    "confirmation_outcomes_closed": true
+  },
+  "current_execution_route": "Normal network-enabled Terminal; one-command fresh launcher. No budget permission missing today."
+}

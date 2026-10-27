@@ -1,0 +1,38 @@
+{
+  "status": "verified",
+  "run_outcome": "complete",
+  "mode": "synthetic",
+  "archived_sources": 24,
+  "archive_index_present": false,
+  "verified_assets": 0,
+  "working_tree_drift_count": 1,
+  "working_tree_drift": [
+    {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_browser.mjs",
+      "status": "changed",
+      "current_sha256": "2142ad09508f509434dc8629e56bdaa8c78c0bff9f2c56f913b52ff8d09ce114",
+      "frozen_sha256": "e81650116612e43d248cca161cad74fafe423a92c77c06208c2d3e5ff2b33994"
+    }
+  ],
+  "working_tree_used_for_historical_validation": false,
+  "source_validation": "Archived source only; excluded pinned assets checked at recorded paths.",
+  "ledger_status": "idle",
+  "charged_seconds": 300.5086037502624,
+  "controls": 3,
+  "trace_versions": 5,
+  "sealed_receipts": 4,
+  "owned_processes_ended": 8,
+  "latest_session_status": {
+    "2406a206ce824da79c622edcbe0c8607": "complete",
+    "707bd564d1874696adba6bec08c96949": "unresolved"
+  },
+  "unresolved_sessions": 1,
+  "operational_completion_is_quality_success": false,
+  "snapshot_module_origins": {
+    "metrics": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-browser-terminal-check-20261026/postcheck/frozen-source/src/clarify_video/metrics.py",
+    "feedback_protocol": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-browser-terminal-check-20261026/postcheck/frozen-source/src/clarify_video/feedback_protocol.py",
+    "studio_session": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-browser-terminal-check-20261026/postcheck/frozen-source/src/clarify_video/studio_session.py"
+  },
+  "quality_scoring": false,
+  "participant_storage_access": false
+}

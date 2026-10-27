@@ -1,0 +1,237 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[margin=0.75in,columnsep=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times,amsmath,booktabs,graphicx,microtype,xcolor,fancyhdr,balance}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Selective Clarification for Temporal Video Search},pdfauthor={CMPE 401 review draft},pdfsubject={Local review draft; simulated outcomes and negative replication}}
+\raggedbottom
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{11pt}
+\setlength{\intextsep}{10pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize CMPE 401 review draft | 26 October 2026 | internal assessment}
+\fancyfoot[R]{\footnotesize\thepage}
+\title{Selective Clarification for Temporal Video Search:\\A Modest-Compute Study of Opportunity, Cost, and Replication}
+\author{CMPE 401 | Local review draft}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+\begin{abstract}
+Temporal video search can miss the intended event even when a useful alternative is available. We study whether compact learned components can decide when to ask one grounded clarification question and use its answer. A local CPU pipeline combines frozen CLIP features, a released Moment-DETR localizer and small trained policies or adapters. In a frozen 100-source policy evaluation, ideal simulated answers increased matches from 83 to 93 with 26 questions. A fixed score-gap rule achieved 96 matches with 45 questions and higher utility; learned-policy superiority was not established. A CLIP-guided candidate heuristic gained four matches in a 128-source pilot but lost one net match in unchanged-method replication. Localizer adaptation was mixed; later reranking and learned feedback failed to beat their controls. An intended-occurrence study established informative directional support, yet raw learned feedback reached only 30.7\% against 63.2\% for simple filtering. TRAIN-only mechanism studies identified missing proposal coverage and demonstrated four-source fitting capacity. After numerical certification on 70 fitting sources, a locked 24-source internal assessment obtained only 3/48 learned hits against 30/48 for frozen crop re-localization and failed advancement. These findings support reproducible feasibility, explicit information boundaries and strong baseline selection. The tested frozen representation remains uncompetitive on this internal assessment. No state-of-the-art localization or actual human-benefit claim follows.
+\end{abstract}
+
+\section{Introduction}
+Temporal video search maps a natural-language request to a start and end time. A single returned interval is convenient when it is correct. When the first result misses, presenting alternatives may help a searcher recover the intended event. Asking too often creates unnecessary work, and a question cannot recover an event absent from every offered choice.
+
+Our question is narrower than whether a query is linguistically ambiguous: \emph{can a lightweight policy identify when offering retrieved alternatives is worth the additional interaction?} Clear requests can produce model errors, and several plausible intervals do not prove ambiguity. We distinguish first-result correctness, candidate availability, selective asking, and realized human benefit. An improvement at one level does not establish an improvement at the others.
+
+The implementation supports short videos, one query and one grounded choice. Frozen features permit local CPU work; small adapters and policies demonstrate training. Explicit simple comparators, source-group manifests and bounded execution keep positive and negative outcomes inspectable.
+
+The contribution is an empirical reproducibility study. Ideal-answer selective asking improves over direct retrieval, but a simpler comparator wins. Retained negative replications and mechanism studies constrain the claim rather than motivating another seed.
+
+\section{Related Work}
+QVHighlights provides natural-language moment retrieval and highlight annotations. Moment-DETR predicts temporal windows with an encoder-decoder architecture~\cite{lei2021}. We use its released CLIP-only raw-video path, not a reproduction of the full published benchmark. Our small samples and local pipeline differ from benchmark training and evaluation.
+
+CLIP learns aligned image/text representations from paired supervision~\cite{radford2021}. We retain a frozen ViT-B/32 encoder to avoid training visual representations from scratch. The localizer consumes cached frame and token features. The candidate experiment projects the cached end-of-text representation into the aligned embedding space before comparing it with frames; token features alone are not treated as joint-space embeddings.
+
+Clarification research separates asking a question from selecting a useful question. Qulac studies clarifying questions in conversational information seeking~\cite{aliannejadi2019}, while passage-backed mixed-initiative retrieval grounds question selection in retrieved evidence~\cite{mass2022}. These motivate explicit question cost and the distinction between oracle opportunity and actual usefulness.
+
+Interactive video retrieval is established prior work. Ma and Ngo use reinforcement learning for interactive video-corpus moment retrieval~\cite{ma2022}. FuzzySeek explores multimodal refinement of imprecise video queries~\cite{mishra2026}. Our scope is smaller: within-video clarification with compact policies or adapters, modest compute, and an ideal-versus-observed evidence boundary. Distinct algorithmic novelty is not established. Relevance-feedback temporal grounding also studies whether relevant content exists~\cite{dong2024}; our unrepairable category means no offered interval reaches the annotated IoU threshold; it does not establish that relevant content is absent from the video.
+
+\section{Methods}
+\subsection{Data and source separation}
+QVHighlights annotations are pinned to revision \texttt{b7e553ac3b0c}. Media come from the community mirror \texttt{ayushsdev/qvhighlights-videos}, revision \texttt{085b603a6b9f}. Full revision identifiers remain in repository provenance. Hash and duration checks establish local integrity, not independent authentication against the original archive.
+
+Each new partition groups by original source video, including derived clips and queries. Deterministic manifests precede inference and exclude previously planned sources, including failed downloads. Official validation is excluded from policy and candidate experiments. These controls prevent leakage between our own new partitions; they cannot remove exposure during upstream training or checkpoint selection.
+
+Baseline evaluation uses 30 official-validation sources; adaptation uses 16 training/eight development sources. Automatic policy fitting retains 199 training/50 development sources after one failed download. Follow-up threshold selection uses 150 new sources before a separate 100-source policy evaluation. Candidate pilot/replication each use 128 further source groups. Manifests retain exclusions and failures without replacement.
+
+\subsection{Localization and interaction}
+The released CLIP-only Moment-DETR checkpoint has 4,228,873 parameters. The raw-video path samples one frame every two seconds and supports approximately 150 seconds per clip. CLIP remains frozen. Candidates are processed by descending localizer score; a window is suppressed if its temporal intersection-over-union (IoU) with a retained choice is at least 0.7. At most three remain, preserving the first result.
+
+The prompt is fixed: \emph{Which of these moments matches the event you are looking for?} Previews and full intervals support inspection; there is no trained question generator. References and future user answers never enter policy inference or the public question payload. Figure~\ref{fig:pipeline} separates inference from supervision.
+
+\begin{figure}[t]
+\centering
+\fbox{\parbox{0.92\columnwidth}{\centering\small
+Video + natural-language request\\[2pt]
+$\downarrow$\\[2pt]
+Frozen CLIP + temporal localizer\\[2pt]
+$\downarrow$\\[2pt]
+Up to three retrieved intervals\\[2pt]
+$\downarrow$\\[2pt]
+Prediction-only features + ask/skip policy\\[2pt]
+$\downarrow$\\[2pt]
+First result \quad or \quad one choice question}}
+\caption{Initial selective-asking pipeline. Training references remain outside inference; later categorical-feedback models additionally consume the reply to a fixed shown interval.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Metrics and ideal-answer simulation}
+Temporal IoU is intersection duration divided by union duration. In the initial all-reference studies, each prediction is compared with its best-overlapping reference. Intended-occurrence and mechanism episodes instead use their single preselected target. A threshold match has IoU at least 0.5. First-choice recall counts matching first predictions. Candidate coverage counts queries with a match anywhere in the offered set; it assumes access to the best choice and is not an answer-selection or human-benefit metric.
+
+Cases are \emph{first correct}, \emph{repairable} (first misses, an alternative matches), or \emph{unrepairable} (no offered match). Only repairable cases receive a positive policy label. An ideal simulated answer preserves successes and selects a matching alternative whenever available. It has no misunderstanding, abstention, harmful switching or variable effort. Utility is
+\begin{equation}
+ U=\frac{H-0.05Q}{N},
+\end{equation}
+where $H$ is matches, $Q$ questions and $N$ completed cases. The penalty is an engineering preference, not measured human cost. Match and question counts accompany utility. Raw-ranked top-three localization diagnostics use the first three model predictions before suppression; retained-choice coverage in policy and candidate experiments uses the offered/NMS set. These are distinct metrics.
+
+\subsection{Training and selection}
+Localizer adaptation uses frozen cached features, 16 training clips, batch one, AdamW at $10^{-5}$ and five epochs. The upstream localization, matching, classification, saliency and auxiliary losses remain. Eight development clips select the checkpoint. A later frozen original-versus-adapted comparison uses 30 new project-validation source groups, with no retuning from its outcomes.
+
+The ask/skip model is class-weighted logistic regression on eight standardized prediction-only score, gap, width, overlap and choice-count features, plus an intercept. Training statistics freeze before inference. Zero-initialized full-batch descent uses 1,000 steps, learning rate 0.05 and L2 coefficient 0.01. Sigmoid scores are not assumed calibrated.
+
+Development chooses thresholds on a fixed grid, with ties favoring fewer questions. Comparators include direct, always ask, fixed gap 0.08 and tuned gap. Follow-up coefficients/scaler/localizer stay fixed; only thresholds use the new 150-source development cohort. Paired source bootstrap intervals (2,000 resamples, seed 405) describe ideal-answer source sampling, not human-response uncertainty.
+
+\subsection{Later diagnostics and replication}
+The nested policy diagnostic reuses 399 historical development sources with 23 repairable events. Four source-disjoint outer folds and three inner folds compare regularized learned objectives with tuned gap utility. This diagnostic fits logistic models to convergence with L-BFGS-B and exact inner out-of-fold threshold search, separately from the earlier fixed-step gradient-descent/grid recipe. This is exploratory development reuse, not another final evaluation.
+
+The candidate experiment changes only the third interval. A/B and the direct answer remain identical. The last valid cached text token is projected through the released CLIP text-projection matrix and normalized. A fixed-duration window bank uses feature-bin starts, original C and the final legal start. Fractional-overlap-weighted mean frame/query cosine ranks windows, excluding IoU $\geq0.7$ with A/B. Original C wins exact ties. No reference chooses a window; its CLIP score does not replace a localizer score in the policy.
+
+Seed-417 pilot and seed-420 replication each freeze 128 source groups before inference. Both use CPU2 and bounded time, media and memory. The gate requires at least three percentage points net IoU-0.5 coverage gain, 90\% completion, at most one point IoU-0.7 loss and 10\% added processing. Source-paired bootstrap and exact paired testing accompany the unchanged-method replication; pooling cannot rescue failure.
+
+\subsection{Feedback and intended-occurrence extensions}
+The October 19 semantic reranker combines proposal scores and frozen semantic features; its nested comparison uses 399 reused development sources and 104 fits. This is diagnostic development reuse, not fresh confirmation. The separate feedback study trains small post-projection adapters and copied localization heads with frozen base features. Six paired fits compare learned categorical feedback with ordinary adaptation and the same-answer proposal filter. It uses all-reference simulated earlier/later/overlap/unsure responses: disagreement among references gives unsure, which bypasses the adapter.
+
+The October 20 intended-occurrence design asks a different question: can a categorical correction distinguish two preselected annotated moments for the same query? A fixed 400-source pool excludes 1,281 previously planned source groups and assigns 200 training, 80 development and 120 reserved confirmation sources before eligibility. Query and target-pair choices precede predictions. Metadata eligibility is 145/52/91; it is not informative support. Both targets share the same shown original interval; only pairs giving different truthful answers enter the mechanism cohort. Targets remain supervision, outside method inputs.
+
+The completed audit compares original ranking, same-answer filtering and original-plus-frozen-crop pooling with equal answer availability. The frozen pool yields 94 informative training sources and 38 development sources, each with two intended targets and different truthful responses. All 197 permitted original predictions and 264 paired crop episodes completed; 132 informative, 65 coincident-answer, 83 no-pair and 120 uninspected confirmation dispositions retain the 400-source denominator. Development includes earlier, later and overlap answers and 22 sources with an error under the strongest cheap control.
+
+A separate matched study trains only a post-projection adapter and copied span/classification heads (182,596 parameters), leaving the original base frozen. The control preserves displayed-window/temporal features and zeros only three answer bits. Both arms use identical initial weights and paired episode order, both intents each epoch, batch one, 12 epochs and seeds 551/552/553: 13,536 updates. AdamW uses learning rate $10^{-4}$, weight decay $10^{-4}$ and gradient clipping 0.1, with single-intent $10L_1+\mathrm{GIoU}+4\mathrm{classification}$ supervision. No grid or outcome-driven extension is used.
+
+Raw and filtered checkpoints select independently at epochs 0--12 by development hits, mean IoU and earliest epoch. Raw feedback is primary; filtered feedback is secondary. The strongest comparator includes original, filtering, crop, raw matched anchor and independently selected anchor-plus-filter, using the same fixed tie rule. Require 20\% reduction in its remaining errors, no mean-IoU decline and nonnegative paired-seed hit differences. A raw-checkpoint diagnostic swaps the paired answers with query, shown window, features and target fixed, requiring at least five percentage points truthful-answer advantage. Conditional uncertainty uses 10,000 source-paired resamples, seed 557, without refitting selection. Confirmation stays closed.
+
+To diagnose answer-conditioning capacity separately, a fixed TRAIN-only probe uses the first four informative training sources in original pool order, both intents, one paired seed 641 and 200 epochs (3,200 updates). Architecture, objective and optimizer remain unchanged; truthful-answer and answer-zeroed arms share initialization/order. Final epoch is the sole endpoint; snapshots at 0/1/10/25/50/100/200 cannot select a checkpoint. The endpoint counts source pairs with both raw predictions at IoU $\geq0.5$. No development or confirmation inference occurs.
+
+\subsection{Execution and human-evidence boundaries}
+The initial baseline/policy collection used four PyTorch threads; the frozen localizer comparison and new candidate studies used two prediction threads. New candidate stages use one worker and sampled process-tree memory limits. Timings distinguish processing, initialization and downloads. Atomic receipts retain feature hashes, intervals, network accounting and failed/unattempted cases. Interrupted scientific collections are not silently retried or resampled. Synthetic end-to-end checks verify projection, weighting, ties, unchanged A/B, interruption accounting and exclusions before fresh inference.
+
+Earlier participant feedback informed workflow design, but the fresh six-case pilot contained no first-result failures and could not demonstrate rescue. A later prepared study has three practice and eighteen study cases; no actual answer export has been supplied. Existing progress and human materials are preserved. Synthetic responses never count as human observations.
+
+\section{Results}
+\subsection{Feasibility and localizer adaptation}
+All 30 baseline queries completed: first-choice recall was 14/30, raw-ranked top-three coverage 19/30, all-ten coverage 23/30 and mean first-choice IoU 0.454. These are exploratory upstream-validation results, not an independent benchmark.
+
+The later frozen adaptation comparison increased first-choice matches from 16/30 to 17/30 and raw-ranked top-three coverage from 19/30 to 21/30. Mean first-choice IoU declined from 0.502748 to 0.499165. One added match alongside slightly worse mean overlap does not establish reliable superiority. Different 30-source samples must not be treated as a single learning curve.
+
+\subsection{Selective asking and simple comparators}
+The first policy development set contained no repairable errors. All compared methods achieved 47/50 matches and selection chose never asking. This was an informative support failure, not evidence that clarification is unnecessary in general.
+
+The frozen follow-up contained 83 first-correct, 13 repairable and four unrepairable cases; all 100 completed. Table~\ref{tab:policy} shows the success/cost tradeoff. The learned policy recovered 10 of 13 repairable misses with 26 questions. Relative to direct, the match difference was +10 percentage points, paired bootstrap 95\% interval +5 to +16 points. Utility increased by 0.087, interval 0.0375 to 0.1445, under ideal answers and the fixed penalty.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Frozen policy & Hits/100 & Questions & Utility\\
+\midrule
+Direct &83&0&0.8300\\
+Always ask &96&100&0.9100\\
+Fixed gap 0.08 &96&45&0.9375\\
+Tuned gap 0.02 &95&34&0.9330\\
+Original never ask &83&0&0.8300\\
+Learned, threshold 0.75 &93&26&0.9170\\
+\bottomrule
+\end{tabular}
+\caption{Frozen policy evaluation with ideal answers. Higher utility is better at cost 0.05. Sources are held out for this project, not upstream localizer training.}
+\label{tab:policy}
+\end{table}
+
+Fixed gap achieved higher point-estimate utility than the learned rule, while asking more questions. Tuned gap also failed to beat fixed gap. No threshold changed afterward.
+
+The nested diagnostic retained the simpler comparator: tuned-gap utility 0.9299499, weighted logistic 0.9296992 and unweighted logistic 0.9293233. Neither learned objective passed its gate. Only 23 repairable cases among 399 limit support; these reused development results do not extend the frozen evaluation claim.
+
+\subsection{Candidate pilot and negative replication}
+Both 128-case collections completed without failures. The pilot raised coverage from 122 to 126: four gains and no losses, net +3.125 points, bootstrap 95\% interval +0.781 to +6.250 points. Its post-hoc exact paired $p=0.125$, with only four discordant cases, limits the positive evidence. Best IoU improved in 11 cases and worsened in nine; C changed in 127.
+
+Unchanged-method replication moved coverage from 123 to 122: one gain, two losses, net $-0.781$ points, interval $[-3.906,+1.563]$ and exact paired $p=1$. It failed the gate. IoU-0.7 net change was zero; best IoU improved in nine and worsened in seven cases. The one gain already had a match among the original ten proposals.
+
+The fallback rescued two original-ten misses in the pilot and none in replication. A/B and direct answers stayed identical in all 256 cases. Added processing was about 0.1\%, excluding initialization/downloads. Low cost does not make an unreliable change useful; the variant stops.
+
+\subsection{Later controls and intended-occurrence study}
+The semantic reranker obtained 346 hits against the original 357 on 399 reused development sources and failed advancement. The feedback study obtained 90\% for learned feedback, 90.333\% for ordinary adaptation plus filtering, and 88\% for the original. Development responses were 71 overlap and 29 unsure, with no directional corrections. Unsure bypass capped attainable success at 92\%, below the 93.333\% gate. Thus the study found no incremental learned benefit, while its support and unattainable gate limit what that failure establishes. Both branches remain stopped.
+
+An eight-source resource-only pilot completed without quality scoring or fitting. It priced preliminary processing feasibility, not accuracy or reliable tail runtime.
+
+The completed intended-occurrence audit found original ranking at 23/76 development hits (30.263\%), same-answer filtering at 48/76 (63.158\%) and crop pooling at 45/76 (59.211\%). All support floors passed. This enriched target differs from earlier all-reference retrieval; those percentages are not a common learning curve.
+
+The matched learned study completed all six fits but failed every advancement condition. Raw feedback obtained 70/228 seed-episode hits (30.702\%), versus 144/228 (63.158\%) for filtering; the latter remained strongest after fitted controls. Mean IoU was 0.275333 versus 0.587091. The attainable remaining-error target was 70.526\%, requiring at least 161/228 hits. Paired-seed hit differences against the stronger matched raw/filtered anchor control were $-24,-25,-25$. Swapped answers also gave 70/228 raw hits, showing zero threshold-hit advantage for truthful answers. Secondary filtered feedback tied filtering and cannot rescue the failed primary. These are 38 development sources with two episodes across three seeds, not 228 independent observations.
+
+The conditional source-bootstrap 95\% success-difference interval was $[-41.23,-23.68]$ percentage points; mean-IoU interval was $[-0.3763,-0.2478]$. Raw feedback harmed seven initially correct seed-episode trials. These selected-pipeline development intervals provide no independent confirmation. The recipe stops without retuning.
+
+Source/input bindings, matched initialization/order, frozen base, cached gates and clean owned-process closure were verified. All confirmation and participant material stayed excluded. Full per-stage resource receipts remain in the repository.
+
+\subsection{TRAIN-only mechanism and optimization studies}
+A separate fixed diagnostic resolved 1/4 paired TRAIN sources (5/8 hits) versus 0/4 for its answer-zeroed anchor (4/8); swapping responses gave 3/8 hits. All 3,200 prescribed updates completed. This showed partial capacity and did not reopen the failed development recipe.
+
+On the fixed 94-source TRAIN cohort, 59 of 78 categorical-filter errors had no correct interval among the original ten proposals. A privileged top-ten oracle reached 129/188 hits, compared with filtering's 110/188. Reranking alone cannot repair missing candidates. We therefore constructed an answer-independent bank from the original proposals and every two-second endpoint interval (including the exact clip end), deduplicated to at most 2,860 intervals. Targets stayed outside bank construction. Its 188/188 exact-target coverage reflects exhaustive support and annotation quantization, not prediction accuracy.
+
+A new 32-unit ReLU selector combined frozen video and mean unprojected query-token inputs, their interactions and interval/proposal geometry. Visual overlap pooling assumes uniform bins across declared duration, since exact frame timestamps are unavailable. Mean query tokens are learned inputs, not aligned CLIP cosine features. Its response-specific output optimized equal-episode cross-entropy with a uniform target over candidates attaining IoU $\geq0.5$. On the same four diagnostic sources, fixed 200-epoch training obtained 7/8 hits and 3/4 complete pairs, versus 3/8 and 0/4 for its matched answer-zeroed anchor. The prespecified 4/4 gate failed and remains failed.
+
+With hidden features frozen, a separate 96-coefficient linear-program witness obtained 8/8 hits and 4/4 pairs. All 20,646 margin inequalities passed independent float64/float32 checks. The solver rejected the requested parallel mode and used its default; this protocol deviation remains disclosed. That witness optimized a different objective. A subsequent bounded convex fit of the \emph{original} uniform-positive objective also obtained 8/8 hits and 4/4 pairs. Its outward-Decimal numerical objective-gap upper bound was 0.000260, below the fixed 0.001 criterion. This supports available fitting capacity and an optimization explanation within these four examples; it neither proves that every optimum has the same argmax nor establishes held-out benefit.
+
+A separately frozen internal study partitioned the 94 TRAIN sources into 70 fitting and 24 held-out sources by source hash, forcing the four representation-training sources into fitting. The frozen representation supplied a response-conditioned 96-coefficient readout, a common 32-coefficient answer-blind readout and a 60-coefficient geometry/proposal comparator. The blind readout inherited answer-aware representation training; the geometry comparator included query-conditioned proposal information. Neither is a parameter-matched causal ablation. All models retained equal weighting of 140 fitting episodes, the original loss and coefficient bounds $\pm1000$.
+
+Both primary and blind L-BFGS-B fits initially reached their fixed 2,000-iteration limit without adequate conservative gradient certificates. A separately frozen exact-Hessian, box-constrained Newton continuation used their existing endpoints and certified gaps 0.000381 and 0.000057, with geometry reused at 0.000081. Objectives changed only about 0.000359 and 0.00000722. The new lower bounds even bound the old points' true objective gaps below 0.001 retrospectively; substantial prior underoptimization was not established. The old failed execution remains unchanged. Only the fixed Newton endpoints entered assessment.
+
+A separate no-fit stage locked all methods' predictions in both precisions and paired-answer swaps before a model-free worker received the 48 labels. Table~\ref{tab:internal} reports the completed comparison. Crop was strongest by the prespecified hit-first rule, requiring at least 34 learned hits. All categories were present and 16/24 sources retained a crop error, so support/headroom passed. Primary obtained only 3/48 hits and mean IoU 0.073656, against crop's 30/48 and 0.514737. Truthful-versus-swapped hits, 3--0, passed its narrow diagnostic, but remaining-error reduction and mean-IoU conditions failed. Both precisions supported stopping the family.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Internal method & Hits/48 & mIoU & Pairs/24\\
+\midrule
+Primary readout &3&0.0737&0\\
+Original ranking &18&0.3208&0\\
+Categorical filter &28&0.5178&6\\
+Frozen crop &30&0.5147&8\\
+Proper CLIP control &12&0.2729&3\\
+Answer-blind readout &0&0.0217&0\\
+Geometry/proposal &24&0.4275&3\\
+Primary, swapped &0&0.0052&0\\
+\bottomrule
+\end{tabular}
+\caption{Fixed 24-source internal TRAIN assessment. A pair requires both intents correct. Its annotations previously informed aggregate coverage audits; this is not pristine confirmation.}
+\label{tab:internal}
+\end{table}
+
+Primary harmed all 18 originally correct episodes and 29 crop-correct episodes. Its success difference from crop was $-56.25$ percentage points, descriptive 10,000-source-paired bootstrap interval $[-70.83,-41.67]$; mean-IoU difference was $-0.4411$, interval $[-0.5385,-0.3438]$. The selected comparator remains fixed in these intervals. There are 24 source clusters, not 48 independent cases. Fitting argmax accuracy over 140 episodes was not measured, so no training--holdout accuracy gap or established overfitting is claimed.
+
+The numerical continuation charged 490.051/1,200 seconds, with 70.051 worker seconds and sampled peak 830.620 MB. Assessment charged 300.678/600 seconds, with 384 actual readout score evaluations and no fitting, hidden or encoder forwards. Its two workers used 0.678 seconds combined and ended cleanly. The permanent exposure claim closes this assessment to retuning and fresh-output repetition. All 38 exposed development and 120 reserved confirmation sources remained excluded from these stages. These findings concern this frozen family.
+
+\section{Discussion and Limitations}
+\paragraph{Opportunity is not realized value.}
+The simulator identifies an annotation-defined opportunity for a perfect choice. It cannot represent unclear previews, abstention, disagreement with references, effort variation or harmful switching. Earlier feedback included misleading midpoint previews and uncertain judgments. The positive policy-versus-direct result remains a simulator finding. No actual human-benefit estimate is supplied.
+
+\paragraph{Simple baselines change the conclusion.}
+The learned policy asks less than fixed gap but loses repairs and utility. Candidate replication shows that replacing many intervals cheaply can discard useful choices. The internal comparison likewise favors cheap controls despite adequate fitting certificates. These results constrain the tested families, not every feedback architecture.
+
+\paragraph{Exposure, support and uncertainty.}
+Source separation does not erase upstream exposure. Official validation influenced the released checkpoint; new policy/candidate sources come from official training. High coverage in later batches leaves limited headroom and is not comparable with the separate baseline's lower validation coverage. Few discordant cases produce unstable estimates; a percentile interval excluding zero in the pilot did not establish replication. Exact paired testing, planned denominators and retained losses help prevent overinterpretation. No learned-rule superiority claim follows.
+
+\paragraph{Compute and reproducibility.}
+Times describe one local CPU with different cache, thread and download boundaries, not hardware-independent benchmarks. Models, media and raw responses remain local and ignored. The repository supplies pinned dependencies, revisions, manifests, recipes, reports and cache-verification commands. Fresh isolated main dependencies and copied-source acceptance passed; optional SciPy installation and full scientific retraining remain unverified. Availability and mirror provenance remain limitations. Original sources, receipts and closed evaluation outcomes are preserved.
+
+\paragraph{What evidence would change the claim?}
+A realized-utility study requires actual choices, abstentions, clarity judgments and effort under a separate frozen protocol. Preview design and harmful switching need measurement against the simple baseline. Reference-exposed tasks must not become fresh evaluation, and missing responses must not be fabricated. Model-focused reporting can proceed without these observations, but a claim about helping people cannot.
+
+\newpage
+\section{Conclusion}
+A local pipeline can combine temporal retrieval, trained components and selective clarification. On project-held-out sources, learned asking improves ideal-answer success over direct retrieval, but fixed gap has higher utility. Candidate replication, semantic reranking and later feedback comparisons retain mixed or negative results. The informative intended-occurrence study reached only 30.7\% raw-feedback success against 63.2\% filtering. Later mechanism studies distinguish missing candidate support from four-source fitting capacity. After numerical certification, the larger frozen readout obtained only 3/48 internal-assessment hits against crop's 30/48. This family stops without retuning. The justified contribution is auditable feasibility, explicit information boundaries and negative comparisons. No learned-policy superiority, state-of-the-art localization or measured human benefit follows; a failed family does not establish a performance ceiling.
+
+\paragraph{Evidence availability.}
+Dated reports, frozen protocols and independent checks remain in \texttt{reports/} and \texttt{docs/}. Source exports omit media, models, operational caches and raw responses, and preserve the documented sibling layout. Full clean-clone retraining remains unverified.
+
+\begin{thebibliography}{7}\small
+\bibitem{lei2021} J. Lei, T. L. Berg, and M. Bansal. QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries. \emph{NeurIPS}, 2021. \href{https://proceedings.neurips.cc/paper_files/paper/2021/hash/62e0973455fd26eb03e91d5741a4a3bb-Abstract.html}{Primary paper}.
+\bibitem{radford2021} A. Radford et al. Learning Transferable Visual Models From Natural Language Supervision. \emph{ICML}, PMLR139:8748--8763, 2021. \href{https://proceedings.mlr.press/v139/radford21a.html}{Primary paper}.
+\bibitem{aliannejadi2019} M. Aliannejadi, H. Zamani, F. Crestani, and W. B. Croft. Asking Clarifying Questions in Open-Domain Information-Seeking Conversations. \emph{SIGIR}, pp.475--484, 2019. doi:10.1145/3331184.3331265.
+\bibitem{mass2022} Y. Mass, D. Cohen, A. Yehudai, and D. Konopnicki. Conversational Search with Mixed-Initiative: Asking Good Clarification Questions backed-up by Passage Retrieval. \emph{DialDoc}, pp.65--71, 2022. \href{https://aclanthology.org/2022.dialdoc-1.7/}{Primary paper}.
+\bibitem{ma2022} Z. Ma and C.-W. Ngo. Interactive Video Corpus Moment Retrieval using Reinforcement Learning. \emph{ACM Multimedia}, pp.296--306, 2022. doi:10.1145/3503161.3548277.
+\bibitem{mishra2026} A. Mishra, K. Niinuma, and A. Gupta. FuzzySeek: Multimodal Refinement of Imprecise Video Queries for Moment Retrieval. \emph{IUI}, pp.1658--1674, 2026. doi:10.1145/3742413.3789095.
+\bibitem{dong2024} J. Dong et al. Temporal Sentence Grounding with Relevance Feedback in Videos. \emph{NeurIPS}, 2024. \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/4b96695d9885f038110b8b16ef50e882-Abstract-Conference.html}{Primary paper}.
+\end{thebibliography}
+\end{document}

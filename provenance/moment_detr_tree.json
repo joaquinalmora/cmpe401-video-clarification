@@ -1,0 +1,517 @@
+{
+  "sha": "b7e553ac3b0c898ee6b85e03ee507c064eab89ca",
+  "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/b7e553ac3b0c898ee6b85e03ee507c064eab89ca",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6b4dea720af2e4959fc0483d5fc127cd0cbd7b3",
+      "size": 555,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/e6b4dea720af2e4959fc0483d5fc127cd0cbd7b3"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9155161c081d239a7203ddeff07605215f8616c8",
+      "size": 1063,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/9155161c081d239a7203ddeff07605215f8616c8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c1e95d4de60e6240ca4e6e8134d6f0fb3596bd6",
+      "size": 8193,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/0c1e95d4de60e6240ca4e6e8134d6f0fb3596bd6"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd287cbb8910aaf986d909bfbf1c62a919682a56",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/dd287cbb8910aaf986d909bfbf1c62a919682a56"
+    },
+    {
+      "path": "data/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfef380bf7d9cb74ec9ba533b37c3fbeef3bdc09",
+      "size": 20848,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/bfef380bf7d9cb74ec9ba533b37c3fbeef3bdc09"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6660f0ce3cc65be6f85b43996be6dedb7331bdc",
+      "size": 2443,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/b6660f0ce3cc65be6f85b43996be6dedb7331bdc"
+    },
+    {
+      "path": "data/highlight_test_release.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e847061213cf577c9a11e25445ed18b13515669d",
+      "size": 204566,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/e847061213cf577c9a11e25445ed18b13515669d"
+    },
+    {
+      "path": "data/highlight_test_with_gt.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fe9c5696be724e24b9f63d665a101a6c38f345a",
+      "size": 824658,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/2fe9c5696be724e24b9f63d665a101a6c38f345a"
+    },
+    {
+      "path": "data/highlight_train_release.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dda92dfdbc50598d9a5eade5972d5736ed2a728",
+      "size": 3956580,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/0dda92dfdbc50598d9a5eade5972d5736ed2a728"
+    },
+    {
+      "path": "data/highlight_val_release.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7198dc056d6a3a7f4028aabb2e239466e08da0f",
+      "size": 821101,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/b7198dc056d6a3a7f4028aabb2e239466e08da0f"
+    },
+    {
+      "path": "data/subs_train.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56840057b16999f07ba81347ac0ab81f12c32cf8",
+      "size": 46786687,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/56840057b16999f07ba81347ac0ab81f12c32cf8"
+    },
+    {
+      "path": "moment_detr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f0b6bed1d7384ecd716ec1565282c56229f8720",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/9f0b6bed1d7384ecd716ec1565282c56229f8720"
+    },
+    {
+      "path": "moment_detr/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "moment_detr/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb12952b5a9533553f18a79582fefd011274efe1",
+      "size": 13676,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/fb12952b5a9533553f18a79582fefd011274efe1"
+    },
+    {
+      "path": "moment_detr/inference.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87617a82183e4445fb12b60ea93d8cbfd7d45126",
+      "size": 10971,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/87617a82183e4445fb12b60ea93d8cbfd7d45126"
+    },
+    {
+      "path": "moment_detr/matcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d1eeebf94c25201fe366f8e924c3fbca8db5c87",
+      "size": 5534,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/9d1eeebf94c25201fe366f8e924c3fbca8db5c87"
+    },
+    {
+      "path": "moment_detr/misc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09c4b2445ce614ff3ac371307aa2cc3494c3f862",
+      "size": 499,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/09c4b2445ce614ff3ac371307aa2cc3494c3f862"
+    },
+    {
+      "path": "moment_detr/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "799d31c04732fb7f28e5fff35ef014db10fb8827",
+      "size": 22455,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/799d31c04732fb7f28e5fff35ef014db10fb8827"
+    },
+    {
+      "path": "moment_detr/position_encoding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8bd6ad6b221e67b0b1ffa1c3841474f3c10b897",
+      "size": 4293,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/d8bd6ad6b221e67b0b1ffa1c3841474f3c10b897"
+    },
+    {
+      "path": "moment_detr/postprocessing_moment_detr.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6e828cef7d630d1ee09dcd261d09d99387c40c9",
+      "size": 3816,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/f6e828cef7d630d1ee09dcd261d09d99387c40c9"
+    },
+    {
+      "path": "moment_detr/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e471a07aebe196513d2e7b1faf534bf4edb985c",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/5e471a07aebe196513d2e7b1faf534bf4edb985c"
+    },
+    {
+      "path": "moment_detr/scripts/inference.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa6cdf3113f03453681e6d613460a84b2b3f2bb8",
+      "size": 246,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/aa6cdf3113f03453681e6d613460a84b2b3f2bb8"
+    },
+    {
+      "path": "moment_detr/scripts/pretrain.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f28675bbff60a80047a1c4b4b518e5112554c90",
+      "size": 1364,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/9f28675bbff60a80047a1c4b4b518e5112554c90"
+    },
+    {
+      "path": "moment_detr/scripts/train.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dbec79751a860a4b1b7b54e7a9bd388a02ba404",
+      "size": 1244,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/6dbec79751a860a4b1b7b54e7a9bd388a02ba404"
+    },
+    {
+      "path": "moment_detr/span_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99f7e1247181a93fcf5ba89ee21ee74cdff208d1",
+      "size": 3860,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/99f7e1247181a93fcf5ba89ee21ee74cdff208d1"
+    },
+    {
+      "path": "moment_detr/start_end_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "930c22b15741518a2752c0d73341abb329e4199b",
+      "size": 10921,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/930c22b15741518a2752c0d73341abb329e4199b"
+    },
+    {
+      "path": "moment_detr/text_encoder.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "929dd7c90b15c382bc0ad2169be7deb421219e50",
+      "size": 1778,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/929dd7c90b15c382bc0ad2169be7deb421219e50"
+    },
+    {
+      "path": "moment_detr/train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c18c898cecaafba20a56473e8e7bab95bb97377",
+      "size": 10530,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/4c18c898cecaafba20a56473e8e7bab95bb97377"
+    },
+    {
+      "path": "moment_detr/transformer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a4958ec06d8c1fd1f091362d2c5a22714ed0714",
+      "size": 20047,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/1a4958ec06d8c1fd1f091362d2c5a22714ed0714"
+    },
+    {
+      "path": "res",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c4c4204ed856721654986d4ce8cb09b57d26af17",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/c4c4204ed856721654986d4ce8cb09b57d26af17"
+    },
+    {
+      "path": "res/model_overview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "883c453be0b840dceb2060c32eb48f6182a3fcfd",
+      "size": 300358,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/883c453be0b840dceb2060c32eb48f6182a3fcfd"
+    },
+    {
+      "path": "run_on_video",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "20ef965bd9f6f1032fee04f03606026f93bc06e1",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/20ef965bd9f6f1032fee04f03606026f93bc06e1"
+    },
+    {
+      "path": "run_on_video/clip",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "123dcbd51ab67951acde6010d59e1177a7b32f63",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/123dcbd51ab67951acde6010d59e1177a7b32f63"
+    },
+    {
+      "path": "run_on_video/clip/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcc5619538c0f7c782508bdbd9587259d805e0d9",
+      "size": 20,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/dcc5619538c0f7c782508bdbd9587259d805e0d9"
+    },
+    {
+      "path": "run_on_video/clip/bpe_simple_vocab_16e6.txt.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "size": 1356917,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/7b5088a527f720063f044eb928eee315f63b2fc0"
+    },
+    {
+      "path": "run_on_video/clip/clip.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9000dd80de5171b359dc336d0c955cc2332d12d4",
+      "size": 7351,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/9000dd80de5171b359dc336d0c955cc2332d12d4"
+    },
+    {
+      "path": "run_on_video/clip/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "658fbbf5ed1379f9c0179fa456635a9ed6d4d4de",
+      "size": 17291,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/658fbbf5ed1379f9c0179fa456635a9ed6d4d4de"
+    },
+    {
+      "path": "run_on_video/clip/simple_tokenizer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a66286b7d5019c6e221932a813768038f839c91",
+      "size": 4632,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/0a66286b7d5019c6e221932a813768038f839c91"
+    },
+    {
+      "path": "run_on_video/data_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44c073f4689b20bd8f7adb2aac77c0b7523ed8dd",
+      "size": 6112,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/44c073f4689b20bd8f7adb2aac77c0b7523ed8dd"
+    },
+    {
+      "path": "run_on_video/example",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4c43c288ab2fbb99b6fba2652fdbf830401af556",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/4c43c288ab2fbb99b6fba2652fdbf830401af556"
+    },
+    {
+      "path": "run_on_video/example/RoripwjYFp8_60.0_210.0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3c2e009e67acdb179df11bfa4398c998e425bae",
+      "size": 10404801,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/b3c2e009e67acdb179df11bfa4398c998e425bae"
+    },
+    {
+      "path": "run_on_video/example/queries.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "176bcec8e324701a78da6080e11949dfa1899c7f",
+      "size": 307,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/176bcec8e324701a78da6080e11949dfa1899c7f"
+    },
+    {
+      "path": "run_on_video/model_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24c080b2dcbbecf57fc88d25e3176cc1927330a6",
+      "size": 1012,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/24c080b2dcbbecf57fc88d25e3176cc1927330a6"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5de538f6a80f51ba7441e8d76dfb3a1dd7a6f268",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/5de538f6a80f51ba7441e8d76dfb3a1dd7a6f268"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1814623c02fe04e4d4db487cb80aa551b1b2430",
+      "size": 503,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/e1814623c02fe04e4d4db487cb80aa551b1b2430"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/eval.log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7bf817a9e884c93d0ee6ff669de00ceec7b4f0e",
+      "size": 83817,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/b7bf817a9e884c93d0ee6ff669de00ceec7b4f0e"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/inference_hl_val_test_code_preds.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "892f299956a2570a5891bf9cc84572e72bbb99ab",
+      "size": 2443100,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/892f299956a2570a5891bf9cc84572e72bbb99ab"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/inference_hl_val_test_code_preds_metrics.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcd542429d8af9ad150bd57c9ce011f74c3d8b4c",
+      "size": 3245,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/fcd542429d8af9ad150bd57c9ce011f74c3d8b4c"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/model_best.ckpt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a32f31e37f885e24578a97eb0771a306725edef1",
+      "size": 16952721,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/a32f31e37f885e24578a97eb0771a306725edef1"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/opt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a909362c99b89c2ae98e62e3a129e8da2ce715d1",
+      "size": 1915,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/a909362c99b89c2ae98e62e3a129e8da2ce715d1"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/train.log.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a8107d98c93b5cf7c93771da1cd8682ffa9863e",
+      "size": 46001,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/6a8107d98c93b5cf7c93771da1cd8682ffa9863e"
+    },
+    {
+      "path": "run_on_video/run.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7a80df71ab14dfdf64a6f2937ecc175210780dc",
+      "size": 5799,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/c7a80df71ab14dfdf64a6f2937ecc175210780dc"
+    },
+    {
+      "path": "standalone_eval",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0d344ef0dfbe18d17c9cf3fb2fd63b25a0bd58ed",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/0d344ef0dfbe18d17c9cf3fb2fd63b25a0bd58ed"
+    },
+    {
+      "path": "standalone_eval/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e23857ebae63efef0a61a8871a17c6d325cdd62",
+      "size": 2393,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/1e23857ebae63efef0a61a8871a17c6d325cdd62"
+    },
+    {
+      "path": "standalone_eval/eval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "786f8262cb36817f20225c1eaba244386028ce9f",
+      "size": 15107,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/786f8262cb36817f20225c1eaba244386028ce9f"
+    },
+    {
+      "path": "standalone_eval/eval_sample.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58f61f28f4cfe804ad4443dbfcea68247bef88df",
+      "size": 363,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/58f61f28f4cfe804ad4443dbfcea68247bef88df"
+    },
+    {
+      "path": "standalone_eval/sample_val_preds.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8242950584a7923cc1c206d0cbde7bc62bed38f4",
+      "size": 2399408,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/8242950584a7923cc1c206d0cbde7bc62bed38f4"
+    },
+    {
+      "path": "standalone_eval/sample_val_preds_metrics_raw.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66b6b5626c6fcd648fe3ef713b55d214d6fa263b",
+      "size": 3252,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/66b6b5626c6fcd648fe3ef713b55d214d6fa263b"
+    },
+    {
+      "path": "standalone_eval/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec1a1a39121c5c1618aefbd37d3af81ae7d9220f",
+      "size": 8354,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/ec1a1a39121c5c1618aefbd37d3af81ae7d9220f"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fcc94f80bd3a3907d41bdcf15548194c793221c1",
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/trees/fcc94f80bd3a3907d41bdcf15548194c793221c1"
+    },
+    {
+      "path": "utils/basic_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62a55d743a3b01d5b54b43412c616418be9e3ee8",
+      "size": 7068,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/62a55d743a3b01d5b54b43412c616418be9e3ee8"
+    },
+    {
+      "path": "utils/model_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06eed4751ad15e78692e64926dfd2741664949ce",
+      "size": 583,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/06eed4751ad15e78692e64926dfd2741664949ce"
+    },
+    {
+      "path": "utils/temporal_nms.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2844f5d4c1ac71760cd82c7aaf82c6b2daa9a207",
+      "size": 2922,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/2844f5d4c1ac71760cd82c7aaf82c6b2daa9a207"
+    },
+    {
+      "path": "utils/tensor_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c2c25a83b66092b1ce8731b4d9fae1523438b29",
+      "size": 4516,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/5c2c25a83b66092b1ce8731b4d9fae1523438b29"
+    },
+    {
+      "path": "utils/windows_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3527cdfd7107db5d7eb57afe47f3e8b3bbbc15d",
+      "size": 1945,
+      "url": "https://api.github.com/repos/jayleicn/moment_detr/git/blobs/f3527cdfd7107db5d7eb57afe47f3e8b3bbbc15d"
+    }
+  ],
+  "truncated": false
+}

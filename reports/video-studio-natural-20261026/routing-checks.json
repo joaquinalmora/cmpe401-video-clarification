@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "privileged simulator uses the newly shown interval; methods reject targets and non-TRAIN/foreign labels",
+    "all controls share initial/reply/crop; one crop completes both requests and foreign provenance/privileged fields refuse",
+    "compatible-but-wrong skips conditional recovery; failed fallback, unresolved and empty support stay explicit",
+    "full70/140 same-reply cohort retains failed sources and independently reconstructs every IoU/hit/call aggregate",
+    "missing episodes, foreign labels, unequal strategy evidence and an empty/redrawn pool refuse"
+  ],
+  "check_count": 5,
+  "synthetic_only": true,
+  "real_model_calls": 0
+}

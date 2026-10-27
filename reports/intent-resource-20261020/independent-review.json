@@ -1,0 +1,28 @@
+{
+  "status": "accepted_no_discrepancy",
+  "reviewer": "/root/video_next_research",
+  "model": "gpt-6-astra",
+  "source_identity_and_costs_independently_reconciled": true,
+  "completed": 8,
+  "worker_seconds": 40.911427959101275,
+  "initialization_seconds": 3.0754687909502536,
+  "peak_sampled_rss_bytes": 1644838912,
+  "payload_bytes": 84547397,
+  "max_source_payload_bytes": 20915055,
+  "median_source_seconds": 4.022322917007841,
+  "max_source_seconds": 7.300322375027463,
+  "reviewed_ledger_seconds": 100.91190541698597,
+  "reviewed_ledger_entries": 3,
+  "cap_seconds": 600,
+  "one_initialization": true,
+  "quality_scored": false,
+  "fitting": false,
+  "confirmation_processed": 0,
+  "limits": [
+    "All eight clips150seconds but only eight cases",
+    "Network/media availability/codec and tail-cost uncertainty",
+    "No evidence of clarification quality"
+  ],
+  "next_stage": "Separately frozen TRAIN/development information and equal-information cheap-control audit before learning; preserve confirmation",
+  "decision": "Stop here tonight; no user intervention or further execution needed"
+}

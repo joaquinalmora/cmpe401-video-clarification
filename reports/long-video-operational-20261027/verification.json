@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "run_outcome": "complete",
+  "stages": 4,
+  "owned_processes_alive": 0,
+  "owned_processes_ended": 26,
+  "charged_seconds": 443.84159829095006,
+  "real_model_calls": {
+    "coarse_encoder": {
+      "image_batches_issued": 10,
+      "image_batches_confirmed": 10,
+      "image_frames_issued": 150,
+      "image_frames_confirmed": 150,
+      "text_issued": 1,
+      "text_confirmed": 1
+    },
+    "localizer_calls_confirmed": 2,
+    "window_video_encoding_requests_confirmed": 2,
+    "window_text_encoding_requests_confirmed": 2,
+    "failed_window_attempts_without_confirmed_result": 0,
+    "scope": "Distinct recorded request/forward units; not additive total model forwards"
+  },
+  "verification_seconds": 0.7007027089130133
+}

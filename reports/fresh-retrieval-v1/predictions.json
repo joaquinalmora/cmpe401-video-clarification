@@ -1,0 +1,681 @@
+{
+  "run_id": "fresh-retrieval-v1",
+  "manifest_sha256": "274a51feca03569e5aefa6343c5eadfcd13a469308ca37f35b3a7af266314287",
+  "planned_count": 6,
+  "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+  "gap_threshold": 0.08,
+  "bytes_selected_videos": 55475922,
+  "download_and_inference_seconds": 27.598964666998654,
+  "scope": "Fresh to these review rounds, but official training videos potentially seen in original pretraining. Descriptive candidate-choice pilot, not independent test or randomized interaction experiment.",
+  "rows": [
+    {
+      "query": "A man wearing a bright yellow vest is being interviewed in front of a protest in the streets full of other people wearing similar outfits.",
+      "duration": 150,
+      "actual_media_duration": 150.016533,
+      "video_sha256": "8b7eb29405ed7ab2092d709d161efdefb4f4662bd8674f482f824df87d77f98a",
+      "candidates": [
+        {
+          "start": 0.0,
+          "end": 23.844829559326172,
+          "score": 0.9993689656257629,
+          "rank": 1
+        },
+        {
+          "start": 47.18238830566406,
+          "end": 56.87470245361328,
+          "score": 0.23347389698028564,
+          "rank": 2
+        },
+        {
+          "start": 27.568750381469727,
+          "end": 44.55547332763672,
+          "score": 0.2053457349538803,
+          "rank": 3
+        },
+        {
+          "start": 58.241973876953125,
+          "end": 66.66278076171875,
+          "score": 0.0009063265169970691,
+          "rank": 4
+        },
+        {
+          "start": 24.91666030883789,
+          "end": 29.199289321899414,
+          "score": 0.00031163086532615125,
+          "rank": 5
+        },
+        {
+          "start": 110.96916198730469,
+          "end": 117.25663757324219,
+          "score": 0.0002978738339152187,
+          "rank": 6
+        },
+        {
+          "start": 123.31863403320312,
+          "end": 128.8471221923828,
+          "score": 0.00015214149607345462,
+          "rank": 7
+        },
+        {
+          "start": 119.2630386352539,
+          "end": 127.0360107421875,
+          "score": 7.039515912765637e-05,
+          "rank": 8
+        },
+        {
+          "start": 110.8858413696289,
+          "end": 117.5121841430664,
+          "score": 6.90950037096627e-05,
+          "rank": 9
+        },
+        {
+          "start": 125.26969909667969,
+          "end": 132.96878051757812,
+          "score": 6.212125299498439e-05,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 1.2081907499996305,
+      "localizer_seconds": 0.010501834000024246,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F01",
+      "qid": 9518,
+      "vid": "tmlZRMg4Hpw_60.0_210.0",
+      "source_video_id": "tmlZRMg4Hpw",
+      "references": [
+        [
+          0,
+          24
+        ]
+      ],
+      "choices": [
+        {
+          "start": 0.0,
+          "end": 23.844829559326172,
+          "score": 0.9993689656257629,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 47.18238830566406,
+          "end": 56.87470245361328,
+          "score": 0.23347389698028564,
+          "rank": 2,
+          "id": "B"
+        },
+        {
+          "start": 27.568750381469727,
+          "end": 44.55547332763672,
+          "score": 0.2053457349538803,
+          "rank": 3,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "answer"
+      }
+    },
+    {
+      "query": "a blonde lady discusses the weather in front of a prairie house background",
+      "duration": 150,
+      "actual_media_duration": 150.0,
+      "video_sha256": "34236aa4bbf36ff807c58d9ae77db8571613298c02f82ef18f78ae2426c187a3",
+      "candidates": [
+        {
+          "start": 24.172134399414062,
+          "end": 41.1527099609375,
+          "score": 0.9990713596343994,
+          "rank": 1
+        },
+        {
+          "start": 9.237749099731445,
+          "end": 19.20614242553711,
+          "score": 0.6922445297241211,
+          "rank": 2
+        },
+        {
+          "start": 0.30954480171203613,
+          "end": 4.4701642990112305,
+          "score": 0.3545657992362976,
+          "rank": 3
+        },
+        {
+          "start": 139.52432250976562,
+          "end": 148.41375732421875,
+          "score": 0.0022958761546760798,
+          "rank": 4
+        },
+        {
+          "start": 109.0180892944336,
+          "end": 120.63019561767578,
+          "score": 0.0008154989336617291,
+          "rank": 5
+        },
+        {
+          "start": 56.31423568725586,
+          "end": 60.269535064697266,
+          "score": 0.0008077006204985082,
+          "rank": 6
+        },
+        {
+          "start": 52.98500442504883,
+          "end": 61.43832778930664,
+          "score": 0.0006335052894428372,
+          "rank": 7
+        },
+        {
+          "start": 104.06709289550781,
+          "end": 120.29951477050781,
+          "score": 0.0005342945223674178,
+          "rank": 8
+        },
+        {
+          "start": 123.50775146484375,
+          "end": 137.94908142089844,
+          "score": 0.00036727762199006975,
+          "rank": 9
+        },
+        {
+          "start": 70.52400970458984,
+          "end": 120.0211410522461,
+          "score": 0.0003286149585619569,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 1.0297492089994194,
+      "localizer_seconds": 0.0030903749975550454,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F02",
+      "qid": 9547,
+      "vid": "Aw_XvvepzYU_60.0_210.0",
+      "source_video_id": "Aw_XvvepzYU",
+      "references": [
+        [
+          24,
+          40
+        ]
+      ],
+      "choices": [
+        {
+          "start": 24.172134399414062,
+          "end": 41.1527099609375,
+          "score": 0.9990713596343994,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 9.237749099731445,
+          "end": 19.20614242553711,
+          "score": 0.6922445297241211,
+          "rank": 2,
+          "id": "B"
+        },
+        {
+          "start": 0.30954480171203613,
+          "end": 4.4701642990112305,
+          "score": 0.3545657992362976,
+          "rank": 3,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "answer"
+      }
+    },
+    {
+      "query": "The British Prime Minister speaks at a news conference.",
+      "duration": 148,
+      "actual_media_duration": 147.447007,
+      "video_sha256": "c7ca0448d4217b370b99136aac5e3c3b85d8801a96fe277440718076d38a46e6",
+      "candidates": [
+        {
+          "start": 92.70130920410156,
+          "end": 123.80499267578125,
+          "score": 0.9899216294288635,
+          "rank": 1
+        },
+        {
+          "start": 96.54613494873047,
+          "end": 121.44770812988281,
+          "score": 0.08100439608097076,
+          "rank": 2
+        },
+        {
+          "start": 18.049970626831055,
+          "end": 23.40923309326172,
+          "score": 0.006927331443876028,
+          "rank": 3
+        },
+        {
+          "start": 6.069931983947754,
+          "end": 12.020479202270508,
+          "score": 0.003490038216114044,
+          "rank": 4
+        },
+        {
+          "start": 113.8808364868164,
+          "end": 118.68316650390625,
+          "score": 0.00324376136995852,
+          "rank": 5
+        },
+        {
+          "start": 117.83444213867188,
+          "end": 123.98140716552734,
+          "score": 0.0006844319286756217,
+          "rank": 6
+        },
+        {
+          "start": 28.0867977142334,
+          "end": 40.394962310791016,
+          "score": 0.0005380045622587204,
+          "rank": 7
+        },
+        {
+          "start": 99.01453399658203,
+          "end": 105.44445037841797,
+          "score": 0.00016163285181391984,
+          "rank": 8
+        },
+        {
+          "start": 88.71721649169922,
+          "end": 96.9308090209961,
+          "score": 0.00012533439439721406,
+          "rank": 9
+        },
+        {
+          "start": 134.68707275390625,
+          "end": 140.41053771972656,
+          "score": 0.00010673234646674246,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 0.9792471250002563,
+      "localizer_seconds": 0.003040625000721775,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F03",
+      "qid": 10140,
+      "vid": "lF4vBrRVkx4_60.0_210.0",
+      "source_video_id": "lF4vBrRVkx4",
+      "references": [
+        [
+          94,
+          118
+        ]
+      ],
+      "choices": [
+        {
+          "start": 92.70130920410156,
+          "end": 123.80499267578125,
+          "score": 0.9899216294288635,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 18.049970626831055,
+          "end": 23.40923309326172,
+          "score": 0.006927331443876028,
+          "rank": 3,
+          "id": "B"
+        },
+        {
+          "start": 6.069931983947754,
+          "end": 12.020479202270508,
+          "score": 0.003490038216114044,
+          "rank": 4,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "answer"
+      }
+    },
+    {
+      "query": "Man giving reviews about first drive in USA",
+      "duration": 150,
+      "actual_media_duration": 150.0,
+      "video_sha256": "c909067270057235f2e0468925e4109854e05b127de29cc6f9556a459abd8778",
+      "candidates": [
+        {
+          "start": 0.0,
+          "end": 115.85169982910156,
+          "score": 0.996541440486908,
+          "rank": 1
+        },
+        {
+          "start": 0.0,
+          "end": 105.31140899658203,
+          "score": 0.9316174983978271,
+          "rank": 2
+        },
+        {
+          "start": 73.54478454589844,
+          "end": 118.87026977539062,
+          "score": 0.13830751180648804,
+          "rank": 3
+        },
+        {
+          "start": 125.15872192382812,
+          "end": 136.23284912109375,
+          "score": 0.06939425319433212,
+          "rank": 4
+        },
+        {
+          "start": 142.81475830078125,
+          "end": 149.3799285888672,
+          "score": 0.017426947131752968,
+          "rank": 5
+        },
+        {
+          "start": 64.69694519042969,
+          "end": 105.11314392089844,
+          "score": 0.0015212788712233305,
+          "rank": 6
+        },
+        {
+          "start": 8.832724571228027,
+          "end": 25.441749572753906,
+          "score": 0.00035281848977319896,
+          "rank": 7
+        },
+        {
+          "start": 60.30494689941406,
+          "end": 82.3299560546875,
+          "score": 0.0003476500860415399,
+          "rank": 8
+        },
+        {
+          "start": 90.20347595214844,
+          "end": 115.85991668701172,
+          "score": 0.00017338385805487633,
+          "rank": 9
+        },
+        {
+          "start": 84.94978332519531,
+          "end": 99.87977600097656,
+          "score": 2.1426427338155918e-05,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 1.084555958997953,
+      "localizer_seconds": 0.002963833001558669,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F04",
+      "qid": 4561,
+      "vid": "k0x5PtpvwFw_360.0_510.0",
+      "source_video_id": "k0x5PtpvwFw",
+      "references": [
+        [
+          0,
+          118
+        ]
+      ],
+      "choices": [
+        {
+          "start": 0.0,
+          "end": 115.85169982910156,
+          "score": 0.996541440486908,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 73.54478454589844,
+          "end": 118.87026977539062,
+          "score": 0.13830751180648804,
+          "rank": 3,
+          "id": "B"
+        },
+        {
+          "start": 125.15872192382812,
+          "end": 136.23284912109375,
+          "score": 0.06939425319433212,
+          "rank": 4,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "answer"
+      }
+    },
+    {
+      "query": "Woman in blue jacket skis down a mountain.",
+      "duration": 150,
+      "actual_media_duration": 150.016533,
+      "video_sha256": "bf7bd3755436a9e8dd4f1661003d57170a998aaae0f757f512c87fec1cae2da0",
+      "candidates": [
+        {
+          "start": 41.08743667602539,
+          "end": 59.31565856933594,
+          "score": 0.9912649989128113,
+          "rank": 1
+        },
+        {
+          "start": 39.26093292236328,
+          "end": 50.0498161315918,
+          "score": 0.7631179690361023,
+          "rank": 2
+        },
+        {
+          "start": 60.6877326965332,
+          "end": 66.32721710205078,
+          "score": 0.4374579191207886,
+          "rank": 3
+        },
+        {
+          "start": 76.95293426513672,
+          "end": 84.68244934082031,
+          "score": 0.18769575655460358,
+          "rank": 4
+        },
+        {
+          "start": 109.7619857788086,
+          "end": 114.17285919189453,
+          "score": 0.0025476482696831226,
+          "rank": 5
+        },
+        {
+          "start": 42.26641845703125,
+          "end": 46.01717758178711,
+          "score": 0.0006743193953298032,
+          "rank": 6
+        },
+        {
+          "start": 125.81300354003906,
+          "end": 130.8986358642578,
+          "score": 0.0006404317100532353,
+          "rank": 7
+        },
+        {
+          "start": 28.757568359375,
+          "end": 33.45464324951172,
+          "score": 0.00033581018215045333,
+          "rank": 8
+        },
+        {
+          "start": 124.43147277832031,
+          "end": 132.43899536132812,
+          "score": 0.00020139801199547946,
+          "rank": 9
+        },
+        {
+          "start": 119.6890640258789,
+          "end": 125.94544219970703,
+          "score": 0.00011283373169135302,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 1.0791448329982813,
+      "localizer_seconds": 0.0032465000003867317,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F05",
+      "qid": 5793,
+      "vid": "Yyh1loIu1rc_210.0_360.0",
+      "source_video_id": "Yyh1loIu1rc",
+      "references": [
+        [
+          42,
+          56
+        ]
+      ],
+      "choices": [
+        {
+          "start": 41.08743667602539,
+          "end": 59.31565856933594,
+          "score": 0.9912649989128113,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 39.26093292236328,
+          "end": 50.0498161315918,
+          "score": 0.7631179690361023,
+          "rank": 2,
+          "id": "B"
+        },
+        {
+          "start": 60.6877326965332,
+          "end": 66.32721710205078,
+          "score": 0.4374579191207886,
+          "rank": 3,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "answer"
+      }
+    },
+    {
+      "query": "African American weather broadcaster explains storm  conditions on map",
+      "duration": 150,
+      "actual_media_duration": 150.016533,
+      "video_sha256": "5bf76a90272fc3fd315e68a262517dbb99be59bf592a35d0f24fd62050f76d04",
+      "candidates": [
+        {
+          "start": 0.0,
+          "end": 6.324985027313232,
+          "score": 0.9885396361351013,
+          "rank": 1
+        },
+        {
+          "start": 104.11270904541016,
+          "end": 150,
+          "score": 0.9864422082901001,
+          "rank": 2
+        },
+        {
+          "start": 42.13957977294922,
+          "end": 145.38323974609375,
+          "score": 0.9610311388969421,
+          "rank": 3
+        },
+        {
+          "start": 46.90742874145508,
+          "end": 78.16049194335938,
+          "score": 0.9491361975669861,
+          "rank": 4
+        },
+        {
+          "start": 7.732972145080566,
+          "end": 18.515579223632812,
+          "score": 0.8740308284759521,
+          "rank": 5
+        },
+        {
+          "start": 22.304744720458984,
+          "end": 56.597137451171875,
+          "score": 0.8729985356330872,
+          "rank": 6
+        },
+        {
+          "start": 46.941410064697266,
+          "end": 54.182769775390625,
+          "score": 0.19859521090984344,
+          "rank": 7
+        },
+        {
+          "start": 0.3688216209411621,
+          "end": 150,
+          "score": 0.15719260275363922,
+          "rank": 8
+        },
+        {
+          "start": 141.99615478515625,
+          "end": 150,
+          "score": 0.10366421937942505,
+          "rank": 9
+        },
+        {
+          "start": 76.08637237548828,
+          "end": 87.6882553100586,
+          "score": 0.06943133473396301,
+          "rank": 10
+        }
+      ],
+      "feature_cache_hit": false,
+      "feature_seconds": 1.0729712920001475,
+      "localizer_seconds": 0.003121958001429448,
+      "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+      "case_id": "F06",
+      "qid": 9339,
+      "vid": "pZ99x7H9-mA_60.0_210.0",
+      "source_video_id": "pZ99x7H9-mA",
+      "references": [
+        [
+          0,
+          8
+        ],
+        [
+          48,
+          78
+        ],
+        [
+          108,
+          150
+        ]
+      ],
+      "choices": [
+        {
+          "start": 0.0,
+          "end": 6.324985027313232,
+          "score": 0.9885396361351013,
+          "rank": 1,
+          "id": "A"
+        },
+        {
+          "start": 104.11270904541016,
+          "end": 150,
+          "score": 0.9864422082901001,
+          "rank": 2,
+          "id": "B"
+        },
+        {
+          "start": 42.13957977294922,
+          "end": 145.38323974609375,
+          "score": 0.9610311388969421,
+          "rank": 3,
+          "id": "C"
+        }
+      ],
+      "decisions": {
+        "direct": "answer",
+        "always": "ask",
+        "gap": "ask"
+      }
+    }
+  ],
+  "errors": []
+}

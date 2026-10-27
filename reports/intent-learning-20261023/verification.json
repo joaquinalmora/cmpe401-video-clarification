@@ -1,0 +1,177 @@
+{
+  "status": "complete_gate_failed",
+  "run_dir": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-learning-main-20261023",
+  "primary": "feedback_raw",
+  "primary_metrics": {
+    "total_hits": 70,
+    "trials": 228,
+    "success": 0.30701754385964913,
+    "mean_iou": 0.27533315085665366
+  },
+  "secondary_filtered_feedback_metrics": {
+    "total_hits": 144,
+    "trials": 228,
+    "success": 0.631578947368421,
+    "mean_iou": 0.5870906088795703
+  },
+  "swapped_raw_metrics": {
+    "total_hits": 70,
+    "trials": 228,
+    "success": 0.30701754385964913,
+    "mean_iou": 0.2753368202213286
+  },
+  "controls": {
+    "original": {
+      "total_hits": 69,
+      "trials": 228,
+      "success": 0.3026315789473684,
+      "mean_iou": 0.28197704317932176
+    },
+    "same_feedback_filter": {
+      "total_hits": 144,
+      "trials": 228,
+      "success": 0.631578947368421,
+      "mean_iou": 0.5870906088795703
+    },
+    "frozen_crop": {
+      "total_hits": 135,
+      "trials": 228,
+      "success": 0.5921052631578947,
+      "mean_iou": 0.5475119711236481
+    },
+    "anchor": {
+      "total_hits": 69,
+      "trials": 228,
+      "success": 0.3026315789473684,
+      "mean_iou": 0.28197704317932176
+    },
+    "anchor_filter": {
+      "total_hits": 144,
+      "trials": 228,
+      "success": 0.631578947368421,
+      "mean_iou": 0.5870906088795703
+    }
+  },
+  "gate": {
+    "passed": false,
+    "comparator_ceiling": false,
+    "conditions": {
+      "remaining_error_reduction": false,
+      "no_mean_iou_decline": false,
+      "paired_seeds_nonnegative": false,
+      "raw_answer_swap_advantage": false
+    },
+    "required_success": 0.7052631578947368,
+    "raw_success": 0.30701754385964913,
+    "raw_swapped_success": 0.30701754385964913
+  },
+  "gate_admissible": true,
+  "paired_seed_hit_differences": [
+    -24,
+    -25,
+    -25
+  ],
+  "conditional_source_bootstrap_95": {
+    "success": [
+      -0.41228070175438597,
+      -0.23684210526315794
+    ],
+    "mean_iou": [
+      -0.3762515646838791,
+      -0.24782930167232178
+    ]
+  },
+  "initially_correct_episodes": 23,
+  "initially_correct_trials": 69,
+  "initially_correct_harmed": 7,
+  "epochs": 12,
+  "seeds": [
+    551,
+    552,
+    553
+  ],
+  "updates": 13536,
+  "trainable_parameters": 182596,
+  "selected_epochs": [
+    {
+      "family": "anchor",
+      "seed": 551,
+      "raw_epoch": 0,
+      "filtered_epoch": 0
+    },
+    {
+      "family": "feedback",
+      "seed": 551,
+      "raw_epoch": 2,
+      "filtered_epoch": 0
+    },
+    {
+      "family": "anchor",
+      "seed": 552,
+      "raw_epoch": 0,
+      "filtered_epoch": 0
+    },
+    {
+      "family": "feedback",
+      "seed": 552,
+      "raw_epoch": 0,
+      "filtered_epoch": 0
+    },
+    {
+      "family": "anchor",
+      "seed": 553,
+      "raw_epoch": 0,
+      "filtered_epoch": 0
+    },
+    {
+      "family": "feedback",
+      "seed": 553,
+      "raw_epoch": 0,
+      "filtered_epoch": 0
+    }
+  ],
+  "training_integrity": {
+    "paired_initialization_exact": true,
+    "matched_episode_order": true,
+    "matched_trainable_parameters": true,
+    "base_unchanged": true,
+    "reload_exact": true,
+    "anchor_raw_swap_invariant": true,
+    "anchor_features_preserved": true,
+    "response_bits_only_removed": true,
+    "target_kwargs_refused": true
+  },
+  "charged_seconds": 452.3714248340111,
+  "cap_seconds": 1800,
+  "worker_seconds": 107.37142483401112,
+  "peak_sampled_tree_rss_bytes": 415825920,
+  "cleanup": {
+    "clean": true,
+    "forced": false,
+    "remaining_pids": [],
+    "inspection_errors": []
+  },
+  "identity_checks": 3,
+  "matching_live_identities": [],
+  "cached_verifier": {
+    "status": "verified",
+    "fits": 6,
+    "dev_source_pairs": 38,
+    "total_seed_episodes": 228,
+    "feedback_hits": 70,
+    "strongest_control": "same_feedback_filter",
+    "strongest_control_hits": 144,
+    "swapped_raw_hits": 70,
+    "gate_passed": false,
+    "model_calls": 0,
+    "fitting_calls": 0
+  },
+  "confirmation_closed": true,
+  "no_more_automatic_fits": true,
+  "source_bindings": {
+    "video-clarification/outputs/intent-learning-main-20261023/manifest.json": "b5cc36f3a3998adb2778f96180b4d31970949a278bff806214e1ff1627df0788",
+    "video-clarification/outputs/intent-learning-main-20261023/ending.json": "e73c7afde5378f8c5c7296627edb24cf8e80a696804450f3e63880df3df5ba39",
+    "video-clarification/outputs/intent-learning-main-20261023/experiment/result.json": "a2a9d3e03c217fcadb855bab5656746e7a7238d105b92a7fabf81da9846fce3a",
+    "video-clarification/outputs/intent-learning-main-20261023/ledger/state.json": "d28114c43ac6990a9a18c17e16d9fa4080e3af21b8f85c35d172bb4aa941656e"
+  }
+}

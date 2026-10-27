@@ -1,0 +1,25 @@
+{
+  "status": "independently_reconstructed",
+  "objective": 5.902272994759193,
+  "gap_upper_bound": 0.00025997382155028926,
+  "source_pairs": 4,
+  "hits": 8,
+  "episodes": 8,
+  "minimum_positive_negative_logit_margin": 0.190954192302355,
+  "coefficient_maximum": 22.92973610902654,
+  "source_bindings": 16,
+  "input_bindings": 4,
+  "parent_bindings": 7,
+  "identities_checked": 2,
+  "all_owned_ended": true,
+  "manifest_sha256": "1ae028c6ccc7886b70105740d588b0a0144b40e56fa3427ae47eb848f4b36876",
+  "result_sha256": "5a4c1e2bbcf8191267f7b1c98d5c586e2c799af1354a7c453f8b56784d7c4796",
+  "reconstruction_sha256": "49070873c400345b4d839d2423e31852141bd95f2daffa00618994cf3b488c9e",
+  "elapsed_seconds": 0.07748895813710988,
+  "solver_calls": 0,
+  "hidden_forwards": 0,
+  "limits": [
+    "Independent float64 objective/gradient, interval-gap combination and all predictions checked; outward Decimal objective/gradient enclosure generation is separately covered by its analytical process tests and source review.",
+    "A small objective gap does not prove uniqueness of the optimal argmax or held-out benefit."
+  ]
+}

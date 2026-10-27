@@ -1,0 +1,3 @@
+# Optional studio batch worker process-identity dependency.
+# Install after the unchanged main requirements.lock.txt; no model recipe changes.
+psutil==7.2.2

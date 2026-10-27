@@ -1,0 +1,21 @@
+{
+  "reviewer": "Astra",
+  "date": "2026-10-26",
+  "decision": "conditionally justified single separately frozen internal assessment",
+  "prerequisites": [
+    "numerical stage ended cleanly",
+    "both Newton endpoints certified and independently verified",
+    "original geometry and all unchanged scientific inputs verify"
+  ],
+  "scope": "complete original70/24question; all48episodes/bothprecisions/alloriginalmethods/swaps",
+  "boundary": "complete immutable predictions/models/features/identity/source lock before separate model-free label release",
+  "exposure": "if postrelease analysis fails, preserve fixed predictions and mark assessment exposed; no fresh predictions/fits",
+  "fixed": "unchanged original score_locked, comparator order, gates and bootstrap",
+  "cap_seconds": 600,
+  "authority": "current goahead sufficient once prerequisites hold",
+  "limits": [
+    "internalTRAINholdout previously used in aggregatecoverage audits",
+    "development/confirmation remain excluded",
+    "a pass supportsresearch only"
+  ]
+}

@@ -1,0 +1,8 @@
+# Read-only implementation review — September 25
+
+A separate read-only reviewer inspected source exclusions, reference/feature separation, threshold freezing, and restart/budget behavior after the preregistered implementation was frozen. No source-group or oracle-to-feature leakage was found. Two recovery limitations remain:
+
+1. A terminal budget stop leaves only progress rather than a finalized partial dataset. The existing report command cannot report that progress. If a stop occurs, preserve it and explicitly report completion/failures/unattempted cases; do not increase the budget to obtain a completed result. Before future runs, distinguish resumable boundary pauses from terminal budget stops and support audited partial finalization.
+2. Abrupt mid-case interruption is not covered by the normal boundary-pause tests. Ctrl-C during download can leave an unrecorded attempt that the collector would retry. A force-kill during inference can also lose time since the last budget write. Do not resume an abnormally terminated collection automatically: reconcile the interrupted attempt and conservatively account for resource use first. Before future runs, add a durable in-flight marker and interrupted-case recovery tests.
+
+These findings do not invalidate an uninterrupted collection that completes within the recorded limits. The current frozen implementation is retained so implementation hashes and reproduction remain stable; no retrospective protocol change or claim of verified crash recovery is made. The saved workflow tests verify normal between-case pause/resume and handled download failures. They do not verify force-kill recovery.

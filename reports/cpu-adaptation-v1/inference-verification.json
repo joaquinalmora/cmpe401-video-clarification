@@ -1,0 +1,18 @@
+{
+  "baseline_dev": {
+    "qid": 3418,
+    "max_absolute_candidate_difference": 0.0,
+    "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf"
+  },
+  "selected_dev": {
+    "qid": 3418,
+    "max_absolute_candidate_difference": 0.0,
+    "checkpoint_sha256": "d89be830df8f43f5a84812b29c42b4f9d810b51c596267b968670b5c8be0d075"
+  },
+  "split_check": {
+    "train_sources": 16,
+    "dev_sources": 8,
+    "overlap": 0,
+    "official_validation_source_overlap": 0
+  }
+}

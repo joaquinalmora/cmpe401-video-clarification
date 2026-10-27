@@ -1,0 +1,80 @@
+{
+  "status": "complete_verified",
+  "verified_at": "2026-10-20T04:54:27.092300+00:00",
+  "manifest_sha256": "77efeb318365a4a9f8efc4090e59220eb2587ed3dc52093206da01a2ac5a3c50",
+  "result_sha256": "f4064b389a2babfdb28f2e2a8da607a6fe8fd1b86c87ed52294ce2a792ed9875",
+  "ending_sha256": "36cf186e33a44e43fadb62fcab6e6b828a3483947c252e7a32c41dfa160439dc",
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "wall_seconds": 134.70186412497424,
+    "peak_tree_rss_bytes": 470761472,
+    "cleanup": null,
+    "output": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/feedback-study-20261019/study",
+    "config_sha256": "23a8d5dcc5c950cd2b4ba456c86e8adaf8c1f0b8c3e76f8a439dfeab2023e583",
+    "qa": false,
+    "limits": {
+      "window_seconds": 1795.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "charged_seconds": 139.70186412497424,
+  "fits": 6,
+  "epochs_per_fit": 12,
+  "actual_updates": 17352,
+  "saved_checkpoints": 9,
+  "train_sources": 299,
+  "development_sources": 100,
+  "source_bindings": 31,
+  "input_bindings": 5,
+  "all_source_input_bindings_unchanged": true,
+  "historical_freezes": [
+    {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-prepared-20261019/manifest.json",
+      "sha256": "50ae75c7857dbb8b907e26fd265b5a41ffee8e84bbb0547b4ebf58f9eac83c2d",
+      "bindings_unchanged": true
+    },
+    {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-nested-20261019/manifest.json",
+      "sha256": "1fcdd7821ceb9dfe85b856d4d74999d3879967a2ad8fd1b5f7a4d4426674b5ba",
+      "bindings_unchanged": true
+    },
+    {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/feedback-prototype-prepared-20261019/manifest.json",
+      "sha256": "99fc83e14c3d61416f40f4fcb26340d5a4e7339ae78f0fe9859d47584d8b0e24",
+      "bindings_unchanged": true
+    }
+  ],
+  "history_selection_and_training_membership_verified": true,
+  "paired_episodes_identical": true,
+  "independent_gate_recalculation": true,
+  "gate_passed": false,
+  "strongest_control": "query_only_filter",
+  "owned_exits": [
+    {
+      "role": "supervisor",
+      "pid": 95865,
+      "create_time": 1792471924.750211,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "worker",
+      "pid": 95877,
+      "create_time": 1792471925.112048,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "sleep_guard",
+      "pid": 95876,
+      "create_time": 1792471925.106064,
+      "owned_identity_alive": false
+    }
+  ],
+  "old_phase2_state_sha256": "48640c2b7f42ecc40ef977f63d1f8a4b6d719a35885e5c8231b0c506dd9bb729",
+  "official_final_scoring": false,
+  "independent_confirmation": false,
+  "human_benefit_established": false,
+  "no_followup_launched": true
+}

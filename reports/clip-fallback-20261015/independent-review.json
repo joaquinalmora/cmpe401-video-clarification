@@ -1,0 +1,14 @@
+{
+  "results_sha256": "cfcf140419b0be8a7b360d3e046ab2ea659ecdd62ca923b3a9bc41ff5daf8f38",
+  "third_interval_changed": 127,
+  "best_iou_improved": 11,
+  "best_iou_worsened": 9,
+  "only_discordant_correctness_pairs": 4,
+  "exact_two_sided_paired_binomial_p": 0.125,
+  "exact_test_posthoc": true,
+  "percentile_bootstrap95": [
+    0.0078125,
+    0.0625
+  ],
+  "interpretation": "Gate passed, four-event positive pilot; no established superiority or human benefit; exact-method fresh replication warranted before weather."
+}

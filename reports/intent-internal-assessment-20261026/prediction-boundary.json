@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "holdout_labels_refused": true,
+  "fitting_labels_refused": true,
+  "fitting_libraries_refused": {
+    "torch": true,
+    "scipy": true
+  },
+  "readout_score_evaluations": 384,
+  "encoder_calls": 0,
+  "hidden_forwards": 0,
+  "fits": 0,
+  "payload_sha256": "ec225efcb6b1d43b4d4396ae1ead949e663e3b24f122ad9fe925a0a1dde73240",
+  "input_bindings_sha256": "41f1184f45fd07666c178226bb37f62525b33a0bc7b72c860bb4890e4373afd3"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    "new frozen stage selects the same 70 fitting sources and only two incomplete readouts",
+    "expired cutoff refused before activation consumption",
+    "fitting-only worker denies actual holdout-label access",
+    "both readouts certify; existing geometry reused and independently recertified",
+    "no feature re-extraction, predictions, scoring or outcome release",
+    "single-use numerical-stage activation cannot be reset or replayed",
+    "all parent checkpoint bytes preserved",
+    "changed hash-bound warmstart refused before activation consumption",
+    "synthetic certificate admission refusal preserves fitting-only boundary",
+    "changed fitted endpoint cannot bypass result hash lock",
+    "initial objective is independently checked against fixed old weights even after outer hash rebinding",
+    "input_geometry wall limit is actively enforced by scoped supervisor before an endpoint can return",
+    "primary wall limit is actively enforced by scoped supervisor before an endpoint can return"
+  ],
+  "check_count": 13,
+  "synthetic_only": true,
+  "real_data_access": false
+}

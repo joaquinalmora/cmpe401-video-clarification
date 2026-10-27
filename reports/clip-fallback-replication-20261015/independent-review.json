@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "reviewer": "Astra read-only independent cache reconstruction",
+  "results_sha256": "fb9d4fc5fa2b511c9512da289f0ec8011203fbf76da92ef85e47448e3422386d",
+  "cases_verified": 128,
+  "source_hashes_verified": 52,
+  "separate_numpy_selector_max_cosine_discrepancy": 1.67e-16,
+  "frozen_seed420_selection_reproduced": true,
+  "eligible_sources": 1535,
+  "excluded_sources": 1153,
+  "AB_and_direct_unchanged": true,
+  "no_source_overlap_with_pilot_prior_or_official_validation": true,
+  "actual_interval_changes": 125,
+  "paired_counts": [
+    123,
+    122
+  ],
+  "gains": 1,
+  "losses": 2,
+  "best_iou_changes": [
+    9,
+    7
+  ],
+  "raw_ten_miss_rescues": 0,
+  "gate_passed": false,
+  "recommendation": "stopthisvariant; retainoriginalcandidates; no pooledrescue"
+}

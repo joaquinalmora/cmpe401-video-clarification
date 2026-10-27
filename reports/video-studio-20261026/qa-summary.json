@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "regression_tests": 62,
+  "grouped_process_checks": 33,
+  "receipts": [
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-session-complete-QA-20261026/receipt.json",
+      "sha256": "cacdb5b613a8d06324b5c3f8b346529e3ff81628ffdce1aba9883f250ce1174f",
+      "status": "passed",
+      "checks": [
+        "later answer locks6..12 crop, completes8..10 selection and replays without mutating inputs",
+        "unsure/finish/cancel/recovery failure are explicit and terminal; repeated answers refuse",
+        "compatible selection, original tie priority, filter/no-budget/empty-region/miss and failure fallback obey bounded search",
+        "query/video/checkpoint/backend/duration/crop provenance and privileged fields strictly refuse",
+        "hash and stored-state tampering including bool/int substitution refuse replay",
+        "rehashed privileged payloads and illegal transitions still fail; initial event binds request",
+        "strict JSON, lexical Confidential and fresh output constraints preserve artifacts",
+        "all seven pure APIs preserve old in-memory inputs and returned data has no mutable alias"
+      ],
+      "tests": null,
+      "check_count": 8,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-asset-preflight-20261026/receipt.json",
+      "sha256": "1da941d2d88d20e3c84ea666cc4e7908db392bceee3d8f4c33907a0d83136b7e",
+      "status": "passed",
+      "checks": null,
+      "tests": null,
+      "check_count": null,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/model/receipt.json",
+      "sha256": "37c08392e3abb5af0ddf50c5a37147bf768915cabcbe53169c4f8d4d9eb9336f",
+      "status": "passed",
+      "checks": [
+        "12second hashed fixture gives ten initial overlaps and absolute8..10 recovery without model imports",
+        "absolute centered ROI, empty recovery, named failure and bounded slow/deadline fixtures",
+        "source hashes, privileged fields, initial ROI, foreign paths and lexical Confidential refuse",
+        "precreated supervisor directories work and fresh result writes preserve old output",
+        "crop-relative start/end seconds map by offset and strict ROI clipping, not center/width"
+      ],
+      "tests": null,
+      "check_count": 5,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/http/receipt.json",
+      "sha256": "44d68bd694117eddeccf7ce7de0e3f338dcd27b74d955bd03689b7e9f1660744",
+      "status": "passed",
+      "checks": [
+        "generated video search, one reply, bounded recovery and deterministic downloaded-trace replay",
+        "untrusted Host cannot address local studio",
+        "one workspace cannot have concurrent studio servers",
+        "internal stage entrypoint cannot bypass canonical session/call ownership",
+        "same-origin exact bounded JSON API refuses traversal, duplicate fields and privileged injection",
+        "configured video supports exact byte ranges/HEAD and assets expose only allowed files",
+        "sealed worker artifacts, replay versions, immutable ledger and ended identities verify"
+      ],
+      "tests": null,
+      "check_count": null,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/lifecycle/receipt.json",
+      "sha256": "534a55a5d44f4da7b3055a401c50718c4e94c73ada8caa6028052c87ae8f216f",
+      "status": "passed",
+      "checks": [
+        "cancellation closes the owned worker and accounts its issued request",
+        "abrupt studio parent death stops descendants without orphaning the model stage",
+        "twenty synthetic sessions consume persistent quota across server restart",
+        "a byte change to completed worker evidence refuses verification"
+      ],
+      "tests": null,
+      "check_count": null,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/pipeline/receipt.json",
+      "sha256": "59d69d65e988328421ca306817251d4d84318ba791fec487cca5256345c15eaf",
+      "status": "passed",
+      "checks": [
+        "real mode requires current QA readiness before creating or processing a workspace",
+        "one public command completes the fixed generated-video pipeline, replay and owned-resource closure"
+      ],
+      "tests": null,
+      "check_count": null,
+      "scope": null
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/view/receipt.json",
+      "sha256": "f73d05aefd6b16e1deb57ec84573b4aebd69a717220a59a89a6c1781c5db8590",
+      "status": "passed",
+      "checks": [
+        "Initial result uses shown interval while selected is null",
+        "Recovery is busy and prevents repeated answers while remaining cancellable",
+        "Completed recovery shows the new interval with no further reply",
+        "Unresolved result never silently reuses the initial selected moment",
+        "Cancellation clears result playback and further refinement",
+        "Failed worker remains an explicit failure with actionable text",
+        "Unsure keeps the original result without claiming confirmation"
+      ],
+      "tests": null,
+      "check_count": null,
+      "scope": "UI presenter subprocess checks; browser and media playback not verified"
+    },
+    {
+      "local_receipt": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/video-studio-readiness-20261026/regression.json",
+      "sha256": "a11637d3469c8a6057964bf4ddeed8f6cfee402aaed231e135249c110755f1fd",
+      "status": "passed",
+      "checks": null,
+      "tests": 62,
+      "check_count": null,
+      "scope": null
+    }
+  ]
+}

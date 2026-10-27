@@ -1,0 +1,74 @@
+{
+  "status": "verified_complete",
+  "run_dir": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-audit-terminal-20261023T205108480574Z",
+  "informative_sources": {
+    "train": 94,
+    "development": 38
+  },
+  "development_response_counts": {
+    "earlier": 25,
+    "later": 18,
+    "overlap": 33
+  },
+  "development_sources_with_strongest_control_error": 22,
+  "strongest_control": "same_feedback_filter",
+  "strongest_control_rate": 0.631578947368421,
+  "cheap_control_only_remaining_error_target": 0.7052631578947368,
+  "controls": {
+    "original": {
+      "hits": 23,
+      "episodes": 76,
+      "source_pairs": 38,
+      "success": 0.3026315789473684,
+      "mean_iou": 0.28197704317932176
+    },
+    "same_feedback_filter": {
+      "hits": 48,
+      "episodes": 76,
+      "source_pairs": 38,
+      "success": 0.631578947368421,
+      "mean_iou": 0.5870906088795703
+    },
+    "frozen_crop": {
+      "hits": 45,
+      "episodes": 76,
+      "source_pairs": 38,
+      "success": 0.5921052631578947,
+      "mean_iou": 0.5475119711236481
+    }
+  },
+  "screening": {
+    "candidate_sources": 400,
+    "eligible_sources": 132,
+    "answers_coincide": 65,
+    "missing_predictions": 0,
+    "no_separated_pair": 83,
+    "confirmation_not_inspected": 120
+  },
+  "paired_episodes": 264,
+  "original_sources": 197,
+  "charged_seconds": 1528.1201201251242,
+  "family_cap_seconds": 2400,
+  "supervised_worker_seconds": 883.1201201251242,
+  "peak_sampled_tree_rss_bytes": 1546944512,
+  "payload_bytes": 2243243987,
+  "required_source_support_passed": true,
+  "owned_identity_checks": 379,
+  "matching_live_processes": [],
+  "core_offline_verifier": "passed",
+  "fitting_activated": false,
+  "confirmation_outcomes_closed": true,
+  "source_and_outcome_bindings": {
+    "outputs/intent-audit-terminal-20261023T205108480574Z/manifest.json": "199d983da683cf0d498e4ed574185b844bd62e428d72bf50535cff0373ca4dd1",
+    "outputs/intent-audit-terminal-20261023T205108480574Z/ending.json": "2975fb6ee0f0324a52ede09ede3eee29bfab180bb2324b7f0efa951dfd4c0f29",
+    "outputs/intent-audit-terminal-20261023T205108480574Z/launcher-ending.json": "5357a880c24da82969ac0cf4ed57a6b20013879e9df2fd7ddf609b4693f17ed4",
+    "outputs/intent-audit-terminal-20261023T205108480574Z/ledger/state.json": "d031d93d1ae11e669bfd63e6d548d01702fc268b1bc77df6086ae0c33f3451ce",
+    "outputs/intent-audit-terminal-20261023T205108480574Z/preflight/feasibility.json": "3d6ccbf4c45218df7581fe288aabdb626b54a5d755d185bebca0894d7d4bfe3e"
+  },
+  "limitations": [
+    "Annotation-enriched conditional simulated-intent cohort; not natural-query prevalence or actual human benefit.",
+    "All responses and targets derive from frozen annotations, not participants.",
+    "Support floors and22 remaining-error sources do not establish statistical power.",
+    "No new learned comparison or independent confirmation completed."
+  ]
+}

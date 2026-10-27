@@ -1,0 +1,40 @@
+{
+  "status": "passed_complete_partial_train_capacity",
+  "reviewer": "Astra oracle intent_design",
+  "source_hashes": 67,
+  "input_hashes": 11,
+  "parent_provenance_hashes": 4,
+  "output_hashes": 27,
+  "checkpoint_hashes": 2,
+  "snapshots_reconstructed": 14,
+  "selected_intervals_recomputed": 224,
+  "seeded_update_order_entries": 3200,
+  "capacity": {
+    "fully_resolved_pairs": 1,
+    "source_count": 4
+  },
+  "feedback_hits": 5,
+  "swapped_feedback_hits": 3,
+  "anchor_hits": 4,
+  "anchor_resolved_pairs": 0,
+  "worker_seconds": 24.513215749990195,
+  "peak_sampled_tree_rss_bytes": 391872512,
+  "charged_seconds": 234.5132157499902,
+  "cap_seconds": 600,
+  "recommendation": "Close this fixed diagnosis; no extra epochs, subsets or return to exposed development selection. Next priority is fresh-environment reproduction.",
+  "checks": [
+    "source/input/output/checkpoint/provenance hashes",
+    "independent14snapshot interval/IoU/pair reconstruction",
+    "exact3200seeded update-order entries",
+    "paired initialization receipts and final/reload equality",
+    "exact paired swaps and anchor invariance",
+    "fixed final endpoint and resource/activation ledger"
+  ],
+  "limits": [
+    "TRAIN-only partial capacity, not generalization or full memorization",
+    "no model forwards or tensor recreation during review",
+    "parent provenance containers hashed without parsing outcomes",
+    "swaps mechanically related, not independent statistical evidence"
+  ],
+  "result_sha256": "2e48bf0b0333fede8f9429bda53456ad11ae076d3f0ad7ff05f2476012eda423"
+}

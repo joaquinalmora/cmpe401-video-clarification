@@ -1,0 +1,64 @@
+usage: ego4d [-h] [-o OUTPUT_DIRECTORY] [--datasets DATASETS [DATASETS ...]]
+             [--benchmarks [BENCHMARKS ...]] [--annotations [ANNOTATIONS ...]]
+             [--metadata] [--no-metadata] [--manifest] [--bypass-existing]
+             [--skip-s3-checks] [--version VERSION]
+             [--aws_profile_name AWS_PROFILE_NAME]
+             [--universities {bristol,cmu,frl_track_1_public,georgiatech,iiith,indiana,kaust,minnesota,nus,sfu,unc,unict,utokyo,uniandes,cmu_africa,upenn,fair} [{bristol,cmu,frl_track_1_public,georgiatech,iiith,indiana,kaust,minnesota,nus,sfu,unc,unict,utokyo,uniandes,cmu_africa,upenn,fair} ...]]
+             [-y] [--video_uids VIDEO_UIDS [VIDEO_UIDS ...] | --video_uid_file
+             VIDEO_UID_FILE] [--manifest-override-path MANIFEST_OVERRIDE_PATH]
+             [--list-datasets]
+
+Command line tool to download Ego4D datasets from Amazon S3
+
+options:
+  -h, --help            show this help message and exit
+  -o OUTPUT_DIRECTORY, --output_directory OUTPUT_DIRECTORY
+                        A local path where the downloaded files and metadata
+                        will be stored
+  --datasets DATASETS [DATASETS ...]
+                        The datasets to download: 'full_scale', 'annotations',
+                        etc. The datasets will be stored in folders in the
+                        output directory with the name of the dataset (e.g.
+                        output_dir/full_scale/).
+  --benchmarks [BENCHMARKS ...]
+                        The benchmarks to download dataset subsets of: 'EM',
+                        'FHO', 'AV'
+  --annotations [ANNOTATIONS ...]
+                        (Currently unsupported) If passed without arguments,
+                        downloads all annotations. Otherwise, a list of
+                        specific annotations to pass, e.g. narration, fho,
+                        moments, vq, nlq, av
+  --metadata            Download the primary ego4d.json to the folder root.
+                        (Default: True)
+  --no-metadata         Bypass downloading the primary ego4d.json.
+  --manifest            Downloads the video manifest. (True by default, only
+                        relevant if you want only the manifest.)
+  --bypass-existing     Bypass existing files without checking file
+                        versions/sizes.
+  --skip-s3-checks      Skips initial check that files are present on S3
+                        before downloading. Download size estimates are
+                        disabled with this flag.
+  --version VERSION     A version identifier - i.e. 'v1', 'v2', 'v2_1'
+  --aws_profile_name AWS_PROFILE_NAME
+                        Defaults to 'default'. Specifies the AWS profile name
+                        from ~/.aws/credentials to use for the download
+  --universities {bristol,cmu,frl_track_1_public,georgiatech,iiith,indiana,kaust,minnesota,nus,sfu,unc,unict,utokyo,uniandes,cmu_africa,upenn,fair} [{bristol,cmu,frl_track_1_public,georgiatech,iiith,indiana,kaust,minnesota,nus,sfu,unc,unict,utokyo,uniandes,cmu_africa,upenn,fair} ...]
+                        List of university IDs. If specified, only UIDs from
+                        the S3 buckets belonging to the listed universities
+                        will be downloaded. A full list of university IDs can
+                        be found in the ego4d/cli/universities.py file.
+  -y, --yes             If this flag is set, then the CLI will not show a
+                        prompt asking the user to confirm the download. This
+                        is so that the tool can be used as part of shell
+                        scripts.
+  --video_uids VIDEO_UIDS [VIDEO_UIDS ...]
+                        List of video UIDs to be downloaded. If not specified,
+                        all relevant UIDs will be downloaded.
+  --video_uid_file VIDEO_UID_FILE
+                        Path to a whitespace delimited file that contains a
+                        list of UIDs. Mutually exclusive with the video_uids
+                        flag.
+  --manifest-override-path MANIFEST_OVERRIDE_PATH
+                        Override the manifest with the specified path. Only
+                        relevant if exactly 1 dataset is specified
+  --list-datasets       List the available datasets

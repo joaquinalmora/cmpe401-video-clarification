@@ -1,0 +1,38 @@
+{
+  "primary": {
+    "certificate_gap": 0.00038103318087243223,
+    "adequate": true,
+    "wall_seconds": 22.879503291798756,
+    "solver": {
+      "starting_objective": 6.614433561027113,
+      "starting_working_gap": 0.47553467030821917,
+      "final_working_gap": 0.0003809331808284976,
+      "accepted_steps": 5,
+      "fallbacks": 0,
+      "evaluations": 11,
+      "termination": "working_gap_reached",
+      "optimization_seconds": 0.1268804999999702
+    },
+    "maximum_abs_coefficient": 1000.0,
+    "final_objective": 6.61407483957854,
+    "posterior_old_point_gap_upper_bound": 0.0007397546294534153
+  },
+  "answer_blind": {
+    "certificate_gap": 5.6950532089659844e-05,
+    "adequate": true,
+    "wall_seconds": 22.382615874987096,
+    "solver": {
+      "starting_objective": 7.349339138304501,
+      "starting_working_gap": 0.14286366521000532,
+      "final_working_gap": 5.6850532216335875e-05,
+      "accepted_steps": 2,
+      "fallbacks": 0,
+      "evaluations": 5,
+      "termination": "working_gap_reached",
+      "optimization_seconds": 0.05210129194892943
+    },
+    "maximum_abs_coefficient": 254.84186209456635,
+    "final_objective": 7.349331916392479,
+    "posterior_old_point_gap_upper_bound": 6.417244411149882e-05
+  }
+}

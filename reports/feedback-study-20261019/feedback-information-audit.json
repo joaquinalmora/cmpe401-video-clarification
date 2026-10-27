@@ -1,0 +1,45 @@
+{
+  "status": "posthoc_descriptive_information_audit",
+  "training_per_rank": {
+    "1": {
+      "overlap": 212,
+      "unsure": 84,
+      "earlier": 2,
+      "later": 1
+    },
+    "5": {
+      "earlier": 103,
+      "unsure": 54,
+      "overlap": 92,
+      "later": 50
+    },
+    "10": {
+      "earlier": 112,
+      "later": 92,
+      "unsure": 36,
+      "overlap": 59
+    }
+  },
+  "training_per_fit_12_epochs": {
+    "overlap": 1452,
+    "unsure": 696,
+    "earlier": 868,
+    "later": 572
+  },
+  "trainable_updates_per_fit": 2892,
+  "development_responses": {
+    "unsure": 29,
+    "overlap": 71
+  },
+  "original_misses_by_response": {
+    "overlap": 4,
+    "unsure": 8
+  },
+  "fixed_unsure_hits": 21,
+  "maximum_attainable_hit_rate_with_unsure_bypass": 0.92,
+  "strongest_control_hit_rate": 0.9033333333333333,
+  "required_rate_to_clear_frozen_gate": 0.9333333333333333,
+  "frozen_gate_attainable_on_this_split": false,
+  "frozen_gate_changed": false,
+  "interpretation": "Training contains directional episodes; clean natural development does not. Frozen gate is structurally unattainable against the measured strongest control under exact unsure bypass. Learned feedback also trails raw ordinary adaptation, so the lack of incremental benefit does not depend on that gate. This is a benchmark/feedback limitation, not a proof against feedback learning."
+}

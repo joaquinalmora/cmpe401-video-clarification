@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "archive_sha256": "3fe47ae723d873196271c42a250997c3b4bea249e7b842919b13f8fd0abbe27e",
+  "absent_dependencies": {
+    "numpy": true,
+    "scipy": true,
+    "torch": true,
+    "tensorflow": true,
+    "psutil": true,
+    "requests": true
+  },
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-I",
+    "-B",
+    "outputs/long-video-replay-deliverable-20261027/extracted/replay/replay.py",
+    "--output",
+    "outputs/long-video-replay-deliverable-20261027/copied-replay.json"
+  ],
+  "returncode": 0,
+  "replay": {
+    "status": "verified",
+    "evidence_mode": "real_models_generated_video",
+    "coarse_frames": 150,
+    "events": 5,
+    "selected": {
+      "start": 111.92518615722656,
+      "end": 143.73040771484375,
+      "origins": [
+        {
+          "window_id": 0,
+          "candidate_rank": 1,
+          "score": 0.03584582731127739
+        }
+      ]
+    },
+    "max_cosine_or_mean_difference": 0.0,
+    "new_model_calls": 0,
+    "encoder_reproduction": false,
+    "quality_scored": false,
+    "manifest_sha256": "7bbd9ee2e30a3a0a206915f6041f728af5c617296323213fd182a67848660995",
+    "scope": "Recorded feature arithmetic and coordinator decisions; unsigned local integrity hashes"
+  },
+  "new_model_calls": 0
+}

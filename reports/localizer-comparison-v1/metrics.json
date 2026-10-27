@@ -1,0 +1,50 @@
+{
+  "paired_count": 30,
+  "planned_count": 30,
+  "failures": 0,
+  "unattempted": 0,
+  "scope": "Fresh to this project evaluation; official validation informed upstream checkpoint selection. Not an independent untouched test set. CLIP pretraining exposure unknown. Mirror equivalence to original media not independently authenticated.",
+  "baseline": {
+    "planned_queries": 30,
+    "completed_queries": 30,
+    "coverage": 1.0,
+    "recall_at_1_iou_0_5_completed": 0.5333333333333333,
+    "recall_at_3_iou_0_5_completed": 0.6333333333333333,
+    "mean_top1_iou_completed": 0.50274777464861,
+    "recall_at_1_iou_0_5_all_planned": 0.5333333333333333,
+    "recall_at_3_iou_0_5_all_planned": 0.6333333333333333
+  },
+  "adapted": {
+    "planned_queries": 30,
+    "completed_queries": 30,
+    "coverage": 1.0,
+    "recall_at_1_iou_0_5_completed": 0.5666666666666667,
+    "recall_at_3_iou_0_5_completed": 0.7,
+    "mean_top1_iou_completed": 0.49916463204685885,
+    "recall_at_1_iou_0_5_all_planned": 0.5666666666666667,
+    "recall_at_3_iou_0_5_all_planned": 0.7
+  },
+  "transitions": {
+    "both_match": 16,
+    "both_miss": 13,
+    "improved": 1,
+    "regressed": 0
+  },
+  "recall_difference": {
+    "estimate": 0.03333333333333333,
+    "paired_bootstrap_95_percentile": [
+      0.0,
+      0.1
+    ]
+  },
+  "mean_iou_difference": {
+    "estimate": -0.0035831426017510428,
+    "paired_bootstrap_95_percentile": [
+      -0.02698754369302818,
+      0.013500277077115699
+    ]
+  },
+  "mcnemar_exact_two_sided_p": 1.0,
+  "freeze_sha256": "5ac07a9dd84760c9b61b60940f326e72aaea6a91402e80de29389a38261569f7",
+  "predictions_sha256": "9d614f4db93fcc271511089b91be5e42f9dde9dfbe688d0d6ac58a42b8ec09bd"
+}

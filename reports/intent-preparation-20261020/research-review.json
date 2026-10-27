@@ -1,0 +1,27 @@
+{
+  "reviewer": "/root/video_next_research",
+  "model": "gpt-6-astra",
+  "status": "usable_after_identity_fix_and_E2E",
+  "findings": [
+    {
+      "issue": "Source-only prediction identity could accept another clip/query anchor",
+      "resolution": "Required and checked exact source/vid/qid against frozen selected row; missing/same-source wrong-query/wrong-clip refused in final E2E"
+    }
+  ],
+  "design_matches": [
+    "source draw before eligibility",
+    "fixed query/pair before predictions",
+    "conditional target semantics",
+    "label/value separation",
+    "confirmation rejection",
+    "support floors",
+    "attainable relative-error arithmetic"
+  ],
+  "limits": [
+    "Exclusion completeness and upstream provenance still need independent verification",
+    "Control execution/information parity untested",
+    "No collection, inference or fitting activated"
+  ],
+  "verification_sha256": "55478c7dc5b5e61503b802b31367b67059cc2185beaf704bdda3d737051ddba3",
+  "no_additional_review_loop_required": true
+}

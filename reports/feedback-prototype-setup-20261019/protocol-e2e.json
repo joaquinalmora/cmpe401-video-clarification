@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "mode": "synthetic_metadata_only",
+  "checks": [
+    "all-reference unanimity and ambiguous feedback",
+    "touching boundaries and invalid references",
+    "same-feedback filter and deterministic original fallback",
+    "outward rounding for fractional boundaries",
+    "overlap context and non-even duration",
+    "2m clock mapping then relation enforcement",
+    "nonfinite crop predictions refused",
+    "original-first score ties",
+    "zero-region and unsure bypass"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_feedback_protocol.py"
+}

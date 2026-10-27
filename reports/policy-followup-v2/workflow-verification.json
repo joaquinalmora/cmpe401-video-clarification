@@ -1,0 +1,27 @@
+{
+  "command": ".venv/bin/python run.py test",
+  "exit_code": 0,
+  "tests_run": 50,
+  "test_log_sha256": "8556bd3879a125fd688f3eeaa837086619bffb8624e1f13bb5e86af39c3c49e3",
+  "workflow_test_sha256": "de5c6b484aeafa3904f0a3e46d2efcea9e53a5a8f8f4741c73ecfb4509dc4677",
+  "implementation_hashes": {
+    "followup.py": "994349d0b9a5ad13c708719aa1731632d4af9c8a66b6506430e52096f275cc8e",
+    "policy.py": "5770a4d0d1c5519016b830ba4be1168dfea1c66e527a63504639ce64e16004d7",
+    "data.py": "d8c06e78f94865b464149cf306dac486a2ebcc5e0a1985fb21b87705f869d5e5",
+    "interaction.py": "00a1a1146aa0e236fd20425e4bde1f01458cae9a5ecf16000e830f7efe6a5740",
+    "inference.py": "3cba15d181613772f9eb69f10ad6a89420292eef33c7fd2e43065821037814ed",
+    "metrics.py": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1"
+  },
+  "offline_e2e": "Prepare, development collection, threshold freeze, evaluation collection, report and exact evidence reproduction on synthetic local fixtures; no real human answers.",
+  "regressions": [
+    "source exclusions",
+    "evaluation freeze gate",
+    "immutable freeze",
+    "reference/model tampering",
+    "class/coverage stop gates",
+    "cumulative budget across restart and stages",
+    "retained failures without retry",
+    "exact evidence reproduction"
+  ],
+  "real_experiment_status": "Development collection started; this file verifies implementation, not research benefit."
+}

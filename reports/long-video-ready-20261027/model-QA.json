@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": [
+    "Actual300s frames create150 explicit synthetic global vectors with provenance and zero ML imports/forwards",
+    "Separate synthetic long-window retrieval returns local150s/60s coordinates without relaxing the old12s backend",
+    "Foreign bytes/duration/backend, privileged fields, recovery/global-region confusion and expired deadlines refuse results"
+  ],
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "live_path_executed": false,
+  "source_sha256": {
+    "src/clarify_video/long_video_model.py": "c2c60f4fe01ba87d80f14f6ad59e79d2b1f93a458847553cd0acd2687713c2fa",
+    "tests/e2e_long_video_model.py": "52c661b3c47ac924893194b9548987849df3e2dbf1627f34c9795fe888320f89"
+  }
+}

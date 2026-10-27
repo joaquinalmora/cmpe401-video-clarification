@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "check_count": 14,
+  "checks": [
+    "pure cached controls have unchanged AST, tie/fallback/category behavior and actual Torch import denial",
+    "out-of-output numerical argument refused before manifest reading",
+    "source tamper/staleness refused before activation or exposure",
+    "input tamper/staleness refused before activation or exposure",
+    "model tamper/staleness refused before activation or exposure",
+    "stale tamper/staleness refused before activation or exposure",
+    "numerically ineligible completed parent refuses assessment admission",
+    "incomplete48episode prediction payload blocks lock, family claim and label release",
+    "complete immutable48episode prediction lock precedes label release",
+    "actual label refusal and384counted readouts with no fitting/encoder imports",
+    "unchanged model-free scoring and closed development/confirmation",
+    "same numerical-family exposure claim blocks fresh-output retry",
+    "post-release failure retains immutable predictions, records exposure and prevents fresh family retry",
+    "single-use activation and byte-identical original/numerical parent stages"
+  ],
+  "synthetic_only": true,
+  "real_data_access": false
+}

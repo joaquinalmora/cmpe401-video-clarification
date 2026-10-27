@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "check_count": 10,
+  "checks": [
+    "all1890 plans/243cells/972aggregates/136080rows retain known unfavorable matched result",
+    "actual planner label-open refusal and immutable lock before separate scoring",
+    "single-use activation refuses replay",
+    "missing episode/malformed membership/target injection refused; incomplete1890plan lock blocks label release",
+    "stale cutoff refuses before consuming activation",
+    "changed source binding refuses before activation",
+    "lexical Confidential and existing-output refusal preserve prior evidence",
+    "changed frozen target-free input refuses verification",
+    "pair-mean source harm is distinguished from any negative intended-target episode",
+    "immutable owned-process evidence is required for complete verification"
+  ],
+  "synthetic_only": true,
+  "real_parent_access": false,
+  "model_calls": 0,
+  "fits": 0
+}

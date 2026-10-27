@@ -1,0 +1,54 @@
+{
+  "status": "independently_reconstructed",
+  "source_bindings": 12,
+  "input_bindings": 2,
+  "parent_bindings": 98,
+  "metrics": {
+    "original": {
+      "hits": 60,
+      "episodes": 188,
+      "fully_covered_pairs": 0,
+      "sources": 94,
+      "mean_iou": 0.28652550623601103
+    },
+    "filter": {
+      "hits": 110,
+      "episodes": 188,
+      "fully_covered_pairs": 27,
+      "sources": 94,
+      "mean_iou": 0.5197472229517929
+    },
+    "candidate_oracle": {
+      "hits": 129,
+      "episodes": 188,
+      "fully_covered_pairs": 40,
+      "sources": 94,
+      "mean_iou": 0.6119406463688486
+    },
+    "compatible_oracle": {
+      "hits": 127,
+      "episodes": 188,
+      "fully_covered_pairs": 38,
+      "sources": 94,
+      "mean_iou": 0.5990514820198329
+    }
+  },
+  "filter_errors": {
+    "total": 78,
+    "candidate_repairable": 19,
+    "compatible_repairable": 17,
+    "uncovered": 59,
+    "covered_but_relation_excluded": 2
+  },
+  "identities_checked": 2,
+  "all_owned_ended": true,
+  "manifest_sha256": "cb63a5f4e364267d3964cdb95e6440c386a1f6b642ebdc774b7764566c2313d7",
+  "result_sha256": "be0cdead096d11d25178d02b12f8d7e70a12fe1fcd3069bd283efa8cb79e3e6f",
+  "ending_sha256": "d0cd731f369d7b183ddcb90f4913da1188f1273df004c09352e7ce9cb8ef06df",
+  "reconstruction_sha256": "6c2d2487f718b7286d32e3f6b568d0e959fdd853019259e7ceecbb9b95f41e4c",
+  "elapsed_seconds": 0.036302541848272085,
+  "model_calls": 0,
+  "fitting_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false
+}

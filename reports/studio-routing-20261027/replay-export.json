@@ -1,0 +1,22 @@
+{
+  "status": "replayed",
+  "scope": "studio-routing-portable-replay-v1",
+  "sources": 70,
+  "episodes": 140,
+  "trace_count": 560,
+  "copied_engine_imports_verified": true,
+  "third_party_dependencies_available": {
+    "numpy": true,
+    "scipy": false,
+    "torch": false,
+    "tensorflow": true
+  },
+  "inference_calls": 0,
+  "simulated_replies": true,
+  "synthetic_fixture": false,
+  "reused_train": true,
+  "quality_scored": false,
+  "claim": "Recorded target-free decision replay only; no encoder, accuracy or human-benefit reproduction.",
+  "zip_sha256": "01df23a4a7dda66a9f7e7341dd75f08502a11bc96f8cff7ba0ab5d19f88bedec",
+  "manifest_sha256": "4124dd6111e2f0788975cf1b5db3bbc126bf6be77303f62472a3820b06a49730"
+}

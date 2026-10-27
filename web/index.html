@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moment — CMPE 401 video review</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">moment<span> / video search lab</span></a><span class="course">CMPE 401 · working pilot</span></header>
+  <main>
+    <aside>
+      <div class="queue-heading"><h1>Review queue</h1><span id="progress">Loading…</span></div>
+      <p class="muted">A fixed sample of short videos. Your judgments are saved in this browser.</p>
+      <nav id="queue" aria-label="Video review queue"></nav>
+      <button id="export" class="secondary" disabled>Export review labels</button>
+    </aside>
+    <section class="workspace" aria-labelledby="query">
+      <div id="error" role="alert" hidden></div>
+      <div id="content" hidden>
+        <div class="eyebrow"><span id="case-number"></span><span>Original model predictions</span></div>
+        <h2 id="query"></h2>
+        <p class="intro">Watch the clip, then compare the suggested moments. Does the request identify one event clearly?</p>
+        <video id="player" controls preload="metadata" aria-label="Video to review"></video>
+        <div class="player-footer"><span id="playing">Full video</span><button id="full-video" class="text-button">Watch full video</button></div>
+        <div class="section-heading"><h3>Candidate moments</h3><span>Click a card to preview</span></div>
+        <div id="candidates" class="candidates"></div>
+        <p class="muted tiny">Scores are uncalibrated model scores, not probabilities of correctness. These predictions are unchanged by your feedback.</p>
+        <form id="review-form" class="review-form">
+          <div class="section-heading"><h3>Your review</h3><span id="saved" role="status"></span></div>
+          <div class="fields">
+            <label>How clear is the request?
+              <select id="ambiguity" required>
+                <option value="">Choose a judgment…</option>
+                <option value="clear">Clear — one intended event</option>
+                <option value="ambiguous">Ambiguous — different interpretations</option>
+                <option value="multiple_valid">Several valid moments — no clarification needed</option>
+                <option value="absent">Requested event seems absent</option>
+                <option value="unsure">Unsure / cannot judge</option>
+              </select>
+            </label>
+            <label>Which candidate matches best?
+              <select id="choice" required>
+                <option value="">Choose a result…</option>
+                <option value="1">Candidate 1</option><option value="2">Candidate 2</option><option value="3">Candidate 3</option>
+                <option value="multiple">More than one is valid</option><option value="none">None of these</option><option value="unsure">Unsure</option>
+              </select>
+            </label>
+          </div>
+          <label>What would a useful clarification ask? <span class="muted">Optional</span>
+            <textarea id="question" rows="2" maxlength="1000" placeholder="Only suggest a distinction you can actually see in the video."></textarea>
+          </label>
+          <label>Notes <span class="muted">Optional</span><textarea id="notes" rows="2" maxlength="2000" placeholder="Missing candidates, confusing boundaries, or a query that needs rewriting…"></textarea></label>
+          <div class="actions"><button type="submit" class="primary">Save review & continue <span aria-hidden="true">→</span></button><span class="muted tiny">Human annotation · no model training yet</span></div>
+        </form>
+        <details id="reference"><summary>Show dataset reference after reviewing</summary><p id="reference-text"></p><p class="muted tiny">Opening this marks the current review as reference-exposed. The reference is not a label for whether clarification is useful.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>Local research prototype · pretrained localization + manual review · learned clarification is the next experiment.</footer>
+</body>
+</html>

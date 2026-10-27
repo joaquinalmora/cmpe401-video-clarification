@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "source": "docs/paper/selective-clarification-20261023-scoped.tex",
+  "source_sha256": "c116c51c98c63cada231c57dba938921d905d45ae70e93f8f6a5e077b5acd8ae",
+  "pdf": "output/pdf/selective-clarification-review-20261023-scoped.pdf",
+  "pdf_sha256": "ac605d1984f07c921e6330274b90b3ec80be8e04c5d501957f8247deee869bd8",
+  "pages": 6,
+  "double_column": true,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "new_quality_scoring": false,
+  "change": "Engineering status revised: scoped supervision accepted; media DNS readiness prevents real activation. Scientific results unchanged.",
+  "historical_versions_preserved": true
+}

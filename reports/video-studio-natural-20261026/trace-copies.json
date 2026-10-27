@@ -1,0 +1,29 @@
+{
+  "status": "byte_identical",
+  "files": [
+    {
+      "path": "always_search.json",
+      "sha256": "ca6e27c4c32e69210548560f1a17e176beb0d3373644d691ff61978203572c26",
+      "bytes": 5611
+    },
+    {
+      "path": "filter.json",
+      "sha256": "eee1f697f74de6f14cc304f25e45b30110496362d764126fb9a6d01a3ee6b744",
+      "bytes": 3299
+    },
+    {
+      "path": "original.json",
+      "sha256": "f70cc6d76fbe3c7d1b80dc0d7e727702dfaf480de28b251ef630e2c47a91d799",
+      "bytes": 3270
+    },
+    {
+      "path": "recover_if_empty.json",
+      "sha256": "380b668a8a957dfef00dd9fe08121512649801984690a40c21eb67af3ed26ad4",
+      "bytes": 3319
+    }
+  ],
+  "verification": "Same bytes as all four traces already replayed in the stdlib-only portable bundle",
+  "third_party_media": false,
+  "targets": false,
+  "human_answers": false
+}

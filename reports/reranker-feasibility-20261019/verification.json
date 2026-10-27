@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "date": "2026-10-19",
+  "verified_at": "2026-10-19T17:25:44.286357+00:00",
+  "scope": "timing feasibility only",
+  "source_count": 399,
+  "timing_sources": 32,
+  "supervised_wall_seconds": 2.375856874976307,
+  "charged_seconds_including_setup": 7.375856874976307,
+  "peak_sampled_tree_rss_bytes": 593821696,
+  "projected_scientific_seconds": 101.56691855403187,
+  "proposed_scientific_cap_seconds": 1800,
+  "feasibility_pass": true,
+  "source_bindings_verified": 16,
+  "owned_process_liveness": {
+    "supervisor": false,
+    "worker": false,
+    "sleep_guard": false
+  },
+  "global_heavy_slot_available": true,
+  "real_models_fitted": 0,
+  "quality_metrics_measured": false,
+  "reference_targets_computed": false,
+  "scientific_run_authorized": false,
+  "full_nested_executor_implemented": false,
+  "astra_independent_receipt_review": "Passed: timing formula, shape/seeds, source/config bindings, ledger arithmetic and successful ending receipt independently reconciled.",
+  "limitations": [
+    "Timing is an estimate under current local-cache conditions.",
+    "RSS is sampled, not continuous.",
+    "No quality, learned improvement, human benefit or SOTA evidence.",
+    "104-fit nested executor and synthetic E2E must be prepared/frozen before a separately authorized scientific stage."
+  ],
+  "evidence_sha256": {
+    "outputs/reranker-prepared-20261019/manifest.json": "50ae75c7857dbb8b907e26fd265b5a41ffee8e84bbb0547b4ebf58f9eac83c2d",
+    "outputs/reranker-prepared-20261019/activation.json": "5c26a3d867520532cbe00f8bd89da23dbad74a0fa867119e360800603fbd66af",
+    "outputs/reranker-prepared-20261019/activation-consumed.json": "604f001d3d8987f563ba4e6bd1ec187232b76dfa424f656fce82d8a2c8ba3b1e",
+    "outputs/reranker-prepared-20261019/pilot-ending.json": "ee57b2021452f853c39b57d7aad8e8d0f2b1724b49cfed81e3fe6ad5b079ab20",
+    "outputs/reranker-prepared-20261019/ledger/plan.json": "939602e1bfdcc29ee90dd6024787fca536a082c7c5e7ad34c17cdc3f59f400be",
+    "outputs/reranker-prepared-20261019/ledger/state.json": "9d346665132724cd9cda42cc76b4503a04a8a3bc68197255f4f5a4533842282f",
+    "outputs/reranker-prepared-20261019/pilot/config.json": "87a73d8b4cf7835af8f6ca78ea125de03c2856e1851df25490a6a83928640503",
+    "outputs/reranker-prepared-20261019/pilot/launch.json": "7bdd0961c2a3ecd625607f7e88c436eb0d47b7710171f7e06d47c6eaa0aa21bb",
+    "outputs/reranker-prepared-20261019/pilot/result.json": "0bb377563eeabf0c8d14a9c4edc39fe3a15c7ce68676992ecebdae0b50f071ca",
+    "outputs/reranker-prepared-20261019/pilot/control.json": "3a7cc2a7aea0e878763ef3c6d535bb5f36057079412767927c64f326da5ffb13",
+    "outputs/reranker-prepared-20261019/pilot/feature-identities.json": "d1394dc68c0cad576e02eaf1fa86150b108d6052248edd975665f524b2f0a5e5",
+    "outputs/reranker-prepared-20261019/pilot/features.npz": "2387b7dedeaf31e9c8289dc75c11c6d9c713d7d4ce6c3d9e5a40f0a62c473963",
+    "outputs/reranker-prepared-20261019/pilot/synthetic-model.json": "335217a46fbdfa68e853e09374447695b3f6d18eef2b0ac4ce26a55cd682a4f7"
+  },
+  "old_phase2_state_unchanged": true,
+  "historical_results_and_human_materials_untouched": true
+}

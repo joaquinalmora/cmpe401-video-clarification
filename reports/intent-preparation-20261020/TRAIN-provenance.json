@@ -1,0 +1,8 @@
+{
+  "status": "verified_original_git_blob",
+  "upstream_revision": "b7e553ac3b0c898ee6b85e03ee507c064eab89ca",
+  "annotation_sha256": "fd28404187468f57cf99242be2963127dc9b4aef26c7de3cb9469569801f2625",
+  "git_blob_sha1": "0dda92dfdbc50598d9a5eade5972d5736ed2a728",
+  "tree_sha256": "a827e34bb503ee8305c22e5f0b3a2d0d46ede1abb527f57083da35b123a976d9",
+  "official_validation_or_TEST_read": false
+}

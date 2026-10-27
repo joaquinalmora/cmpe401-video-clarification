@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_for_oracle_pipeline",
+  "dataset_sha256": "82a1ff2505bd3c9b5d1650a4731008c2a7f800ecc1f0244a3aebfd9ecc368ff6",
+  "manifest_sha256": "00d3c3a57407b6c29d4ab13e62fbee1b085c0309cf85c97f7a31cffb60182acb",
+  "inspection_sha256": "4d5914a6cb418f05bc7be3ac4d7eaaf8749ea002b3582195e2a761534cbe86d9",
+  "structural": {
+    "completed": 249,
+    "failures": 1,
+    "distinct_sources": 250,
+    "counts": {
+      "train": {
+        "first_correct": 178,
+        "repairable": 12,
+        "unrepairable": 9
+      },
+      "dev": {
+        "first_correct": 47,
+        "unrepairable": 3
+      }
+    },
+    "checks": [
+      "manifest membership",
+      "source grouping and exclusion",
+      "frozen checkpoint",
+      "original annotations",
+      "fixed choice construction",
+      "recomputed labels",
+      "prediction-only features",
+      "explicit failure accounting"
+    ]
+  },
+  "sample_qids": [
+    7455,
+    7173,
+    7758,
+    6639,
+    7780,
+    9237,
+    1122,
+    875,
+    2391
+  ],
+  "media_hashes_verified": 249,
+  "inspection_kind": "AI assistant; reference-exposed frame inspection, not human participant",
+  "conclusion": "Frame extraction and reference/prediction provenance are usable for a bounded oracle-opportunity experiment. The sample does not validate every target, human question usefulness, or midpoint previews. Preserve original sample prevalence and labels; report preview, broad-caption, multi-interval and threshold limitations. Complete structural checks and dataset-hash binding before allowing the fit.",
+  "human_validated": false,
+  "permitted_interpretation": "Fit annotation-defined oracle opportunity labels. No human usefulness, complete semantic validation, or preview-validity claim."
+}

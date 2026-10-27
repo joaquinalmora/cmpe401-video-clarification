@@ -1,0 +1,112 @@
+{
+  "status": "verified_cached_resources_only",
+  "manifest_sha256": "be8d19b496820a30e40b53502db5669b5de997fa073eabbd6574eb9b5ea21e17",
+  "source_bindings_verified": 39,
+  "input_bindings_verified": 5,
+  "source_checks": [
+    {
+      "source": "ga8XMB5J-7o",
+      "split": "train",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 11,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "I0DX-dCN9DM",
+      "split": "train",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 9,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "YuOQdcrATaI",
+      "split": "train",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 13,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "UzRMnsmnvkM",
+      "split": "train",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 9,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "vpnxXd3OUqI",
+      "split": "development",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 12,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "2HFdbXgXrGs",
+      "split": "development",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 22,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "Gc37ZXA-gCc",
+      "split": "development",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 12,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    },
+    {
+      "source": "RUcLuQ17UV8",
+      "split": "development",
+      "duration": 150,
+      "frames": 75,
+      "tokens": 14,
+      "cache_and_media_hashes_verified": true,
+      "prediction_identity_and_intervals_verified": true,
+      "quality_scored": false
+    }
+  ],
+  "all_owned_processes_ended": [
+    {
+      "role": "supervisor",
+      "pid": 52637,
+      "create_time": 1792564268.319931,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "worker",
+      "pid": 52649,
+      "create_time": 1792564268.608445,
+      "owned_identity_alive": false
+    },
+    {
+      "role": "sleep_guard",
+      "pid": 52648,
+      "create_time": 1792564268.603414,
+      "owned_identity_alive": false
+    }
+  ],
+  "ledger_reconciled": true,
+  "old_phase2_state_sha256": "48640c2b7f42ecc40ef977f63d1f8a4b6d719a35885e5c8231b0c506dd9bb729",
+  "new_quality_metrics_or_inference": false,
+  "summary_sha256": "97712781779b7c8c034000e92c2fa52afd71ea673e42e29e85dea5b51eaa0d3a"
+}

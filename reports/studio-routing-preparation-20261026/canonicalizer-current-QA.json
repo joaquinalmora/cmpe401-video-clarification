@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": [
+    "full70 generated clips preserve29identities and produce38overhang/3padding derivatives with exact30fps endpoints and unchanged originals",
+    "B-frame packet presentation times retain k/30 endpoints and black-to-white marker remains at1second while only terminal frame pads the tail",
+    "consumed successful preparation cannot reactivate or retry",
+    "unsupported first source fails before any encoder or complete transform lock, retaining all70 failed/unattempted dispositions",
+    "actual generated nonzero-origin and variable-rate media are rejected inside owned classification without fallback",
+    "normalization/media hash tampering, Confidential paths and live preparation without currentQA refuse before activation",
+    "config/control/launch, sealed candidate result and derivative-byte tampering invalidate closed verification",
+    "a frozen plan with changed source binding refuses before consuming activation",
+    "reduced synthetic deadline stops owned worker/tools, keeps failed ledger and70dispositions, and publishes no canonical manifest",
+    "killed controller causes worker and observed owned descendants to end without a complete manifest or reusable activation",
+    "edited and refrozen synthetic/tool/no-target/no-quality/no-redraw/model-call claims must equal the frozen plan and fixed contract"
+  ],
+  "check_count": 11,
+  "synthetic_only": true,
+  "real_model_calls": 0,
+  "source_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/prepare_studio_media.py": "4639e8d6ea9b6c848aed741e612144a353ae03ee28d4a50fed0194f2ba638660",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/docs/studio-media-canonicalization-20261026.md": "a45f4ea7d1bbc8a5bdcacf96f93eee8dcd832580c28959ee6c9ab52928b84286",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_media.py": "abd53a0b390387024ed751cee5f87a61b027d543d7ffe1c4c771e3fe2731b4d5",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_runtime.py": "79d61b8296396b18dd59acfa195ab2b7de0ba33361e0a1d5fe00c451927cf26a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/scoped_supervision.py": "afcec4a97e669f78e28d9ce90ab6447304878a5f9f3e686bee3b782638e484f1",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_fit_media.py": "58107b4b2c8fb277c52a4c94a9c7b72a8da58a9025eba6efb6cedf002f76b15f",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_natural_selection.py": "883b6f8219b281a8517d0b07ad4e5362504a69356c7f8d452084e98e26fa5267"
+  },
+  "canonical_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-media-semantic-final-QA-20261026/prepared",
+  "normalization_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-media-semantic-final-QA-20261026/fixture/normalization/manifest.json"
+}

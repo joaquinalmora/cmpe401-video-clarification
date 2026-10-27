@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "checks": [
+    "Actual CFR30 timeline has9000 frames and exactly150 selected global frames at0,2,...,298",
+    "Independent raw RGB probes verify global148 dark,150 bright,152 dark plus first/final frames",
+    "Source/raw/request hashes and overwrite/wrong-source refusals preserve evidence",
+    "A lower whole-stage timeout retains failed frame-preparation evidence without completing retrieval"
+  ],
+  "pixel_levels": {
+    "0": 0,
+    "148": 0,
+    "150": 253,
+    "152": 0,
+    "298": 0
+  },
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "real_encoder_calls": 0,
+  "generation_command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-nostdin",
+    "-f",
+    "lavfi",
+    "-i",
+    "color=black:s=320x180:r=2:d=300",
+    "-vf",
+    "drawbox=x=0:y=0:w=iw:h=ih:color=white:t=fill:enable='gte(t,149)*lt(t,151)'",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "1",
+    "-filter_threads",
+    "1",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-frames-final-QA-20261027/generated-300.mp4"
+  ],
+  "preparation_command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-I",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/prepare_long_video_frames.py",
+    "--input",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-frames-final-QA-20261027/request.json",
+    "--source",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-frames-final-QA-20261027/generated-300.mp4",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-frames-final-QA-20261027/prepared"
+  ],
+  "source_sha256": {
+    "scripts/prepare_long_video_frames.py": "73b503e05ccdbeffdbdda78060fa9f44269b9a85f9053c64077d833e7d26fc98",
+    "tests/e2e_long_video_frames.py": "dad64a16f67fdff99fa0aa17b12dae8c4b8449330b74a077263233d4ac4fea3e"
+  },
+  "manifest_sha256": "e8dc056c0a3fa27ec3f6c47d70c3f551fc788cece767845e66dc74f3f49495ed"
+}

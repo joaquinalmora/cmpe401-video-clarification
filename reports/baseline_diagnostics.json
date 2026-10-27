@@ -1,0 +1,643 @@
+{
+  "run_id": "qv-val-30-seed-401",
+  "threshold_iou": 0.5,
+  "scope": "Reference-based error diagnosis; no ambiguity labels or human-interaction results.",
+  "counts": {
+    "no_top3_match": 11,
+    "top1_hit": 14,
+    "top3_ranking_error": 5
+  },
+  "any_candidate_hits": 23,
+  "rows": [
+    {
+      "qid": 4029,
+      "query": "Young man has his foot above the glove compartment of a car",
+      "vid": "XpVt6Z1Gjjo_210.0_360.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.005081035514222005,
+        0.48268555829710474,
+        0.37076291170987213,
+        0.0,
+        0.1692171963778409,
+        0.14020248247633055,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 2
+    },
+    {
+      "qid": 9485,
+      "query": "Police officer trying to control BLM protestors",
+      "vid": "7QNJyAIprhg_360.0_510.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.40608102205381663,
+        0.49365474825197214,
+        0.26995452245076496,
+        0.5002798917074763,
+        0.34011875398408403,
+        0.28471723073042976,
+        0.3736727097455193,
+        0.5815308323422098,
+        0.19777077472900909,
+        0.012201667732187612
+      ],
+      "first_matching_rank": 4,
+      "any_candidate_hit": true,
+      "reference_count": 5
+    },
+    {
+      "qid": 1045,
+      "query": "A woman browses the food offering in a building with a green roof.",
+      "vid": "U4tUPpmv1qo_210.0_360.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.7840970613965309,
+        0.0,
+        0.0,
+        0.10802715742591742,
+        0.14889885397518382,
+        0.0,
+        0.10472946132231646,
+        0.1443631789263557,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 9667,
+      "query": "Woman drives a car through the city.",
+      "vid": "tSWcHfTzuA0_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.9226775684610572,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30060863494873047,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 4854,
+      "query": "Girl in pink top is lying down on the couch.",
+      "vid": "Jz1Cszaqck0_210.0_360.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.3429564021132681,
+        0.2064332528963796,
+        0.12177176543710345,
+        0.0,
+        0.5896612962054137,
+        0.0,
+        0.0,
+        0.20353890628764154,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 5,
+      "any_candidate_hit": true,
+      "reference_count": 3
+    },
+    {
+      "qid": 2698,
+      "query": "Young Mother have some chat with her sun",
+      "vid": "rRpUM9ZoNkU_210.0_360.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.7176477213708693,
+        0.0,
+        0.6500255007051472,
+        0.18537684144928046,
+        0.2909647206417877,
+        0.0,
+        0.24751952959354537,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 2340,
+      "query": "Highlights of Our travel VLOG",
+      "vid": "av5DZl8MvcQ_60.0_210.0",
+      "category": "top3_ranking_error",
+      "candidate_ious": [
+        0.17288752853220635,
+        0.1482743949914321,
+        0.5352588248562085,
+        0.09605633284143719,
+        0.22971640291615592,
+        0.6846040009053398,
+        0.22616483531505224,
+        0.7624812256697223,
+        0.07519316825579553,
+        0.2839542413216767
+      ],
+      "first_matching_rank": 3,
+      "any_candidate_hit": true,
+      "reference_count": 16
+    },
+    {
+      "qid": 8929,
+      "query": "A man handles a two headed snake.",
+      "vid": "QQeXn_WIfQ8_660.0_810.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.35577392578125,
+        0.0,
+        0.20821019222861842,
+        0.0,
+        0.0393829345703125,
+        0.0,
+        0.1282657824064556,
+        0.0,
+        0.0,
+        0.2117923937345806
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 1
+    },
+    {
+      "qid": 5490,
+      "query": "A woman in glasses is eating a salad at a table.",
+      "vid": "WtAOsyldvJk_360.0_510.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.6059861427920038,
+        0.0,
+        0.018271871234988055,
+        0.3417876561482747,
+        0.0,
+        0.2201697031656901,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 728,
+      "query": "A redhead woman wearing an olive green shawl is hiking up a mountain.",
+      "vid": "M7mePz5cXDk_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.6570018476171954,
+        0.5186759264755347,
+        0.014931990696991096,
+        0.0,
+        0.10179602061570243,
+        0.060937774157162554,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 2
+    },
+    {
+      "qid": 5783,
+      "query": "Woman poses next to golden balloon letters.",
+      "vid": "DU3E7tTt0_s_360.0_510.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.0,
+        0.1243129245980532,
+        0.3794148763020833,
+        0.0,
+        0.0,
+        0.0,
+        0.34425989786783856,
+        0.06757517082530215,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 1
+    },
+    {
+      "qid": 2721,
+      "query": "The chef dices the vegetables.",
+      "vid": "Lc4D95BLgXI_360.0_510.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.632295442978743,
+        0.10122998722906613,
+        0.0,
+        0.016965342930301903,
+        0.1440279130577234,
+        0.16644886561802455,
+        0.0,
+        0.0,
+        0.0,
+        0.037509187723758025
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 9173,
+      "query": "A man wearing a black sweater near a river, talking about bad weather and flooding.",
+      "vid": "rNPSRSs3reQ_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.9586931659329322,
+        0.08498941973102606,
+        0.0,
+        0.09300059656943044,
+        0.17209699076990928,
+        0.4200483752835181,
+        0.0,
+        0.19905804049584172,
+        0.045456058519292145,
+        0.10529598113029234
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 9171,
+      "query": "A newscast does a live report from a Pennsylvania storm",
+      "vid": "iAuIX5wnNYA_210.0_360.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.0,
+        0.07877642857400995,
+        0.05208024935270809,
+        0.6191937672464471,
+        0.107315741087261,
+        0.10997967970998664,
+        0.4741498862995821,
+        0.163377954456513,
+        0.13555220553749486,
+        0.0
+      ],
+      "first_matching_rank": 4,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 7751,
+      "query": "Woman looks through a menu.",
+      "vid": "UQHx-1rF89U_360.0_510.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.7082198673416037,
+        0.0,
+        0.0,
+        0.46954357624053955,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 2
+    },
+    {
+      "qid": 7055,
+      "query": "A woman takes a look inside of the fridge",
+      "vid": "9Xzrtwiint4_510.0_660.0",
+      "category": "top3_ranking_error",
+      "candidate_ious": [
+        0.38141016506847786,
+        0.6665171178498994,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3319626412535394,
+        0.2768981240012429,
+        0.24796246154004997
+      ],
+      "first_matching_rank": 2,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 1223,
+      "query": "The woman is chatting while wearing a yellow sweater.",
+      "vid": "kPXnelu5wZk_210.0_360.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.9370189535206762,
+        0.0,
+        0.0,
+        0.28970297451676996,
+        0.07580829488820043,
+        0.0,
+        0.0,
+        0.14648279650457974,
+        0.0,
+        0.25398175469760237
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 3898,
+      "query": "A lady cuddling her dogs at outdoors",
+      "vid": "iH1-Z6eB2cY_60.0_210.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.3881065001302016,
+        0.10861042444544965,
+        0.07100213495876204,
+        0.05491350467746743,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 4
+    },
+    {
+      "qid": 6117,
+      "query": "A toddler sits in his car seat, holding his yellow tablet.",
+      "vid": "h6QKDqomIPk_210.0_360.0",
+      "category": "top3_ranking_error",
+      "candidate_ious": [
+        0.0,
+        0.7163647242954799,
+        0.0,
+        0.5590635027204242,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 2,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 755,
+      "query": "People are stopped in the road feeding monkeys.",
+      "vid": "5JOEKQhV1UA_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.542049610615855,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.26028399997287327,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 3503,
+      "query": "A man talking from a beach",
+      "vid": "nY42UppPhhg_360.0_510.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.4920696391264254,
+        0.0,
+        0.0,
+        0.0,
+        0.36206321168624034,
+        0.2038110097249349,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 2
+    },
+    {
+      "qid": 5435,
+      "query": "Child siblings in winter hats make their way through the airport after waiting in line.",
+      "vid": "HzMhnd_AJhw_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.79247821252244,
+        0.0,
+        0.05146322702030297,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 8075,
+      "query": "Women with mohawk sits in front of a large neon sign.",
+      "vid": "iJmrusvmEns_60.0_210.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.7326871961041708,
+        0.672833751532495,
+        0.573823858401722,
+        0.7026080492877717,
+        0.4422714189788805,
+        0.6012552910644515,
+        0.2575943628665848,
+        0.0,
+        0.021956179417532258,
+        0.2638517945374422
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 11
+    },
+    {
+      "qid": 3370,
+      "query": "Two people check out a bakery and eat some of the treats there.",
+      "vid": "869XmJMiEys_210.0_360.0",
+      "category": "top3_ranking_error",
+      "candidate_ious": [
+        0.0,
+        0.6560984331829804,
+        0.3865440913609096,
+        0.43868255615234375,
+        0.0,
+        0.0,
+        0.0,
+        0.1422818918017423,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 2,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 8193,
+      "query": "Brother and sister talk next to a large window.",
+      "vid": "ZWldnViJ4iY_360.0_510.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.9026991462044058,
+        0.5778202087740706,
+        0.0701726381478755,
+        0.53116793199019,
+        0.0,
+        0.0,
+        0.45221148404208095,
+        0.2640998840332031,
+        0.04791017012162642,
+        0.1970539786598899
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 5976,
+      "query": "Underwater shot of a woman swimming in a red bathing suit.",
+      "vid": "k4cmv7wjjt0_210.0_360.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.0,
+        0.0,
+        0.28831757801067015,
+        0.0,
+        0.0,
+        0.4697137979360727,
+        0.11435856499899977,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 1
+    },
+    {
+      "qid": 8294,
+      "query": "a woman shows the camera an enamel pin",
+      "vid": "00DH3yn5C30_510.0_660.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.0,
+        0.23862116175332315,
+        0.45037542070661274,
+        0.0,
+        0.09100815284898033,
+        0.0,
+        0.0,
+        0.12388244996889008,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": null,
+      "any_candidate_hit": false,
+      "reference_count": 1
+    },
+    {
+      "qid": 4975,
+      "query": "Man with red top walks around outside.",
+      "vid": "trcIoufeEgM_360.0_510.0",
+      "category": "top3_ranking_error",
+      "candidate_ious": [
+        0.12885002428127745,
+        0.47458133659347357,
+        0.8168300880627146,
+        0.18552586584948835,
+        0.0,
+        0.0,
+        0.228517565673221,
+        0.06776354230728023,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 3,
+      "any_candidate_hit": true,
+      "reference_count": 4
+    },
+    {
+      "qid": 7035,
+      "query": "A man is browsing in the toothbrush section of a store.",
+      "vid": "h_XoA5-_8W0_510.0_660.0",
+      "category": "top1_hit",
+      "candidate_ious": [
+        0.7078583116862076,
+        0.0,
+        0.0,
+        0.0,
+        0.589219229561942,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_matching_rank": 1,
+      "any_candidate_hit": true,
+      "reference_count": 1
+    },
+    {
+      "qid": 8666,
+      "query": "A young woman shows her outfit that she really likes: baggy sweatpants, little cropped long sleeve, and red nikes",
+      "vid": "XcJPd4NhhCs_510.0_660.0",
+      "category": "no_top3_match",
+      "candidate_ious": [
+        0.35878371647080537,
+        0.43187003496188253,
+        0.2063933781215123,
+        0.5817648569742838,
+        0.2858597891671317,
+        0.12265604391730496,
+        0.0,
+        0.0,
+        0.0,
+        0.3190714156538938
+      ],
+      "first_matching_rank": 4,
+      "any_candidate_hit": true,
+      "reference_count": 2
+    }
+  ]
+}

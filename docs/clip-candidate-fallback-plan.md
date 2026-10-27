@@ -1,0 +1,29 @@
+# Prospective CLIP candidate fallback — October 15, 2026
+
+Status: Astra-reviewed design; implementation, E2E, exact source manifest and timing pilot are pending. Do not launch while AP or any other heavy model process is active. This is one bounded new candidate-generation comparison, not a policy/threshold grid. No human action is needed for computational preparation.
+
+## Motivation and existing evidence
+
+On399 permitted historical development rows, current three choices cover380 at reference IoU≥0.5; all ten raw proposals cover386. Reordering existing proposals can recover at most six additional cases in this sample. These counts were independently reproduced from `reports/policy-oracle-v1/dataset.json` and `reports/policy-followup-v2/dev.json`, with source hashes in [cached headroom receipt](../reports/candidate-headroom-20261015.json). Old100 evaluation outcomes and human answers were not read. Those399 outcomes motivate this prospective design; they are not its new assessment sample.
+
+Astra's IDs-only inventory found1,663 remaining eligible official-TRAIN source groups after known exclusions. Rebuild and independently verify that inventory before freezing the exact128-case manifest; do not treat this review count as the final manifest receipt.
+
+## Fixed sample and methods
+
+Freeze128 distinct fresh official-TRAIN sources with `choose_sample(..., seed=417)`, one query/source, duration≤150seconds. Exclude every prior planned source, including failed collection attempts, reserved human-review sources and official validation. Freeze ordered IDs, exclusions and annotation/model/source hashes before new inference; no replacements. These videos may have trained the upstream released localizer, so this is prospective project candidate-selection evidence, not new-to-upstream training data.
+
+Baseline is the existing three-choice selector in `src/clarify_video/interaction.py`, including suppression at IoU≥0.7. Keep the released localizer and A/B unchanged. The sole alternative replaces C with a query-conditioned CLIP window of exactly C's duration. Slide that duration over uniform feature-bin boundaries across[0,duration], additionally including original C's start and the final legal start. Exclude windows overlapping A or B at IoU≥0.7; include original C. Score by the fractional-bin-overlap-weighted mean normalized frame/query cosine. Favor original C on an exact score tie, then earliest start. If fewer than three baseline choices exist, retain baseline. No duration grid, learned weights or threshold tuning.
+
+Existing video cache entries provide normalized frame features and text-token features. Cached text tokens are not joint-space embeddings: take the last valid/EOT token, multiply by the loaded encoder's `text_projection`, then normalize. Normalizing a token first preserves its projected direction after renormalization. Check against vendored `vendor/moment_detr/run_on_video/clip/model.py` encode_text implementation near339–352. The approximate two-second feature resolution limits temporal precision. Selection must receive no reference annotations. Keep CLIP selection scores separate from Moment-DETR scores and do not apply the frozen gap/policy to these new scores.
+
+## Assessment and advancement
+
+Primary: paired change in three-choice coverage at IoU≥0.5. Retain every gain/loss, both planned128 and completed denominators, 10,000 paired source-bootstrap resamples (seed418), percentile95% intervals, IoU≥0.7 sensitivity and mean best-choice IoU. Count rescues where none of the original ten proposals match. Verify A/B and direct-answer predictions remain identical. This measures candidate availability, not human answerability or benefit.
+
+Advance only for≥3percentage-point net coverage improvement (at least four net gains if128complete), no more than1percentage-point deterioration at IoU≥0.7,≥90% completion and≤10% added computation relative to the same baseline pipeline. Primary operational coverage uses all128planned sources, assigning shared collection failures zero hits for both methods; also report completed-pair estimates and unknown-outcome limitations. Incremental compute ratio is summed cache reload/projection/window-selection seconds divided by same-case baseline local processing (predict including decode/features/forward plus baseline choice selection); exclude downloads and model initialization from this ratio. Report complete supervisor wall separately. An interval crossing zero indicates uncertainty, not confirmed improvement. Passing warrants considering a later independent replication; it is not confirmed superiority. Otherwise keep the negative result and stop this variant.
+
+## Resources and verification before execution
+
+One supervised stage≤1,800seconds within the unchanged shared14,400-second ledger, CPU2/sampled3GB, downloaded payload≤2GB, each clip≤45MB, free-disk reserve≥5GB. Historical average collection~5.6seconds/case is only a projection; measure current conditions. First eight preselected cases are an outcome-blind timing/resource pilot and remain in the sample. Continue only if twice the projected remaining collection time plus60seconds fits the remaining cap. Exhaustion leaves partial evidence; no cap increase or resampling.
+
+The historical inference constructor sets four Torch threads; the new runner must enforce two before computation without modifying frozen historical sources. New files/outputs preserve all previous models, datasets and receipts. Before production, real E2E checks cover projected versus unprojected text representations, fractional-bin/edge arithmetic, unchanged A/B, deterministic ties, no eligible replacement, fresh-source exclusions, reference-free selector inputs, durable partial outputs, interruption and resource accounting. No test set reopening, human-answer fabrication, paid compute or publishing. Implementation starts only after AP ends and the shared slot is verified idle.

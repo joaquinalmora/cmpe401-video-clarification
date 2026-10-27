@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "independently_recomputed_metrics": true,
+  "source_exclusions_verified": true,
+  "checkpoint_and_media_hashes_verified": true,
+  "original_annotation_pairs_verified": true,
+  "limits_verified": true,
+  "complete_pairs": 30,
+  "transitions": {
+    "both_match": 16,
+    "both_miss": 13,
+    "improved": 1,
+    "regressed": 0
+  },
+  "e2e_receipt_sha256": "49ab1f5baee9aca378b5b2a8a2807209086fd84e6b7988c9ab2071cb0ab559e1",
+  "required_project_check": {
+    "command": ".venv/bin/python run.py test",
+    "passed": 62,
+    "failed": 0
+  },
+  "audit_script_sha256": "1b0466c18ed6afca24dce6ae8007e115e3f9f268495bd467d3f5c3e41b4ccee2",
+  "artifacts": {
+    "freeze.json": "5ac07a9dd84760c9b61b60940f326e72aaea6a91402e80de29389a38261569f7",
+    "result.json": "9d614f4db93fcc271511089b91be5e42f9dde9dfbe688d0d6ac58a42b8ec09bd",
+    "metrics.json": "bce06fd9d35bc4c27aec3f0b8e8af9a48f9bb0dfc349e105eb1b109f5510dfd5",
+    "control.json": "b9b49bbbf6e280c3da149b549cf54cb8bac6ecd9d87ed032524f75774f2d940f"
+  }
+}

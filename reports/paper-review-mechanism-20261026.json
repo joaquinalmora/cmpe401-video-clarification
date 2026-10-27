@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "source": "docs/paper/selective-clarification-20261026-mechanism.tex",
+  "source_sha256": "950d57d27f404a66c283b26f8fbae6e3104e5394540d3778c86e8fd9829f4700",
+  "pdf": "output/pdf/selective-clarification-review-20261026-mechanism.pdf",
+  "pdf_sha256": "7799131e8be2a50babe0872900c334e2286dc455575bf5a1b4451caf73019cb0",
+  "pages": 6,
+  "double_column": true,
+  "font_points": 10,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "historical_versions_preserved": true,
+  "evidence_cutoff": "Completed October25 mechanism studies and internal numerical stop; no new Newton execution claimed",
+  "interpretation_review": "Astra: factual framing sound; clarified single-target scoring, uniform temporal-bin assumption and unprojected query features",
+  "commands": [
+    "pdflatex -interaction=batchmode -halt-on-error -output-directory=outputs/paper-build-mechanism-20261026 docs/paper/selective-clarification-20261026-mechanism.tex",
+    "pdftoppm -scale-to 1400 -png outputs/paper-build-mechanism-20261026/selective-clarification-20261026-mechanism.pdf outputs/paper-build-mechanism-20261026/final"
+  ],
+  "limits": [
+    "Local review draft; author review and recording remain",
+    "New numerical continuation outcomes will require a later explicit update"
+  ]
+}

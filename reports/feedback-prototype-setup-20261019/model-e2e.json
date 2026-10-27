@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "mode": "tiny_synthetic_only",
+  "checks": [
+    "actual vendored random Moment-DETR forward/backward through adapter",
+    "zero-init preserves original feedback predictions",
+    "original and unsure unchanged after synthetic updates",
+    "response sensitivity and nonzero adapter/head gradients",
+    "frozen original parameters and eval mode preserved",
+    "loss decreases on synthetic targets",
+    "checkpoint reload preserves prediction",
+    "annotation kwargs and invalid response rejected",
+    "overwrite and absent activation refused"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_feedback_model.py"
+}

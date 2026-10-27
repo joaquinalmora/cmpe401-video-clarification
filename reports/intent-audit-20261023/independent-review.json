@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "reviewer": "Astra",
+  "scope": "read-only cached reconstruction; no inference, fitting, participant/browser or reserved confirmation outcomes",
+  "episodes_reconstructed": 264,
+  "screening_dispositions": 400,
+  "original_predictions": 197,
+  "control_selections_reproduced": [
+    "original",
+    "same_feedback_filter",
+    "frozen_crop"
+  ],
+  "source_input_result_bindings_verified": 85,
+  "media_cache_prediction_hashes_verified": 591,
+  "resource_config_job_model_ledger_bindings_verified": true,
+  "support_gate_passed": true,
+  "recommendation": "Implement/test/freeze matched feedback versus answer-zeroed-anchor learning; meaningful remaining errors and no ceiling",
+  "primary": "raw_feedback",
+  "filtered_feedback_secondary": true,
+  "swap_diagnostic": "raw clean-selected feedback checkpoint, other paired answer, same target/query/shown/cache",
+  "new_family_cap_seconds": 1800,
+  "setup_QA_debit_seconds": 300,
+  "report_reserve_seconds": 45,
+  "confirmation_closed": true,
+  "limitations": [
+    "Conditional annotation-enriched simulated intent, not natural-query prevalence, human benefit or SOTA",
+    "Support floors do not establish statistical power"
+  ]
+}

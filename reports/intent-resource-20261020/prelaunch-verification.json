@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "manifest_sha256": "be8d19b496820a30e40b53502db5669b5de997fa073eabbd6574eb9b5ea21e17",
+  "sources": 39,
+  "inputs": 5,
+  "runtime_packages": 28,
+  "sample_exactly_matches_fixed_plan": true,
+  "all_media_locations_available": true,
+  "worker_rows_reference_free": true,
+  "free_disk_bytes": 102290575360,
+  "source_bindings_unchanged": true,
+  "resource_family_seconds": 600,
+  "setup_QA_debit": 60,
+  "worker_max": 510,
+  "report_reserve": 30,
+  "prelaunch_TS_completed": true,
+  "no_video_fitting_or_quality": true
+}

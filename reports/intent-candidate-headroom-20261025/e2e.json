@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "check_count": 19,
+  "checks": [
+    "known candidate/compatible oracle and filter-error arithmetic",
+    "complete scoped worker/ledger/clean closure",
+    "no model/feature framework imports",
+    "oracles explicitly remain privileged diagnostics, never method claims",
+    "consumed activation refuses replay and preserves evidence",
+    "cached result tampering refused",
+    "development refused before scoring",
+    "confirmation refused before scoring",
+    "target_input refused before scoring",
+    "candidate_target refused before scoring",
+    "wrong_query refused before scoring",
+    "wrong_clip refused before scoring",
+    "missing_episode refused before scoring",
+    "wrong_answer refused before scoring",
+    "unordered refused before scoring",
+    "wrong_count refused before scoring",
+    "nonfinite refused before scoring",
+    "changed frozen input refused before activation consumption",
+    "expired window refused without activation consumption"
+  ],
+  "synthetic_only": true,
+  "real_models_loaded": false,
+  "development_scored": false,
+  "confirmation_scored": false
+}

@@ -1,0 +1,9 @@
+{
+  "matches": true,
+  "results_sha256": "65d1c010de9655cb10ac09aa1df359f668c411511aee513b329f28fdce6aff2d",
+  "frozen_sha256": "0233d9b34d553bcb3c1584481b228ef5cf2f844ccc7f82198c852e0054ceaa94",
+  "new_downloads": 0,
+  "threshold_retuned": false,
+  "coefficient_refit": false,
+  "verified_predictions": 100
+}

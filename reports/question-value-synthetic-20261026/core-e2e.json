@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "check_count": 9,
+  "checks": [
+    "balanced disjoint analytical value and immutable input",
+    "geometry utility differs from identity; zero evidence refuses posterior",
+    "zero information and numerical cost ties skip",
+    "duplicate hypothesis weight splitting preserves temporal decisions",
+    "nine exhaustive rational channel/original geometry oracle fixtures",
+    "unknown target/candidate labels, invalid weights and shown identity refused",
+    "same category, covering action and exact touching-boundary semantics",
+    "nonfinite/ID fields rejected; fresh outputs and lexical Confidential refusal preserve artifacts",
+    "duplicate JSON keys cannot silently replace declared channel or cost assumptions"
+  ],
+  "synthetic_only": true,
+  "real_data_access": false,
+  "real_model_calls": 0,
+  "empirical_performance_claim": false,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/explain_question_value.py",
+    "--input",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-final-strict-QA-20261026/balanced-input.json",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-final-strict-QA-20261026/balanced-result.json"
+  ]
+}

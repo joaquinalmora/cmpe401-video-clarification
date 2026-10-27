@@ -1,0 +1,149 @@
+\documentclass[aspectratio=169,14pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs}
+\definecolor{ink}{HTML}{14212B}
+\definecolor{accent}{HTML}{176B78}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{title}{size=\Huge,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{\hfill\color{accent}\scriptsize\insertframenumber\hspace{5mm}\vspace{3mm}}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setlength{\tabcolsep}{7pt}
+\hypersetup{pdftitle={Selective Clarification for Temporal Video Search},pdfauthor={CMPE 401 local review draft},pdfsubject={Three-minute recording slides; simulated and internal TRAIN evidence}}
+\title{Selective Clarification for Temporal Video Search}
+\author{CMPE 401 local review draft}
+\date{26 October 2026}
+\newcommand{\caveat}[1]{{\footnotesize\color{ink!75}#1\par}}
+\begin{document}
+
+% Target 0:00--0:25. Sources: README.md; docs/academic-report.md.
+\begin{frame}[plain]
+\vspace{3mm}
+{\color{accent}\large Selective clarification for temporal video search\par}
+\vspace{5mm}
+{\Huge\bfseries One question to find\\the intended moment\par}
+\vspace{5mm}
+{\large Frozen CLIP features, a released Moment-DETR localizer\\and small trained components\par}
+\vspace{4mm}
+\caveat{Annotation targets stay outside method inputs.}
+\vfill
+{\footnotesize CMPE 401 local review draft\hfill26 October 2026\par}
+\end{frame}
+
+% Target 0:25--0:55. Source: reports/policy-followup-v2/summary.md.
+\begin{frame}{A simple rule had higher utility}
+\caveat{Frozen policy comparison: 100 sources, ideal simulated answers}
+\vspace{4mm}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Method & Hits & Questions & Utility\\
+\midrule
+Direct &83&0&0.8300\\
+Learned policy &93&26&0.9170\\
+\bfseries Fixed gap &\bfseries96&\bfseries45&\bfseries0.9375\\
+\bottomrule
+\end{tabular}
+\par\vspace{5mm}
+\raggedright
+The learned rule improved success over direct search,\\but fixed gap had higher utility at question cost 0.05.\par
+\vspace{3mm}
+\caveat{Actual human benefit remains unmeasured. Upstream model exposure is possible.}
+\end{frame}
+
+% Target 0:55--1:30. Sources: reports/intent-audit-20261023/summary.md;
+% reports/intent-learning-20261023/summary.md.
+\begin{frame}{Intended-occurrence adaptation}
+Fixed 400-source pool: 94 TRAIN and 38 development sources supplied informative answers.\par
+\vspace{4mm}
+\centering
+\begin{tabular}{lr}
+\toprule
+Development method & Success\\
+\midrule
+Raw learned feedback &30.7\%\\
+\bfseries Categorical filtering &\bfseries63.2\%\\
+\bottomrule
+\end{tabular}
+\par\vspace{4mm}
+\raggedright
+All advancement conditions failed. The recipe stopped.\par
+\vspace{3mm}
+\caveat{76 development episodes repeated across three seeds give 228 seed-episodes, not 228 independent observations. All 120 confirmation sources stayed uninspected.}
+\end{frame}
+
+% Target 1:30--2:00. Sources: reports/intent-candidate-headroom-20261025/summary.md;
+% reports/intent-span-study-20261025/summary.md;
+% reports/intent-convex-objective-20261025/summary.md;
+% reports/intent-newton-20261026/summary.md.
+\begin{frame}{Candidate support and fitting capacity}
+59 of 78 TRAIN filtering errors had no correct interval among the original ten proposals.\par
+\vspace{3mm}
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+Diagnostic & Result\\
+\midrule
+Target-free two-second bank &188/188 oracle coverage\\
+Fixed-epoch selector &3/4 TRAIN pairs; gate failed\\
+Separate original-objective fit &4/4 TRAIN pairs\\
+\bottomrule
+\end{tabular}
+\par\vspace{3mm}
+\raggedright\normalsize
+The larger 70-source fitting problem now certifies after a numerical follow-up.\par
+\vspace{2mm}
+\caveat{Oracle coverage and TRAIN fitting do not establish held-out benefit. The follow-up resolved a conservative certificate obstacle, with small objective changes.}
+\end{frame}
+
+% Target 2:00--2:40. Source: frozen outputs/intent-internal-assessment-main-20261026/scoring/result.json.
+% Both precisions have the same reported metrics; mean IoUs rounded to three decimals.
+\begin{frame}{Internal assessment: crop leads}
+\caveat{24 sources, 48 episodes. Both numerical precisions agree.}
+\vspace{1mm}
+\centering
+\small
+\setlength{\tabcolsep}{9pt}
+\begin{tabular}{lrr}
+\toprule
+Readout or control & Hits/48 & Mean IoU\\
+\midrule
+Original ranking &18&0.321\\
+Categorical filter &28&0.518\\
+\bfseries Frozen crop &\bfseries30&\bfseries0.515\\
+Proper CLIP &12&0.273\\
+Geometry/proposal &24&0.428\\
+Answer-blind readout &0&0.022\\
+\color{accent}\bfseries Primary readout &\color{accent}\bfseries3&\color{accent}\bfseries0.074\\
+\bottomrule
+\end{tabular}
+\par\vspace{2mm}
+\raggedright
+\footnotesize
+Primary: 3/48 hits; 34 required. Crop retained 16 error sources.\\
+Accuracy and IoU gates failed. Truthful 3, swapped 0 passed the swap gate.\par
+\vspace{1mm}
+\caveat{Internal TRAIN holdout: earlier coverage audits used its annotations. This is not pristine confirmation. The family stops without retuning or redraw.}
+\end{frame}
+
+% Target 2:40--3:00. Sources: the completed studies cited above;
+% HANDOFF.md records preserved final-set closures and remaining human deliverables.
+\begin{frame}{Strong controls define the conclusion}
+\large
+Cheap controls remained stronger in these comparisons.\par
+\vspace{5mm}
+The trained components, information boundaries and retained failures form the reproducible result.\par
+\vspace{5mm}
+\color{accent}\bfseries
+120 confirmation sources remain untouched.
+\par\vspace{4mm}
+\normalfont\normalsize\color{ink}
+Earlier final evaluations stay closed. State-of-the-art performance and actual human benefit remain unestablished.
+\end{frame}
+
+\end{document}

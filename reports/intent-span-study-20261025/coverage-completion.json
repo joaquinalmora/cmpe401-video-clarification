@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "stage": "coverage",
+  "synthetic": false,
+  "encoder_localizer_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "automatic_retry": false,
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 0.7454234999604523,
+    "peak_tree_rss_bytes": 36487168,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "6d2259bddf5e0e5b6ef04d978f2ad39660152507f9d8efa2a2e995b7c0a9125c",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 30,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "verification": {
+    "status": "verified",
+    "feasibility": {
+      "passed": true,
+      "conditions": {
+        "episode_headroom": true,
+        "paired_headroom": true,
+        "diagnostic_all_covered": true
+      },
+      "thresholds": {
+        "minimum_covered_episodes": 170,
+        "minimum_complete_pairs": 80,
+        "diagnostic_episodes_required": 8
+      }
+    }
+  },
+  "result_sha256": "61d5c96c3a9fe9d97ac44a1b180a4b88107b96687cd626fe7363aea94e72c0f6",
+  "charged_seconds": 90.74542349996045,
+  "ledger_sha256": "3ae90ebe80897a8e4e4dd05c44f56188aa62cfdfd2983ab487e407edd813ea1e"
+}

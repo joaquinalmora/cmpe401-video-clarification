@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "run.py",
+    "test"
+  ],
+  "returncode": 0,
+  "seconds": 1.8196550831198692,
+  "bytecode_disabled": true,
+  "numerical_threads": 2
+}

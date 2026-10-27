@@ -1,0 +1,8 @@
+# Complete lightweight studio controller; model workers keep requirements.lock.txt.
+# Copied-distribution isolation verified locally; fresh public installation remains unverified.
+psutil==7.2.2
+requests==2.34.2
+certifi==2026.10.19
+charset-normalizer==3.5.1
+idna==3.20
+urllib3==2.8.0

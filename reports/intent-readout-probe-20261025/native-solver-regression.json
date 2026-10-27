@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "tests": 62,
+  "bytecode_disabled": true,
+  "numerical_threads": 2,
+  "source_sha256": {
+    "video-clarification/src/clarify_video/intent_readout_native.py": "f48340f2b5b0c2cdaaefe43cd81a6c407252eac05b20eb9de38e1d30e8f40070",
+    "video-clarification/tests/e2e_native_readout_solver.py": "072f869a1cead52fb1f493e12d0a4e41506978816844323ad3ac1f5278700ded"
+  }
+}

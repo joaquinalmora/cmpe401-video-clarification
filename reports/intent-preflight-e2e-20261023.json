@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "mode": "synthetic_no_models_or_network",
+  "checks": [
+    "valid",
+    "valid",
+    "bad-manifest-hash",
+    "altered-target",
+    "altered-screening",
+    "altered-query",
+    "altered-answer",
+    "privileged-input",
+    "missing-episode",
+    "altered-original",
+    "altered-same_feedback_filter",
+    "confirmation-prediction",
+    "unsorted-predictions",
+    "duplicate-json-key",
+    "nonfinite-json",
+    "unreviewed-exclusions",
+    "changed-historical-source"
+  ],
+  "check_count": 17,
+  "real_data_scored": false,
+  "historical_scorer_control_mismatch_reproduced": true
+}

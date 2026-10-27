@@ -1,0 +1,43 @@
+/Users/joaquinalmora/Desktop/CMPE 401/video-clarification/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+Loading CLIP models
+1/30 localized 4029
+2/30 localized 9485
+3/30 localized 1045
+4/30 localized 9667
+5/30 localized 4854
+6/30 localized 2698
+7/30 localized 2340
+8/30 localized 8929
+9/30 localized 5490
+10/30 localized 728
+11/30 localized 5783
+12/30 localized 2721
+13/30 localized 9173
+14/30 localized 9171
+15/30 localized 7751
+16/30 localized 7055
+17/30 localized 1223
+18/30 localized 3898
+19/30 localized 6117
+20/30 localized 755
+21/30 localized 3503
+22/30 localized 5435
+23/30 localized 8075
+24/30 localized 3370
+25/30 localized 8193
+26/30 localized 5976
+27/30 localized 8294
+28/30 localized 4975
+29/30 localized 7035
+30/30 localized 8666
+{
+  "planned_queries": 30,
+  "completed_queries": 30,
+  "coverage": 1.0,
+  "recall_at_1_iou_0_5_completed": 0.4666666666666667,
+  "recall_at_3_iou_0_5_completed": 0.6333333333333333,
+  "mean_top1_iou_completed": 0.45444700692055473,
+  "recall_at_1_iou_0_5_all_planned": 0.4666666666666667,
+  "recall_at_3_iou_0_5_all_planned": 0.6333333333333333
+}

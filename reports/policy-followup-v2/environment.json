@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.5.3",
+    "torch": "2.14.0",
+    "torchvision": "0.29.0",
+    "requests": "2.34.2",
+    "Pillow": "12.3.0"
+  },
+  "device": "CPU",
+  "localizer_threads": 4,
+  "paid_compute": false,
+  "timing": "Cumulative collection includes model loading, network, feature extraction, inference and per-case writes; excludes between-stage pauses, structural/media audits, bootstrap and report generation."
+}

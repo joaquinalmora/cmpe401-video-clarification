@@ -1,0 +1,27 @@
+{
+  "status": "installation_unverified",
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-B",
+    "-m",
+    "pip",
+    "--isolated",
+    "install",
+    "--disable-pip-version-check",
+    "--no-cache-dir",
+    "--retries",
+    "0",
+    "--timeout",
+    "10",
+    "--only-binary=:all:",
+    "--index-url",
+    "https://pypi.org/simple",
+    "-r",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements-readout.lock.txt"
+  ],
+  "returncode": 1,
+  "seconds": 0.5337836248800159,
+  "scope": "fresh optional NumPy/SciPy lock only; separate from main28pin verification",
+  "real_data_access": false,
+  "real_model_calls": 0
+}

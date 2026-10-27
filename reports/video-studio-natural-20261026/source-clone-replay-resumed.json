@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "scope": "copied public source/report trace CLI replay; no model/media/targets",
+  "source_sha256": {
+    "scripts/video_studio_session.py": "7c0750b218778e0da4bb6d570d6d2ad25b951e2652742a53dd60a2361e899731",
+    "scripts/preflight_intent_audit.py": "7cae4518a1b72b1cf0c6196e5c1aac592eb0d50f4aa2aa8ceadc6757c2bb7d47",
+    "src/clarify_video/__init__.py": "a07a4e941901ccdc692d5d247bd0ae4287cc594e1e9465be808e38c22dce89cd",
+    "src/clarify_video/studio_session.py": "7f1c3df721c32d3108b4ff154cbc2a84beec9adb2b73b40a810ac8063fa25587",
+    "src/clarify_video/feedback_protocol.py": "8a50f5b17da3e8469c468b1d38b3c5d99babcf66adab07c3d6c572765b4f2217",
+    "src/clarify_video/metrics.py": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1",
+    "reports/video-studio-natural-20261026/traces/filter.json": "eee1f697f74de6f14cc304f25e45b30110496362d764126fb9a6d01a3ee6b744",
+    "reports/video-studio-natural-20261026/traces/original.json": "f70cc6d76fbe3c7d1b80dc0d7e727702dfaf480de28b251ef630e2c47a91d799",
+    "reports/video-studio-natural-20261026/traces/README.md": "8a8dd5f7f03ea04c1298395505271603a523d00906afee7f26678c5fe91c82f5",
+    "reports/video-studio-natural-20261026/traces/recover_if_empty.json": "380b668a8a957dfef00dd9fe08121512649801984690a40c21eb67af3ed26ad4",
+    "reports/video-studio-natural-20261026/traces/always_search.json": "ca6e27c4c32e69210548560f1a17e176beb0d3373644d691ff61978203572c26"
+  },
+  "numerical_libraries_absent": {
+    "numpy": true,
+    "scipy": true,
+    "torch": true,
+    "tensorflow": true
+  },
+  "checks": [
+    {
+      "policy": "original",
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "scripts/video_studio_session.py",
+        "replay",
+        "--input",
+        "outputs/recorded-replay-original/trace.json",
+        "--output",
+        "outputs/recorded-replay-original/verified.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "policy": "filter",
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "scripts/video_studio_session.py",
+        "replay",
+        "--input",
+        "outputs/recorded-replay-filter/trace.json",
+        "--output",
+        "outputs/recorded-replay-filter/verified.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "policy": "recover_if_empty",
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "scripts/video_studio_session.py",
+        "replay",
+        "--input",
+        "outputs/recorded-replay-recover_if_empty/trace.json",
+        "--output",
+        "outputs/recorded-replay-recover_if_empty/verified.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "policy": "always_search",
+      "command": [
+        "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+        "-B",
+        "scripts/video_studio_session.py",
+        "replay",
+        "--input",
+        "outputs/recorded-replay-always_search/trace.json",
+        "--output",
+        "outputs/recorded-replay-always_search/verified.json"
+      ],
+      "status": "verified"
+    }
+  ],
+  "real_model_calls": 0,
+  "fresh_dependencies_installed": false
+}

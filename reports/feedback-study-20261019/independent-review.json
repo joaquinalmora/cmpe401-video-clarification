@@ -1,0 +1,39 @@
+{
+  "status": "cached_audit_complete_with_protocol_limitation",
+  "reviewer": "Astra /root/video_next_research, oracle gpt-6-astra xhigh",
+  "mode": "JSON-only cached audit; no model/feature arrays/fitting",
+  "verified": [
+    "raw original/feedback/ordinary and simple-control windows to IoUs, clean and noisy",
+    "all independent raw and filtered checkpoint selections",
+    "17352 training episode memberships and paired histories",
+    "299/100 split, aggregation, exact frozen failed gate and paired0/0/-1",
+    "noise hash selection and direction mapping",
+    "10000-resample conditional bootstrap intervals",
+    "recorded provenance and resource receipts"
+  ],
+  "result_discrepancies": [],
+  "protocol_limitation": {
+    "unsure_cases": 29,
+    "unrepairable_original_misses": 8,
+    "attainable_ceiling": 0.92,
+    "required_hit_rate": 0.9333333333333333,
+    "advancement_gate_attainable": false,
+    "frozen_gate_unchanged": true
+  },
+  "training_directional_counts_per_fit": {
+    "earlier": 868,
+    "later": 572,
+    "overlap": 1452
+  },
+  "development_counts": {
+    "overlap": 71,
+    "unsure": 29,
+    "earlier": 0,
+    "later": 0
+  },
+  "audit_limitations": [
+    "Selected filtered-control intervals were not persisted. Recorded per-source IoUs, aggregates and independent epoch selections were checked, but filtered intervals could not be independently reconstructed without a model pass. Raw ordinary outcomes were fully reconstructable and already establish the negative comparison."
+  ],
+  "interpretation": "No incremental hit benefit over ordinary adaptation on this development set. Failed unattainable gate is not broad evidence against feedback models. Tiny endpoint changes under7corruptanswers are not established robustness.",
+  "next_research": "Prospectively audit informative feedback coverage and attainable headroom. New source-separated study of intended-occurrence semantics or controlled boundary mistakes with equal-information simple controls; no retuning or further execution tonight."
+}

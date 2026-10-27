@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "manual artifact-producing CLI checks on cached synthetic aggregate; no model calls",
+  "known_fixture_hits": [
+    0,
+    0,
+    70,
+    70
+  ],
+  "known_logical_calls": [
+    140,
+    140,
+    280,
+    280
+  ],
+  "visual_review": "PNG inspected: all labels, values and fixture/cost disclosures visible, no overlap or clipping",
+  "checks": [
+    "incomplete refused",
+    "overwrite refused"
+  ],
+  "source_sha256": "cfc665ddd902d68d3fa78a3a27721f2fad33fe6e45226e5b21f92e3e0140fec7",
+  "png_sha256": "8cd50daf66b58abe5532da06654f956e1222f3b7d432b5f7d36425bb0c1d2c11"
+}

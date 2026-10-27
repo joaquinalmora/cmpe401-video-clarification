@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "request": {
+    "strategy": "always_search",
+    "max_recovery_calls": 1
+  },
+  "events": [
+    {
+      "seq": 0,
+      "type": "initial_prediction",
+      "payload": {
+        "prediction": {
+          "query": "A lady talking while she walks on the street",
+          "duration": 150.0,
+          "video_sha256": "2b6cab8b726521e2faaabf730e7b3bb92eb71509d15b43374ff71c331e1d41fb",
+          "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+          "backend": "moment_detr",
+          "region": [
+            0.0,
+            150.0
+          ],
+          "candidates": [
+            {
+              "start": 90.43767547607422,
+              "end": 122.33016204833984,
+              "score": 0.9971078038215637
+            },
+            {
+              "start": 1.3368576765060425,
+              "end": 82.968994140625,
+              "score": 0.9881128668785095
+            },
+            {
+              "start": 66.37330627441406,
+              "end": 109.5349349975586,
+              "score": 0.9283643960952759
+            },
+            {
+              "start": 1.201396107673645,
+              "end": 12.796876907348633,
+              "score": 0.02078999951481819
+            },
+            {
+              "start": 68.01959228515625,
+              "end": 85.31287384033203,
+              "score": 0.017860479652881622
+            },
+            {
+              "start": 25.702495574951172,
+              "end": 113.0054702758789,
+              "score": 0.0028708826284855604
+            },
+            {
+              "start": 65.37342834472656,
+              "end": 76.29747009277344,
+              "score": 0.0011404737597331405
+            },
+            {
+              "start": 128.698974609375,
+              "end": 138.5941162109375,
+              "score": 0.0010436160955578089
+            },
+            {
+              "start": 29.278833389282227,
+              "end": 37.23027801513672,
+              "score": 0.0005672608385793865
+            },
+            {
+              "start": 120.54776000976562,
+              "end": 126.16425323486328,
+              "score": 0.0003936832945328206
+            }
+          ]
+        },
+        "request": {
+          "strategy": "always_search",
+          "max_recovery_calls": 1
+        }
+      },
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "6181a277464d67701812814bbcd16deed8eb6b1579863e0df92e4c5a669b1bc9"
+    },
+    {
+      "seq": 1,
+      "type": "reply",
+      "payload": {
+        "reply": "later"
+      },
+      "previous_sha256": "6181a277464d67701812814bbcd16deed8eb6b1579863e0df92e4c5a669b1bc9",
+      "sha256": "1e463d52d5728bc99d6f84b7c4468ac712c75fc32ae6f50ac339a28045ed1c5a"
+    },
+    {
+      "seq": 2,
+      "type": "recovery_prediction",
+      "payload": {
+        "prediction": {
+          "query": "A lady talking while she walks on the street",
+          "duration": 150.0,
+          "video_sha256": "2b6cab8b726521e2faaabf730e7b3bb92eb71509d15b43374ff71c331e1d41fb",
+          "checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+          "backend": "moment_detr",
+          "region": [
+            122.0,
+            150.0
+          ],
+          "candidates": [
+            {
+              "start": 130.66438674926758,
+              "end": 138.802396774292,
+              "score": 0.9925252199172974
+            },
+            {
+              "start": 127.19564390182495,
+              "end": 138.39104843139648,
+              "score": 0.29364046454429626
+            },
+            {
+              "start": 122.0,
+              "end": 127.2883939743042,
+              "score": 0.12494456768035889
+            },
+            {
+              "start": 131.23010730743408,
+              "end": 136.1741065979004,
+              "score": 0.032120876014232635
+            },
+            {
+              "start": 139.70093154907227,
+              "end": 141.1038990020752,
+              "score": 0.002315565710887313
+            },
+            {
+              "start": 141.36745834350586,
+              "end": 143.43450355529785,
+              "score": 0.0002738579350989312
+            },
+            {
+              "start": 128.06551456451416,
+              "end": 129.7802815437317,
+              "score": 0.00014742276107426733
+            },
+            {
+              "start": 143.26624488830566,
+              "end": 145.0092658996582,
+              "score": 0.00010425446816952899
+            },
+            {
+              "start": 144.0110092163086,
+              "end": 147.05551528930664,
+              "score": 9.017078264150769e-05
+            },
+            {
+              "start": 141.3339443206787,
+              "end": 143.99163055419922,
+              "score": 4.333568722358905e-05
+            }
+          ]
+        }
+      },
+      "previous_sha256": "1e463d52d5728bc99d6f84b7c4468ac712c75fc32ae6f50ac339a28045ed1c5a",
+      "sha256": "ec41d6f61e5aa7c53d7145ff648e1a8f04c4a5aea2b06256e7df479353b38fe6"
+    }
+  ],
+  "state": {
+    "status": "complete",
+    "query": "A lady talking while she walks on the street",
+    "duration": 150.0,
+    "backend": "moment_detr",
+    "shown": [
+      90.43767547607422,
+      122.33016204833984
+    ],
+    "selected": {
+      "start": 130.66438674926758,
+      "end": 138.802396774292,
+      "score": 0.9925252199172974
+    },
+    "reply": "later",
+    "region": [
+      122.0,
+      150.0
+    ],
+    "recovery_attempts": 1,
+    "retrieval_calls": 2,
+    "reason": "recovery_selected_compatible"
+  }
+}

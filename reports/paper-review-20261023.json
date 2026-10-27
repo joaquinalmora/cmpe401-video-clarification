@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "date": "2026-10-23",
+  "source": "docs/paper/selective-clarification-20261023.tex",
+  "source_sha256": "6cc31beb2cd06fe06d99d0ff7906d7c02978f7b9e3b089270c2bafcffe5b223b",
+  "pdf": "output/pdf/selective-clarification-review-20261023.pdf",
+  "pdf_sha256": "4fff707c24d925b633f3c63d88f0ca2c629912a3f133ca55bdfa5bbe11de5f4c",
+  "pages": 6,
+  "double_column": true,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "historical_october17_preserved": true,
+  "real_quality_scoring": false,
+  "claims_review": "Reconciles local October19 negative reranker/feedback results and October20 resource-only evidence; new audit remains unexecuted.",
+  "limitations": [
+    "Human authorship review and recorded presentation remain.",
+    "Primary-literature references retained from dated reviewed source; no new related-work claim introduced."
+  ]
+}

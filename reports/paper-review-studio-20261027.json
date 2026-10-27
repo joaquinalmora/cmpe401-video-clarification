@@ -1,0 +1,30 @@
+{
+  "status": "verified_local_review_candidate",
+  "source": "docs/paper/bounded-feedback-recovery-20261027.tex",
+  "source_sha256": "eef7b3d46fd70d97232153377011b5d02e23b090a7dc25da3ba7e24357faf1cf",
+  "pdf_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/output/pdf/bounded-feedback-recovery-20261027.pdf",
+  "pdf_sha256": "dbba08dd1cd1d8dfe0d3127ea053957b2a638cff4e53b986a7f05ac27dcf38b8",
+  "pages": 6,
+  "layout": "double-column letter",
+  "references_resolved": true,
+  "warnings": [],
+  "all_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "render_sha256": {
+    "page-1.png": "c0607ac9a9219b6165502730ea5b8a14ecd8047e30c175233ae6d2fb9c3dd793",
+    "page-2.png": "7e86e808167c8a371b3ca7db443c343850973a1307e02001440aa2fa248f56d3",
+    "page-3.png": "48c43182432b8957a32024b5228f8c2cc3f138c9bac2b9f57aaa670dbe06699e",
+    "page-4.png": "64d6e0fbda44aeacd52f794636b25ed688e1e56368a01604770b0b155b83d56c",
+    "page-5.png": "9dc519c272abdaa15ad3d94061186ae4e4b6a6553cba56c6ed4e30f55d8f5dde",
+    "page-6.png": "591265128bb025b1bbc68ca3fe74d0ea1c9f259e963bae6c8a0958a15a90b942"
+  },
+  "benchmark_result": "43/83/83/79 hits of140; conditional141 logical calls versus filter140/always280; reusedTRAIN/simulated replies",
+  "actual_spoken_delivery_measured": false,
+  "publication_or_submission": false
+}

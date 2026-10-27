@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "run.py",
+    "test"
+  ],
+  "working_directory": "video-clarification",
+  "tests": 62,
+  "bytecode_disabled": true,
+  "numerical_threads": 2,
+  "synthetic_regressions": true
+}

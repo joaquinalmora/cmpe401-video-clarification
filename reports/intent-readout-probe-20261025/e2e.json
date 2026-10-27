@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "check_count": 8,
+  "checks": [
+    "feasible correctly classified with fixed native solver thread controls",
+    "anchor correctly classified with fixed native solver thread controls",
+    "identical correctly classified with fixed native solver thread controls",
+    "timeout correctly classified with fixed native solver thread controls",
+    "actual frozen hidden extraction, same-checkpoint reproduction and one shared readout solve",
+    "all four source/eight episode denominators and no SGD/development/confirmation",
+    "independent numerical witness reconstruction or retained solver non-certificate status",
+    "single-use activation replay refused"
+  ],
+  "synthetic_only": true,
+  "pretrained_models_loaded": false
+}

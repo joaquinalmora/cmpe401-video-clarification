@@ -1,0 +1,43 @@
+{
+  "status": "complete_scoped_verification",
+  "selected_snapshot_files": 340,
+  "source_snapshot": "outputs/cmpe401-intent-results-20261023/source",
+  "all_copied_source_bytes_unchanged": true,
+  "passed_checks": [
+    "clean-venv",
+    "stdlib-cli",
+    "stdlib-feedback-protocol",
+    "stdlib-intent-preflight",
+    "regression-reused-model-env",
+    "source-origin",
+    "report-cli-reused-ts-env",
+    "build-source-wheel",
+    "install-local-wheel-clean-env",
+    "installed-entrypoint",
+    "installed-package-origin"
+  ],
+  "blocked_checks": [
+    "fresh-reporting-install"
+  ],
+  "source_import_origins": {
+    "package": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/isolated-video-20261023/source/video-clarification/src/clarify_video/__init__.py",
+    "metrics": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/isolated-video-20261023/source/video-clarification/src/clarify_video/metrics.py",
+    "python": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python"
+  },
+  "clean_venv_installed_package_origin": {
+    "package": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/isolated-video-20261023/reporting-env/lib/python3.12/site-packages/clarify_video/__init__.py"
+  },
+  "local_wheel_install_no_dependencies": true,
+  "fresh_external_dependency_install_verified": false,
+  "full_model_setup_or_retraining_verified": false,
+  "real_model_calls": 0,
+  "participant_storage_access": false,
+  "limits": [
+    "Fresh reporting-lock installation refused at public PyPI DNS; numerical checks reused existing environments.",
+    "Clean source wheel installed offline with --no-deps; CLI/stdlib boundaries pass, not full scientific setup.",
+    "Historical reporting environment from October17 receipt is absent; attempted reuse failed before process launch and fallback used the current TS environment.",
+    "All source imports point at disposable copies; no original datasets, final outcomes or real models used."
+  ],
+  "local_evidence_root": "../../outputs/isolated-video-20261023",
+  "project_scope": "video-clarification"
+}

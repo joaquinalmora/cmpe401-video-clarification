@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moment — Fresh video pilot</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="interaction.css"><script type="module" src="app.mjs"></script></head>
+<body><header class="topbar"><span class="brand">moment<span> / fresh video pilot</span></span><span class="course">CMPE 401</span></header>
+<div id="qa" hidden>TEST MODE — synthetic answers, separate from your review.</div>
+<main><aside><div class="queue-heading"><h1>Your searches</h1><span id="progress">Loading…</span></div>
+<p>Different videos. Clips found by the model.</p><nav id="queue" aria-label="Search queue"></nav><button id="export" class="secondary" disabled>Export my answers</button><p class="tiny muted">Save at each step. Use the same browser to resume, and export when finished.</p><p id="export-status" role="status"></p></aside>
+<section class="workspace"><p id="error" role="alert" hidden></p><p id="failures" hidden></p>
+<div id="content" hidden><div class="eyebrow" id="case-number"></div><p class="prompt-label">Imagine you are looking for this event:</p><h2 id="query"></h2>
+<p class="intro">Use this description as your search goal. First check the model’s first result. Then check its alternatives. If the description is unclear or none of the clips work, say so.</p>
+<p id="phase" class="phase"></p><div id="choices" class="candidates"></div>
+<video id="player" controls playsinline preload="metadata" aria-label="Selected candidate video"></video>
+<div class="player-footer"><span id="playing"></span><button type="button" id="full-interval" class="text-button">Play full predicted segment</button></div>
+<p class="tiny muted">Quick previews show up to eight seconds near the middle. Play the full predicted segment before judging if the preview is not enough. The model’s boundaries may be wrong.</p>
+<form id="first" class="review-form"><h3>1. Before seeing alternatives</h3><div class="fields">
+<label>Is the event you are looking for clear?<select id="target-clear" required><option value="">Choose…</option><option value="yes">Yes</option><option value="no">No — the description is unclear</option><option value="unsure">Not sure</option></select></label>
+<label>Does the first result show that event?<select id="top1" required><option value="">Choose…</option><option value="yes">Yes</option><option value="partial">Partly — content or timing is off</option><option value="no">No</option><option value="unsure">Not sure</option></select></label></div>
+<button type="submit" class="primary">Save & see alternatives →</button></form>
+<form id="second" class="review-form" hidden><p id="first-summary" class="muted"></p><h3>2. Choose the best matching moment</h3><p id="question"></p>
+<label>Which choice best matches your search goal?<select id="answer" required></select></label>
+<p class="tiny muted">A is the original first result. Keep A if it is best. Choose “None of these” if all miss the event. These are full predicted segments, not just the preview frames.</p>
+<button type="submit" class="primary">Save & next search →</button></form>
+<div id="done" hidden><h3>All searches are saved.</h3><p>Export your answers using the button on the left.</p></div>
+</div></section></main><footer>Small retrieval pilot · no model training happens while you answer · dataset target timestamps are hidden</footer></body></html>

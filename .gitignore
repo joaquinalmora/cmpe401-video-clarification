@@ -1,0 +1,27 @@
+.venv/
+.venv-reporting/
+.venv-ego4d/
+.cache/
+data/
+outputs/
+vendor/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+.env
+.env.*
+
+# Frozen policy includes local weights; freeze-record.json supports exact recovery.
+reports/policy-followup-v2/frozen.json
+
+# Studio design logs and fresh QA browser profiles are runtime material.
+web/studio/.hallmark/
+
+# Temporary TeX builds and page renders; final review PDF is under output/pdf.
+tmp/pdfs/
+
+# Human-study reports stay local and are kept out of the repository history unread.
+reports/**/*human*
+reports/**/*participant*
+reports/**/*response*

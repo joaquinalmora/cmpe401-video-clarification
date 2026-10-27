@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "mode": "synthetic_metadata_only",
+  "checks": [
+    "relocated setup with numerical/model imports denied",
+    "invalid array/checkpoint bytes never loaded",
+    "eight fixed sources and no reference targets in manifest",
+    "no activation or ledger created",
+    "overwrite and wrong/stale/consumed activation refused",
+    "CPU/RAM/deadline/hash scope binding"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_feedback_prepare.py"
+}

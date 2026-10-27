@@ -1,0 +1,13 @@
+# Project instructions
+
+- On takeover, read [the current course handoff](../HANDOFF.md), then [the project roadmap](docs/roadmap.md). For an explicitly requested participant task only, use [the preserved human-study checkpoint](docs/checkpoint-human-review.md). Dated protocols and result receipts are evidence, not current launch authorization.
+
+- Working project: CMPE 401 interactive video localization. Music is parked.
+- Keep the small pretrained baseline reproducible. Do not silently change model, encoder, sampling, or preprocessing and compare results as if they were the same experiment.
+- Distinguish measured baseline results, manual human labels, simulated answers, and learned-policy results. Never report manual candidate selection or in-sample fitting as held-out improvement.
+- Do not train on validation/test data. Group new splits by original source video, including all derived questions and segments.
+- No target intervals or future user answers in the policy's inference inputs.
+- Keep media, weights, environments, generated pages, and caches out of Git. Preserve original upstream sources and licenses.
+- Run `python run.py test` for logic changes. Use the local review page to verify interface changes.
+- Start with short clips and one grounded clarification choice. Check the experiment plan before adding long-video search or free-form generation.
+- Do not publish, push, create a remote, or contact anyone unless requested.

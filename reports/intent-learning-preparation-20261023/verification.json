@@ -1,0 +1,32 @@
+{
+  "status": "verified_and_frozen",
+  "synthetic_e2e": {
+    "status": "passed",
+    "real_models_loaded": false,
+    "synthetic_tensor_training": true,
+    "checks": [
+      "matched initialized parameters and episode order",
+      "both intents every epoch",
+      "zero answer bits preserve anchor features",
+      "raw anchor swap invariance",
+      "target kwargs refused",
+      "copied heads/adapter gradients, frozen base",
+      "independent raw/filtered selection and exact reload",
+      "primary raw feedback and retained intervals/scores",
+      "exact remaining-error/swap/seed/IoU/ceiling gate arithmetic",
+      "privileged inputs/confirmation/wrong source/changed answer refused",
+      "cached endpoint/selection/gate verification and altered total refused"
+    ]
+  },
+  "required_regressions": 62,
+  "full_audit_gate_passed": true,
+  "real_training_activated": true,
+  "run_dir": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-learning-main-20261023",
+  "scope": "cached matched intended-occurrence learning only",
+  "seconds_cap": 1800,
+  "setup_QA_debit_seconds": 300,
+  "report_reserve_seconds": 45,
+  "primary": "feedback_raw",
+  "confirmation_closed": true,
+  "review": "Astra approved scientific design; post-run source/input checks and gate-admissibility fixes implemented before activation."
+}

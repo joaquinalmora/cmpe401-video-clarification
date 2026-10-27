@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "scope": "target-free fixed70 media preparation; no model or target scoring",
+  "source_count": 70,
+  "class_counts": {
+    "identity": 29,
+    "overhang": 38,
+    "padding": 3
+  },
+  "original_media_preserved": true,
+  "original_bytes": 762671415,
+  "configured_media_bytes": 858271827,
+  "worker_seconds": 861.5920944579411,
+  "charged_seconds": 1281.5920944579411,
+  "seconds_cap": 1800,
+  "qa_debit_seconds": 300,
+  "report_reserve_seconds": 120,
+  "verification_seconds": 5.680474666878581,
+  "peak_tree_rss_bytes": 95010816,
+  "owned_processes_ended": 132,
+  "model_calls": 0,
+  "annotation_targets_read": false,
+  "quality_scoring": false,
+  "plan_sha256": "f9e9a8b1d51da0dd0b11cf645436debdba1bc81f1639c6b66a7bfc8b5a5b300e",
+  "manifest_sha256": "7984f77738f89b6ebfa72f82adc304a3e67f54f43d42495576348c0f29539ebc",
+  "source_bindings": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/prepare_studio_media.py": "4639e8d6ea9b6c848aed741e612144a353ae03ee28d4a50fed0194f2ba638660",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/docs/studio-media-canonicalization-20261026.md": "a45f4ea7d1bbc8a5bdcacf96f93eee8dcd832580c28959ee6c9ab52928b84286",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_media.py": "abd53a0b390387024ed751cee5f87a61b027d543d7ffe1c4c771e3fe2731b4d5",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_runtime.py": "79d61b8296396b18dd59acfa195ab2b7de0ba33361e0a1d5fe00c451927cf26a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/scoped_supervision.py": "afcec4a97e669f78e28d9ce90ab6447304878a5f9f3e686bee3b782638e484f1",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_fit_media.py": "58107b4b2c8fb277c52a4c94a9c7b72a8da58a9025eba6efb6cedf002f76b15f",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/src/clarify_video/studio_natural_selection.py": "883b6f8219b281a8517d0b07ad4e5362504a69356c7f8d452084e98e26fa5267"
+  },
+  "ending_sha256": "6f6ab762f723ef1f697194160d7d6450381f4211cf9f14e9f86a4c9c39697428",
+  "activation_consumed": true,
+  "automatic_retry": false,
+  "preprocessing": "29 unchanged originals;41 whole-clip CFR30 H264 medium CRF18 re-encodes with locked trim/last-frame padding, original clock/dimensions preserved; changed preprocessing, no recovered visual evidence."
+}

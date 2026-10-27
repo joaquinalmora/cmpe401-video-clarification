@@ -1,0 +1,818 @@
+{
+  "frozen_sha256": "0233d9b34d553bcb3c1584481b228ef5cf2f844ccc7f82198c852e0054ceaa94",
+  "policy_sha256": "9cbb7c093a8deb98bb3586c5955405c3c1cb645f9b82b2cf3f77b990ae506a92",
+  "record": {
+    "manifest_sha256": "0fd028ef677d78a24e62b08902a8c4fed0888ca58103f4a5a8eb700df5c370f7",
+    "dev_sha256": "e53df3a9bf412b0c14f8714d57d03ce04432991b85a9c46dceb595eef49cefc9",
+    "created_at": "2026-09-26T01:24:54.304528+00:00",
+    "dev_audit": {
+      "structural": {
+        "completed": 150,
+        "failures": 0,
+        "distinct_sources": 150,
+        "counts": {
+          "train": {
+            "first_correct": 132,
+            "unrepairable": 7,
+            "repairable": 11
+          },
+          "dev": {}
+        },
+        "checks": [
+          "manifest membership",
+          "source grouping and exclusion",
+          "frozen checkpoint",
+          "original annotations",
+          "fixed choice construction",
+          "recomputed labels",
+          "prediction-only features",
+          "explicit failure accounting"
+        ]
+      },
+      "media_hashes_verified": 150,
+      "counts": {
+        "first_correct": 132,
+        "unrepairable": 7,
+        "repairable": 11
+      },
+      "completion": 1.0,
+      "dataset_sha256": "e53df3a9bf412b0c14f8714d57d03ce04432991b85a9c46dceb595eef49cefc9",
+      "human_validated": false
+    },
+    "learned_threshold": 0.75,
+    "gap_threshold": 0.02,
+    "original_threshold": 1.01,
+    "model": null,
+    "localizer_checkpoint_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+    "threshold_search": [
+      {
+        "threshold": 0.0,
+        "metrics": {
+          "queries": 150,
+          "hits": 143,
+          "recall": 0.9533333333333334,
+          "questions": 150,
+          "question_rate": 1.0,
+          "rescues": 11,
+          "unnecessary_questions": 132,
+          "unrepairable_questions": 7,
+          "utility": 0.9033333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.025,
+        "metrics": {
+          "queries": 150,
+          "hits": 143,
+          "recall": 0.9533333333333334,
+          "questions": 133,
+          "question_rate": 0.8866666666666667,
+          "rescues": 11,
+          "unnecessary_questions": 115,
+          "unrepairable_questions": 7,
+          "utility": 0.9089999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.05,
+        "metrics": {
+          "queries": 150,
+          "hits": 143,
+          "recall": 0.9533333333333334,
+          "questions": 95,
+          "question_rate": 0.6333333333333333,
+          "rescues": 11,
+          "unnecessary_questions": 79,
+          "unrepairable_questions": 5,
+          "utility": 0.9216666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.075,
+        "metrics": {
+          "queries": 150,
+          "hits": 143,
+          "recall": 0.9533333333333334,
+          "questions": 88,
+          "question_rate": 0.5866666666666667,
+          "rescues": 11,
+          "unnecessary_questions": 72,
+          "unrepairable_questions": 5,
+          "utility": 0.9239999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.1,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 81,
+          "question_rate": 0.54,
+          "rescues": 10,
+          "unnecessary_questions": 66,
+          "unrepairable_questions": 5,
+          "utility": 0.9196666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.125,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 80,
+          "question_rate": 0.5333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 65,
+          "unrepairable_questions": 5,
+          "utility": 0.92,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.15,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 77,
+          "question_rate": 0.5133333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 62,
+          "unrepairable_questions": 5,
+          "utility": 0.921,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.175,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 73,
+          "question_rate": 0.4866666666666667,
+          "rescues": 10,
+          "unnecessary_questions": 58,
+          "unrepairable_questions": 5,
+          "utility": 0.9223333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.2,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 72,
+          "question_rate": 0.48,
+          "rescues": 10,
+          "unnecessary_questions": 57,
+          "unrepairable_questions": 5,
+          "utility": 0.9226666666666667,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.225,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 71,
+          "question_rate": 0.47333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 57,
+          "unrepairable_questions": 4,
+          "utility": 0.9229999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.25,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 68,
+          "question_rate": 0.4533333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 54,
+          "unrepairable_questions": 4,
+          "utility": 0.9239999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.275,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 67,
+          "question_rate": 0.44666666666666666,
+          "rescues": 10,
+          "unnecessary_questions": 53,
+          "unrepairable_questions": 4,
+          "utility": 0.9243333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.3,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 66,
+          "question_rate": 0.44,
+          "rescues": 10,
+          "unnecessary_questions": 52,
+          "unrepairable_questions": 4,
+          "utility": 0.9246666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.325,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 64,
+          "question_rate": 0.4266666666666667,
+          "rescues": 10,
+          "unnecessary_questions": 50,
+          "unrepairable_questions": 4,
+          "utility": 0.9253333333333335,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.35,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 62,
+          "question_rate": 0.41333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 48,
+          "unrepairable_questions": 4,
+          "utility": 0.926,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.375,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 60,
+          "question_rate": 0.4,
+          "rescues": 10,
+          "unnecessary_questions": 46,
+          "unrepairable_questions": 4,
+          "utility": 0.9266666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.4,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 59,
+          "question_rate": 0.3933333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 45,
+          "unrepairable_questions": 4,
+          "utility": 0.927,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.425,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 57,
+          "question_rate": 0.38,
+          "rescues": 10,
+          "unnecessary_questions": 43,
+          "unrepairable_questions": 4,
+          "utility": 0.9276666666666668,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.45,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 55,
+          "question_rate": 0.36666666666666664,
+          "rescues": 10,
+          "unnecessary_questions": 41,
+          "unrepairable_questions": 4,
+          "utility": 0.9283333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.475,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 53,
+          "question_rate": 0.35333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 39,
+          "unrepairable_questions": 4,
+          "utility": 0.9289999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.5,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 51,
+          "question_rate": 0.34,
+          "rescues": 10,
+          "unnecessary_questions": 37,
+          "unrepairable_questions": 4,
+          "utility": 0.9296666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.525,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 50,
+          "question_rate": 0.3333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 36,
+          "unrepairable_questions": 4,
+          "utility": 0.93,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.55,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 47,
+          "question_rate": 0.31333333333333335,
+          "rescues": 10,
+          "unnecessary_questions": 33,
+          "unrepairable_questions": 4,
+          "utility": 0.931,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.575,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 47,
+          "question_rate": 0.31333333333333335,
+          "rescues": 10,
+          "unnecessary_questions": 33,
+          "unrepairable_questions": 4,
+          "utility": 0.931,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.6,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 46,
+          "question_rate": 0.30666666666666664,
+          "rescues": 10,
+          "unnecessary_questions": 32,
+          "unrepairable_questions": 4,
+          "utility": 0.9313333333333332,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.625,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 45,
+          "question_rate": 0.3,
+          "rescues": 10,
+          "unnecessary_questions": 31,
+          "unrepairable_questions": 4,
+          "utility": 0.9316666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.65,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 44,
+          "question_rate": 0.29333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 30,
+          "unrepairable_questions": 4,
+          "utility": 0.932,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.675,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 40,
+          "question_rate": 0.26666666666666666,
+          "rescues": 10,
+          "unnecessary_questions": 26,
+          "unrepairable_questions": 4,
+          "utility": 0.9333333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.7,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 40,
+          "question_rate": 0.26666666666666666,
+          "rescues": 10,
+          "unnecessary_questions": 26,
+          "unrepairable_questions": 4,
+          "utility": 0.9333333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.725,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 38,
+          "question_rate": 0.25333333333333335,
+          "rescues": 10,
+          "unnecessary_questions": 24,
+          "unrepairable_questions": 4,
+          "utility": 0.9339999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.75,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 37,
+          "question_rate": 0.24666666666666667,
+          "rescues": 10,
+          "unnecessary_questions": 23,
+          "unrepairable_questions": 4,
+          "utility": 0.9343333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.775,
+        "metrics": {
+          "queries": 150,
+          "hits": 141,
+          "recall": 0.94,
+          "questions": 28,
+          "question_rate": 0.18666666666666668,
+          "rescues": 9,
+          "unnecessary_questions": 16,
+          "unrepairable_questions": 3,
+          "utility": 0.9306666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.8,
+        "metrics": {
+          "queries": 150,
+          "hits": 141,
+          "recall": 0.94,
+          "questions": 25,
+          "question_rate": 0.16666666666666666,
+          "rescues": 9,
+          "unnecessary_questions": 13,
+          "unrepairable_questions": 3,
+          "utility": 0.9316666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.825,
+        "metrics": {
+          "queries": 150,
+          "hits": 136,
+          "recall": 0.9066666666666666,
+          "questions": 10,
+          "question_rate": 0.06666666666666667,
+          "rescues": 4,
+          "unnecessary_questions": 3,
+          "unrepairable_questions": 3,
+          "utility": 0.9033333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.85,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 2,
+          "question_rate": 0.013333333333333334,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 2,
+          "utility": 0.8793333333333334,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.875,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 2,
+          "question_rate": 0.013333333333333334,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 2,
+          "utility": 0.8793333333333334,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.9,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.925,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.95,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.975,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 1.0,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 1.01,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      }
+    ],
+    "gap_search": [
+      {
+        "threshold": 0,
+        "metrics": {
+          "queries": 150,
+          "hits": 132,
+          "recall": 0.88,
+          "questions": 0,
+          "question_rate": 0.0,
+          "rescues": 0,
+          "unnecessary_questions": 0,
+          "unrepairable_questions": 0,
+          "utility": 0.88,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.01,
+        "metrics": {
+          "queries": 150,
+          "hits": 141,
+          "recall": 0.94,
+          "questions": 37,
+          "question_rate": 0.24666666666666667,
+          "rescues": 9,
+          "unnecessary_questions": 25,
+          "unrepairable_questions": 3,
+          "utility": 0.9276666666666668,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.02,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 43,
+          "question_rate": 0.2866666666666667,
+          "rescues": 10,
+          "unnecessary_questions": 30,
+          "unrepairable_questions": 3,
+          "utility": 0.9323333333333333,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.05,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 48,
+          "question_rate": 0.32,
+          "rescues": 10,
+          "unnecessary_questions": 35,
+          "unrepairable_questions": 3,
+          "utility": 0.9306666666666666,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.08,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 53,
+          "question_rate": 0.35333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 39,
+          "unrepairable_questions": 4,
+          "utility": 0.9289999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.1,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 54,
+          "question_rate": 0.36,
+          "rescues": 10,
+          "unnecessary_questions": 40,
+          "unrepairable_questions": 4,
+          "utility": 0.9286666666666668,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.2,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 62,
+          "question_rate": 0.41333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 48,
+          "unrepairable_questions": 4,
+          "utility": 0.926,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 0.4,
+        "metrics": {
+          "queries": 150,
+          "hits": 142,
+          "recall": 0.9466666666666667,
+          "questions": 71,
+          "question_rate": 0.47333333333333333,
+          "rescues": 10,
+          "unnecessary_questions": 57,
+          "unrepairable_questions": 4,
+          "utility": 0.9229999999999999,
+          "question_cost": 0.05
+        }
+      },
+      {
+        "threshold": 1.01,
+        "metrics": {
+          "queries": 150,
+          "hits": 143,
+          "recall": 0.9533333333333334,
+          "questions": 150,
+          "question_rate": 1.0,
+          "rescues": 11,
+          "unnecessary_questions": 132,
+          "unrepairable_questions": 7,
+          "utility": 0.9033333333333333,
+          "question_cost": 0.05
+        }
+      }
+    ]
+  },
+  "restoration": "Restore original v1 policy, then replace only its threshold with the recorded learned_threshold."
+}

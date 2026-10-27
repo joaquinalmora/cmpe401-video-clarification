@@ -1,0 +1,78 @@
+{
+  "status": "ready_for_user_available_resource_pilot",
+  "created_at": "2026-10-19T18:05:07.228803+00:00",
+  "manifest": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/feedback-prototype-prepared-20261019/manifest.json",
+  "manifest_sha256": "99fc83e14c3d61416f40f4fcb26340d5a4e7339ae78f0fe9859d47584d8b0e24",
+  "source_bindings": 24,
+  "input_bindings": 3,
+  "fixed_timing_sources": 8,
+  "checks": {
+    "model-e2e": {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/feedback-prototype-setup-20261019/model-e2e.json",
+      "sha256": "b8b6ddb0a7f23ab8457dcf91ac4f561d85abb468779a5d3a740a0bd3b224f188",
+      "status": "passed"
+    },
+    "protocol-e2e": {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/feedback-prototype-setup-20261019/protocol-e2e.json",
+      "sha256": "ea5d6d09535049d201ed13668dee608e65b47f0796d6a36938f7c2c3af3208d4",
+      "status": "passed"
+    },
+    "metadata-e2e": {
+      "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/feedback-prototype-setup-20261019/metadata-e2e.json",
+      "sha256": "5486b0b1b8fcc7024719cc100a6c6a9ad8dc90b81d4184a334f2b3cb593c7701",
+      "status": "passed"
+    }
+  },
+  "historical_project_checks": {
+    "command": ".venv/bin/python -B run.py test",
+    "count": 62,
+    "status": "passed",
+    "note": "Executed during setup before final changes confined to new feedback module/test and metadata binding; retained historical code unchanged."
+  },
+  "test_first_evidence": [
+    "Missing prototype CLI initially failed E2E",
+    "Crop integration probe failed before implementation",
+    "Synthetic timing command failed before implementation",
+    "Metadata preparation command failed before implementation",
+    "Nonfinite crop regression failed before fix"
+  ],
+  "metadata_preparation_numerical_imports_blocked": true,
+  "real_feature_arrays_decoded": false,
+  "real_checkpoint_loaded": false,
+  "real_labeled_fits": 0,
+  "quality_metrics_computed": false,
+  "activation_created": false,
+  "ledger_created": false,
+  "pilot_started": false,
+  "workers_launched": false,
+  "future_pilot_caps": {
+    "seconds": 1800,
+    "cpu_threads": 2,
+    "sampled_process_tree_rss_bytes": 3000000000
+  },
+  "future_scientific_training_authorized": false,
+  "historical_bindings": [
+    {
+      "manifest": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-prepared-20261019/manifest.json",
+      "sha256": "50ae75c7857dbb8b907e26fd265b5a41ffee8e84bbb0547b4ebf58f9eac83c2d",
+      "source_bindings": 16,
+      "input_bindings": 2,
+      "status": "unchanged"
+    },
+    {
+      "manifest": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-nested-20261019/manifest.json",
+      "sha256": "1fcdd7821ceb9dfe85b856d4d74999d3879967a2ad8fd1b5f7a4d4426674b5ba",
+      "source_bindings": 22,
+      "input_bindings": 2,
+      "status": "unchanged"
+    }
+  ],
+  "old_phase2_state_sha256": "48640c2b7f42ecc40ef977f63d1f8a4b6d719a35885e5c8231b0c506dd9bb729",
+  "research_review": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/feedback-prototype-setup-20261019/research-review.json",
+  "limitations": [
+    "Tiny synthetic checks establish engineering behavior only",
+    "Production runtime and memory not yet measured",
+    "No improvement or human benefit established",
+    "Full study needs a separately frozen protocol and authorization"
+  ]
+}

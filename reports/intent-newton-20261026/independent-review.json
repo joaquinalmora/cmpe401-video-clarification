@@ -1,0 +1,20 @@
+{
+  "reviewer": "Astra",
+  "decision": "scientific prerequisites met for separately frozen no-fit internal assessment after QA",
+  "independently_verified": [
+    "32 source and147 fitting-input bindings",
+    "unchanged70/24split andwarmstarts",
+    "unchangedgeometry",
+    "model/resultlocks andcleanidleending",
+    "allthreeoutwardgradientintervalgapcombinations",
+    "Hessian full140episode normalization"
+  ],
+  "interpretation": "Certification obstacle resolved; no demonstrated substantial underoptimization or heldout improvement",
+  "posterior_old_point_gap_upper_bounds": {
+    "primary": 0.0007397546294534153,
+    "answer_blind": 6.417244411149882e-05
+  },
+  "method": "Old objective upper bound minus new certified objective lower bound, outward rounded; same constrained objective and feasible domain",
+  "no_optimization_or_model_inference": true,
+  "holdout_labels_not_read": true
+}

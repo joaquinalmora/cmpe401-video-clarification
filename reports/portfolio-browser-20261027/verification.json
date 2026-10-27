@@ -1,0 +1,82 @@
+{
+  "status": "verified",
+  "scope": "Cached Terminal receipts, source/HTML/download bytes, fresh process liveness and visual review; no browser rerun or new model calls",
+  "terminal_seconds": 15.44081045803614,
+  "studio_browser_checks": 5,
+  "recorded_view_browser_checks": 9,
+  "owned_recorded_identities_ended": 36,
+  "owned_processes_alive": 0,
+  "clean_unforced": true,
+  "source_sha256": {
+    "scripts/verify_portfolio_browser.py": "ac345b99aa3a8b0cd4343e4242baca07167f5452339a386392bec0667ca4065d",
+    "tests/e2e_long_video_view.mjs": "920e01ba8f917bd7ddbff2409b19d61b94777e2d5699afdec0fd929cf49eaf08",
+    "scripts/export_long_video_view.py": "8f24357b5daa04eabfa54db97ef1aac398c728560ac730f33a308d72fbbcc98c",
+    "scripts/verify_studio_browser.py": "30f325c97e7f13f14ba483bf0c96de1e6caa6860247b4f4ba3aa020f64750f02",
+    "scripts/check_video_studio_browser.py": "edd07d821335aa1f5aee1e3b8e1dfb87e2f7646250862368421f967b7d8f8588",
+    "src/clarify_video/scoped_supervision.py": "afcec4a97e669f78e28d9ce90ab6447304878a5f9f3e686bee3b782638e484f1",
+    "scripts/long_video_replay_driver.py": "290c1fde2a8490c0aa2a669455271593d054be3846be0373f0e438f346e3459f",
+    "web/long-video/index.html": "1591820dd5b9ec9c23c58bf716630d712bffc91aa7e83ef7521db29eaa102b89",
+    "web/long-video/style.css": "43496d11969a966abad154a165ff13e5a15f938d923ec075438a916e1ad0559a",
+    "web/long-video/app.mjs": "86b2248a6aacd7b93fbb20f6700381190b49270103df014d3ad6edb6dc8831c6"
+  },
+  "terminal_receipt_sha256": "251b8f2b202b4a5bc8480df4eea7e74f1006ef1dfeed225a8539386d3edae455",
+  "html_sha256": "30951ebc32d0d5d1b6e72412951fe79d4ae4c5982642eb80446e542e366e66b9",
+  "trace_sha256": "6c172934a5931816a2e719e585937566aebb9646011b1ad12bd455bfeeee6e75",
+  "replay_zip_html_identical": true,
+  "screenshots": [
+    {
+      "path": "browser/desktop.png",
+      "sha256": "cd7f0d98e895af5b2f831b06957fbb561b90354176ee35ddf6576c6c23be37a2",
+      "width": 1440,
+      "height": 1883,
+      "visually_inspected": true
+    },
+    {
+      "path": "browser/phone.png",
+      "sha256": "a947ca7aa930a77de95e85f1f4e87cf7a638f39bb7d7e0b60f945a06712f200b",
+      "width": 375,
+      "height": 2950,
+      "visually_inspected": true
+    },
+    {
+      "path": "browser/small-phone.png",
+      "sha256": "5555cabdd31cf186e3a7c8dc95f35330edd072a1d3070c53894087144181b120",
+      "width": 320,
+      "height": 3101,
+      "visually_inspected": true
+    },
+    {
+      "path": "studio/task/browser/desktop-initial.png",
+      "sha256": "bf0485da813673f50c0536b6cc1ad822d38aea6efa3525f35b42c97bbfb7e688",
+      "width": 1440,
+      "height": 1177,
+      "visually_inspected": true
+    },
+    {
+      "path": "studio/task/browser/desktop-recovered.png",
+      "sha256": "fbb6983d82ee7286c72feb41547552b589c5348c9ba6fb2be4a7b0ec75a2ef93",
+      "width": 1440,
+      "height": 1177,
+      "visually_inspected": true
+    },
+    {
+      "path": "studio/task/browser/phone-390.png",
+      "sha256": "6da3de54fa43c80e478a839319c217005cdc450a1a27d4d6c1adc265db792e0c",
+      "width": 390,
+      "height": 1503,
+      "visually_inspected": true
+    },
+    {
+      "path": "studio/task/browser/phone-320.png",
+      "sha256": "24a836f86b7ea5dc2df12f6e452d85579d3501461c5d77503e6db7b8a4b74b2c",
+      "width": 320,
+      "height": 1504,
+      "visually_inspected": true
+    }
+  ],
+  "download_replays_passed": 2,
+  "frozen_operational_sources_unchanged": 42,
+  "new_model_calls": 0,
+  "quality_scoring": false,
+  "existing_profile_or_participant_storage_inspected": false
+}

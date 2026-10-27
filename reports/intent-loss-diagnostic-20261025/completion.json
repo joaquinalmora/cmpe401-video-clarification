@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "synthetic": false,
+  "selector_forwards": 16,
+  "optimizer_updates": 0,
+  "encoder_localizer_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 0.9463393751066178,
+    "peak_tree_rss_bytes": 314458112,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "ad45a3b90a28629c3db0dc91e79643ea4059547c95e55df58339f890d0b59056",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 30.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "verification": {
+    "status": "verified",
+    "selector_forwards": 16,
+    "optimizer_updates": 0,
+    "episodes_per_arm": 8
+  },
+  "result_sha256": "f7341f0425dbbc5badc3f637e37e2c9e6915934b510e7fee493cf900c977ab8d",
+  "charged_seconds": 90.94633937510662,
+  "ledger_sha256": "6279f21d50b9b5ab4c70007a9cbb5084726868c1a409f1e5541007655f60622d"
+}

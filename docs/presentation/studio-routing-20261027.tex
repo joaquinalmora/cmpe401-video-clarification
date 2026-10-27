@@ -1,0 +1,149 @@
+\documentclass[aspectratio=169,14pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx}
+\definecolor{ink}{HTML}{14212B}
+\definecolor{accent}{HTML}{176B78}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{title}{size=\Huge,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{\hfill\color{accent}\scriptsize\insertframenumber\hspace{5mm}\vspace{3mm}}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setlength{\tabcolsep}{7pt}
+\hypersetup{pdftitle={Moment: Feedback-Directed Video Search},pdfauthor={CMPE 401 local review draft},pdfsubject={Three-minute recording draft; fixed reused-TRAIN routing comparison}}
+\title{Moment: Feedback-Directed Video Search}
+\author{CMPE 401 local review draft}
+\date{27 October 2026 (UTC)}
+\newcommand{\caveat}[1]{{\footnotesize\color{ink!75}#1\par}}
+
+% Verified complete benchmark: reports/studio-routing-20261027/summary.md
+% Independent review: reports/studio-routing-20261027/independent-review.json
+\newcommand{\BenchmarkStatus}{Conditional recovery adds no hits}
+\newcommand{\OriginalHits}{43}
+\newcommand{\OriginalIoU}{0.272}
+\newcommand{\OriginalCalls}{140}
+\newcommand{\FilterHits}{83}
+\newcommand{\FilterIoU}{0.508}
+\newcommand{\FilterCalls}{140}
+\newcommand{\ConditionalHits}{83}
+\newcommand{\ConditionalIoU}{0.510}
+\newcommand{\ConditionalCalls}{141}
+\newcommand{\AlwaysHits}{79}
+\newcommand{\AlwaysIoU}{0.488}
+\newcommand{\AlwaysCalls}{280}
+\newcommand{\BenchmarkResourceLine}{Shared work: 70 initial + 137 crop requests, 1.581\,GB sampled peak. Always-search rescued 5 and harmed 9 versus filtering.}
+
+\begin{document}
+
+% Suggested 0:00--0:25. Sources: docs/studio-method-and-replay.md;
+% reports/video-studio-natural-20261026/summary.md. Released models are attributed.
+\begin{frame}[plain]
+\vspace{3mm}
+{\color{accent}\large Moment: feedback-directed video search\par}
+\vspace{5mm}
+{\Huge\bfseries One reply,\\one bounded recovery\par}
+\vspace{5mm}
+{\large Play a proposed moment. Refine the intended occurrence.\par}
+\vspace{4mm}
+\caveat{Released Moment-DETR and frozen CLIP supply retrieval.\\Project code owns routing, supervision, the interface and replay.}
+\vfill
+{\footnotesize CMPE 401 local review draft\hfill27 October 2026 (UTC)\par}
+\end{frame}
+
+% Suggested 0:25--0:55. Actual generated-fixture browser screenshot used once.
+% Source: reports/studio-browser-fix-20261026/summary.md, desktop-recovered.png.
+\begin{frame}{A playable correction}
+\begin{columns}[c,onlytextwidth]
+\begin{column}{0.55\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=53mm,keepaspectratio]{reports/studio-browser-fix-20261026/desktop-recovered.png}
+\end{column}
+\begin{column}{0.41\textwidth}
+Describe a moment.\par
+\vspace{4mm}
+Reply earlier, later, overlap or unsure.\par
+\vspace{4mm}
+Play the selected interval and download its trace.\par
+\end{column}
+\end{columns}
+\vspace{2mm}
+\caveat{Generated video and fixture predictions. This capture establishes interaction and playback, with no accuracy claim.}
+\end{frame}
+
+% Suggested 0:55--1:25. Sources: docs/studio-routing-benchmark-design-20261026.md;
+% docs/studio-method-and-replay.md. Original receives no answer.
+\begin{frame}{Existing proposals and one new search}
+\small
+\centering
+\begin{tabular}{lp{8.1cm}}
+\toprule
+Control & Decision after initial retrieval\\
+\midrule
+Original & Keep the shown interval, without a reply.\\[2pt]
+Filter & Choose the highest-scored compatible original.\\[2pt]
+Conditional & Use compatible originals. Search once when none exist.\\[2pt]
+Always search & Request one crop whenever reply support exists.\\
+\bottomrule
+\end{tabular}
+\par\vspace{4mm}
+\raggedright\normalsize
+The three feedback controls share the same reply.\par
+\vspace{2mm}
+\caveat{Compatibility can hide a wrong proposal. Scores across crop contexts are uncalibrated. This router is an explicit heuristic.}
+\end{frame}
+
+% Suggested 1:25--1:55. Sources: frozen routing/media protocols;
+% reports/studio-media-20261027/result.json. No new held-out or human claim.
+\begin{frame}{A fixed comparison with explicit ownership}
+70 existing fitting sources, two intents each.\par
+\vspace{3mm}
+Initial predictions lock before a separate worker simulates the 140 replies.\par
+\vspace{3mm}
+All controls share the same media: 29 originals and 41 disclosed re-encodes.\par
+\vspace{3mm}
+One owned worker, two CPU threads, sampled 3\,GB bound.\par
+\vspace{3mm}
+\caveat{Reused TRAIN, fixed denominator, no redraw. Preparation closed at 1,281.6/1,800 charged seconds with zero model calls. Changed preprocessing includes last-frame padding.}
+\end{frame}
+
+% Suggested 1:55--2:30. Complete result independently verified.
+% Logical calls sum requested retrievals over140intents, not actual shared work.
+\begin{frame}{\BenchmarkStatus}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrr}
+\toprule
+Control & Hits/140 & Mean IoU & Logical calls\\
+\midrule
+Original &\OriginalHits&\OriginalIoU&\OriginalCalls\\
+Filter &\FilterHits&\FilterIoU&\FilterCalls\\
+Conditional &\ConditionalHits&\ConditionalIoU&\ConditionalCalls\\
+Always search &\AlwaysHits&\AlwaysIoU&\AlwaysCalls\\
+\bottomrule
+\end{tabular}
+\par\vspace{4mm}
+\raggedright\normalsize
+\BenchmarkResourceLine\par
+\vspace{3mm}
+\caveat{Full charge: 3,986/7,200 seconds. The 140 intents form 70 source pairs. Logical requests differ from actual shared work and independent policy latency.}
+\end{frame}
+
+% Suggested 2:30--3:00. Sources: reports/video-studio-natural-20261026/summary.md;
+% reports/intent-internal-assessment-20261026/summary.md; docs/studio-method-and-replay.md.
+\begin{frame}{Inspectable decisions and retained failures}
+\large
+Natural illustration: two cold retrievals in 24.833 worker seconds, 1.207\,GB sampled peak.\par
+\vspace{4mm}
+All 560 policy traces replay in isolated standard-library Python.\par
+\vspace{4mm}
+\normalsize
+Earlier learned readout: 3/48 hits versus historical crop 30/48. That separate family remains closed.\par
+\vspace{3mm}
+\caveat{The illustration was unscored and scripted. Reused TRAIN and simulated replies do not establish held-out effectiveness or human benefit. No optimal-routing or SOTA claim follows.}
+\end{frame}
+
+\end{document}

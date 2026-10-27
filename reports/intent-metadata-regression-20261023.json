@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "mode": "synthetic_metadata_only",
+  "checks": [
+    "400unique source groups",
+    "all query/clip variants grouped",
+    "all prior planned source exclusion",
+    "200/80/120split before eligibility and predictions",
+    "canonical separated target pair",
+    "input-order invariance",
+    "TRAIN-only annotation name",
+    "exclusive output",
+    "pair fixed before prediction changes",
+    "answer-only paired input differences",
+    "no target/index/IoU in method input",
+    "no confirmation outcome access",
+    "equal-answer exclusion without redraw",
+    "all screening denominators retained",
+    "cheap-control ceiling stops learning",
+    "attainable relative-error target",
+    "support/category/headroom floors",
+    "all control intervals and scores retained",
+    "source draw before annotation eligibility",
+    "reachable support gate at80train/30development",
+    "isolated no-site-packages metadata execution",
+    "missing or wrong clip/query identity refused"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_intent_prepare.py"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "complete_and_independently_reviewed",
+  "completed": 8,
+  "planned": 8,
+  "charged_seconds": 105.91190541698597,
+  "cap_seconds": 600,
+  "ledger_entries": 4,
+  "ledger_reconciles": true,
+  "ledger_sha256": "4e17b67cac3bb5869b78477515491348ae9962e7e146508059667a01539f509a",
+  "all_owned_processes_ended": true,
+  "no_followup_worker_or_monitor": true,
+  "quality_scored": false,
+  "model_fitting": false,
+  "confirmation_processed": 0,
+  "source_and_input_bindings_verified": true,
+  "main_verification": "verification.json",
+  "independent_review": "independent-review.json"
+}

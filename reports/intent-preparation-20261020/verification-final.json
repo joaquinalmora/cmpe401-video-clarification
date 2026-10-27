@@ -1,0 +1,87 @@
+{
+  "status": "metadata_prototype_verified",
+  "source_sha256": {
+    "scripts/prepare_intent_study.py": "30a36246e7d61938106d015ca3dbfe0410c6bc4d2fb21b364167d7cce46cdf41",
+    "tests/e2e_intent_prepare.py": "ad18446b4fcc5657d772bdcb025280a2dcd00723416dbb8fb65fbfa41adddcbd",
+    "docs/intent-study-20261020.md": "c80730f7733172fd54b7422b6dc77062504af247b0c351321f20afb985715b92"
+  },
+  "e2e_receipt_sha256": "13bb3a661633fa7e224cd1f9294e69655b06e06af5ddb1cc5fe8b2311416dd1a",
+  "historical_binding_checks": [
+    {
+      "manifest": "outputs/feedback-study-20261019/manifest.json",
+      "sha256": "77efeb318365a4a9f8efc4090e59220eb2587ed3dc52093206da01a2ac5a3c50",
+      "source_bindings": 31,
+      "input_bindings": 5,
+      "current_binding_differences": [
+        {
+          "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements.lock.txt",
+          "original_sha256": "b73458aafca8411e8b1be66e2ba1729822b9f683368de559361955ebf039b53f",
+          "current_sha256": "33ac080138c25d1a7135fae638a7c8fa480e5f1b8b806feae1d1020f22c3b69e",
+          "preserved_original_snapshot": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-nested-20261019/source-snapshot/12-requirements.lock.txt",
+          "only_change": "certifi2026.7.22\u21922026.10.19",
+          "no_historical_manifest_modified": true
+        }
+      ],
+      "all_other_bindings_unchanged": true
+    },
+    {
+      "manifest": "outputs/reranker-nested-20261019/manifest.json",
+      "sha256": "1fcdd7821ceb9dfe85b856d4d74999d3879967a2ad8fd1b5f7a4d4426674b5ba",
+      "source_bindings": 22,
+      "input_bindings": 2,
+      "current_binding_differences": [
+        {
+          "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements.lock.txt",
+          "original_sha256": "b73458aafca8411e8b1be66e2ba1729822b9f683368de559361955ebf039b53f",
+          "current_sha256": "33ac080138c25d1a7135fae638a7c8fa480e5f1b8b806feae1d1020f22c3b69e",
+          "preserved_original_snapshot": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-nested-20261019/source-snapshot/12-requirements.lock.txt",
+          "only_change": "certifi2026.7.22\u21922026.10.19",
+          "no_historical_manifest_modified": true
+        }
+      ],
+      "all_other_bindings_unchanged": true
+    },
+    {
+      "manifest": "outputs/reranker-prepared-20261019/manifest.json",
+      "sha256": "50ae75c7857dbb8b907e26fd265b5a41ffee8e84bbb0547b4ebf58f9eac83c2d",
+      "source_bindings": 16,
+      "input_bindings": 2,
+      "current_binding_differences": [
+        {
+          "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/requirements.lock.txt",
+          "original_sha256": "b73458aafca8411e8b1be66e2ba1729822b9f683368de559361955ebf039b53f",
+          "current_sha256": "33ac080138c25d1a7135fae638a7c8fa480e5f1b8b806feae1d1020f22c3b69e",
+          "preserved_original_snapshot": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/reranker-nested-20261019/source-snapshot/12-requirements.lock.txt",
+          "only_change": "certifi2026.7.22\u21922026.10.19",
+          "no_historical_manifest_modified": true
+        }
+      ],
+      "all_other_bindings_unchanged": true
+    }
+  ],
+  "real_pool_created": false,
+  "real_exclusion_inventory_created": false,
+  "new_media_or_inference": false,
+  "new_model_fit": false,
+  "confirmation_outcomes_read": false,
+  "numerical_model_stack_imported": false,
+  "remaining": [
+    "independently verify complete prior-planned-source exclusions",
+    "freeze real400-source metadata plan",
+    "implement/test/freeze supervised eight-source fresh-media resource pilot",
+    "measure actual information/headroom with all cheap controls",
+    "if supported implement/freeze learned comparison and its compute budget"
+  ],
+  "upstream_TRAIN_metadata_only": {
+    "queries": 7218,
+    "sources": 2214,
+    "queries_with_two_separated_windows": 2363,
+    "sources_with_any_eligible_query": 1529,
+    "sources_with_all_queries_eligible": 184,
+    "annotation_path": "vendor/moment_detr/data/highlight_train_release.jsonl",
+    "annotation_sha256": "fd28404187468f57cf99242be2963127dc9b4aef26c7de3cb9469569801f2625",
+    "note": "Aggregate annotation metadata only; no source pool draw, prediction or final performance"
+  },
+  "supersedes_verification": "verification.json",
+  "review_identity_gap_fixed": true
+}

@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": [
+    "Actual300s source yields exact150s/60s selected windows with preserved source bytes",
+    "Global149\u2013151s transition appears at local29\u201331s; sampled dark/bright/dark independently decoded",
+    "Existing output, changed and duplicate-field plans are refused without replacing evidence",
+    "Encoder failure and whole-stage timeout retain failed/not-attempted dispositions"
+  ],
+  "pixel_levels": [
+    0,
+    255,
+    0,
+    0
+  ],
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "quality_scoring": false,
+  "generation_command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-nostdin",
+    "-f",
+    "lavfi",
+    "-i",
+    "color=black:s=320x180:r=2:d=300",
+    "-vf",
+    "drawbox=x=0:y=0:w=iw:h=ih:color=white:t=fill:enable='gte(t,149)*lt(t,151)'",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "1",
+    "-filter_threads",
+    "1",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-media-boundary-green-20261027/generated-300.mp4"
+  ],
+  "preparation_command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-I",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/prepare_long_video_media.py",
+    "--plan",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-media-boundary-green-20261027/plan.json",
+    "--source",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-media-boundary-green-20261027/generated-300.mp4",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-media-boundary-green-20261027/prepared"
+  ],
+  "manifest_sha256": "b464c32313b6cd826d5864035d326f656efd64fae9f2a60a453a66e650b98208",
+  "source_sha256": {
+    "scripts/prepare_long_video_media.py": "49f2279018c700a91b4afa3d0a3d22a585052261eda0d48170bf01ef8bf1b72a",
+    "tests/e2e_long_video_media.py": "3191847a846bbfac9b8f1d85626a660987019473b4fb73ad6b74913da8b936f9"
+  }
+}

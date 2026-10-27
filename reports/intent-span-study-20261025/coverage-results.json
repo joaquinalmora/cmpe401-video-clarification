@@ -1,0 +1,4197 @@
+{
+  "status": "complete",
+  "source_count": 94,
+  "episode_count": 188,
+  "original_oracle": {
+    "hits": 129,
+    "success": 0.6861702127659575,
+    "mean_iou": 0.6119406463688486,
+    "fully_covered_pairs": 40,
+    "privileged_oracle": true
+  },
+  "original_compatible_oracle": {
+    "hits": 127,
+    "success": 0.675531914893617,
+    "mean_iou": 0.5990514820198329,
+    "fully_covered_pairs": 38,
+    "privileged_oracle": true
+  },
+  "lattice_oracle": {
+    "hits": 188,
+    "mean_iou": 1.0,
+    "fully_covered_pairs": 94,
+    "privileged_oracle": true
+  },
+  "lattice_compatible_oracle": {
+    "hits": 188,
+    "mean_iou": 1.0,
+    "fully_covered_pairs": 94,
+    "privileged_oracle": true
+  },
+  "previously_uncovered_filter_errors": 59,
+  "previously_uncovered_now_covered": 59,
+  "bank_checks": {
+    "answer_independent": true,
+    "includes_exact_duration": true,
+    "deduplicated": true,
+    "max_size": 2860
+  },
+  "banks": {
+    "ga8XMB5J-7o": {
+      "count": 2860,
+      "sha256": "9d1876e060568fbe6564442e5d2aba929401fb0dd55ffd9bb8f7a03b968b30d8"
+    },
+    "I0DX-dCN9DM": {
+      "count": 2860,
+      "sha256": "c27df4645441f4836482e010550426e5ac6080f79aa318ba9dea342c0a9d801a"
+    },
+    "FbIuv7yPoFc": {
+      "count": 2860,
+      "sha256": "7f0a39a5f01fb0b6d2fdc9d2f108d8417a33654861004584876a064b2a7f62f2"
+    },
+    "c2zLFrMLktI": {
+      "count": 2860,
+      "sha256": "bdf80147532b930221552c5fe9f2adaa31829a7c01b5be63c679be7f9f11ca36"
+    },
+    "hvKZSuD2i2k": {
+      "count": 2860,
+      "sha256": "2f60a961230f1d42ab3bcf3ffc2439f6af5c710f6eb8c8a0f8b33f2b18e4aaba"
+    },
+    "iggHqjup-Ak": {
+      "count": 2860,
+      "sha256": "a2e5ccd0793b228a66feb36dfa5650fa4974c718f82cc6be46aadf7031486b2f"
+    },
+    "fL5QCICAyxY": {
+      "count": 2860,
+      "sha256": "56b16befb4236a9dbdeb77bf90136f86ed06ce8c224b3d480891b3ba6e9447b5"
+    },
+    "5-pHuu3MHPU": {
+      "count": 2860,
+      "sha256": "43780cd3d5cf7c293166501f25805c05bf1dff68a3891aa7d14a6cc71801098c"
+    },
+    "BmknAhM3yNs": {
+      "count": 2860,
+      "sha256": "7ba5d94cd4c678c3b5516d7f38b2a862ce2bbe931e9c82aefc49fcbc93ee3cc5"
+    },
+    "nqpx0jIZb34": {
+      "count": 2860,
+      "sha256": "f6326cded38fd26aae9996df8ac0873c43f89b63040f5a0dc927e8732c289317"
+    },
+    "JHWPaTYp3HQ": {
+      "count": 2860,
+      "sha256": "76dc56a3683be9031ff4d21e7e914e64c3334c029a8dca13b679fd2e0b3c3144"
+    },
+    "pRxfkmhDH5Y": {
+      "count": 2860,
+      "sha256": "a2197ad82130ebb1754dbda53258833e83a263f3c4111c692b8f10e8e0c21332"
+    },
+    "wEbLiJ1A6vg": {
+      "count": 2860,
+      "sha256": "eae164c568d0f8d270d606d59f712bf9ea772d7831040cac39e6f77687303cd6"
+    },
+    "24MOUVeMxA8": {
+      "count": 2860,
+      "sha256": "9a273fbfc769d9df6ce410753b966039f5eadc6561df33a566cdf5df3cf9efd1"
+    },
+    "73FLQavycys": {
+      "count": 2860,
+      "sha256": "428caad1e11d4e0461580661d60f0bdf5cea1516ab6f3c1d7e5f7fcb8ac64b87"
+    },
+    "CR1fubD0GuM": {
+      "count": 2860,
+      "sha256": "5dc35972033dc6093d704644e89b9d317b40623396e407b9294e78b630caa5ea"
+    },
+    "XSSQRVnqEiQ": {
+      "count": 2860,
+      "sha256": "bc741d4d627ae9e499ebddf64d854314e58c54dfffda07e9e6a9d5ad0096efa6"
+    },
+    "1tGsRVsMtlc": {
+      "count": 2860,
+      "sha256": "7517fefb550687c753590cc36bfddff1c2028ec129f2c306e46553a7e69531a0"
+    },
+    "pG7mHUnW06Q": {
+      "count": 2860,
+      "sha256": "cfbbd79d1ee0f7bdf290cfea57af4871f0a819227a76af53681daa6edde6a1d7"
+    },
+    "81-cNmBcufE": {
+      "count": 2860,
+      "sha256": "30b8486e3624458692da18265aba54c2a1a808f9f7ba7cd954ae96a9ce03f06b"
+    },
+    "l6nk_fbGXeo": {
+      "count": 2860,
+      "sha256": "9d9ad53b3253eeda4af16691eaca7df2ef9a2efbc92150357ec41c9f940c2526"
+    },
+    "Lvmv7ATVP1Y": {
+      "count": 2860,
+      "sha256": "0d5170bc7bd86aff41ba5e2156dc94b26a62cdf244ace1dcdcd41690597f5676"
+    },
+    "Tpp5wBaNDt8": {
+      "count": 2860,
+      "sha256": "686d67dcef9b088b1a0e01b8095ce4d1b116165c6725b447b12acf9ed9c99274"
+    },
+    "k_IZbJVYvts": {
+      "count": 2860,
+      "sha256": "c56e3b7b8a096189672ed0d01fde05b674182ce923f8ede1f9a9776582ad2567"
+    },
+    "yYIWVlSrO9M": {
+      "count": 2860,
+      "sha256": "ac32f6285e834f6216fa6672a6f8a53a55c030c597a140d2ca4a7e35f08b4c54"
+    },
+    "Rq8-Xdj0-AE": {
+      "count": 2860,
+      "sha256": "4eef7d6dbde01d0673430a5fafbb45f977d6126d595a48bdd3d6304c04c10e3b"
+    },
+    "3GA-AXmARwE": {
+      "count": 2860,
+      "sha256": "fca5d80ea17ebd1ecd17f00d19c73b2665f21398288014c668cc9da92c5b0fbb"
+    },
+    "cQ_mhsK5ZdI": {
+      "count": 2860,
+      "sha256": "726c1466a681b7f3a3b60e0e5ef07d3266175f6fa562fdbcf95e02ad556a7b26"
+    },
+    "gPN4R1qt-JE": {
+      "count": 2860,
+      "sha256": "94ce4d03e4a6643372b5eaf1064c0fea7383a794ca5e8f3874f12c8010ac108b"
+    },
+    "LX3kKPe_glE": {
+      "count": 2860,
+      "sha256": "8d1a24534a6685abb6c0011d8932b797db8070e013aeed0f2fbe458172c83279"
+    },
+    "CU8VP6eIzFI": {
+      "count": 2860,
+      "sha256": "b310eaf8a6b33f260531d0524fe1341719ddd14558892a2610cd221137ca8f40"
+    },
+    "PTGzjLa1WYg": {
+      "count": 2860,
+      "sha256": "e02d6fd3c9a409de39238af7c68ad7827d2c8dc84c95472e1849e7a35d856f70"
+    },
+    "nHzYFl-Ar-0": {
+      "count": 2860,
+      "sha256": "e5120d699467d3724ca79edebfc409618fc6fb369ca7e84cd882191f05a549ff"
+    },
+    "4QDcEYJJ7wU": {
+      "count": 2860,
+      "sha256": "2089ae34c1dd48aa354dc2b3c33fa34eab673f416d31a5cf16ccb94b425be36b"
+    },
+    "u_CpzzVQ_6k": {
+      "count": 2860,
+      "sha256": "a033a9356400ba27bea59e5550411e0c98c6c178fb4d8398adfe9476b5494b60"
+    },
+    "vDpgCxlYM7Q": {
+      "count": 2860,
+      "sha256": "3547ec579bf02414d84e7a138a96dac8cc257a92a2ad395e6caca5d6eda13c50"
+    },
+    "yXR17NNJgdU": {
+      "count": 2860,
+      "sha256": "db08554c2acb2bd90af89d6efe335705588b38487a03cf281d9500dd7efe26d8"
+    },
+    "_4LFOLSEYlU": {
+      "count": 2860,
+      "sha256": "ff0a1dd3f5c7478ce97218cfb2560013dd922bc66fc076aaa9dc233e13cf721e"
+    },
+    "REUPJITsbDw": {
+      "count": 2860,
+      "sha256": "fc26e4d0599ccb62941077de9102355f83943e5929f03965e4864aaf2b8c61f7"
+    },
+    "JGkDpxAB_Zs": {
+      "count": 2860,
+      "sha256": "3b2757f650c35d6cf7260aad0dcedf2b1ba04a2fcbbd8e2b711f21732d32545e"
+    },
+    "gwjE4iYQ4W0": {
+      "count": 2860,
+      "sha256": "d8ff12f42824d885c7640fb9f84b38d71ecaba03140bb2ff762b2c8524a58c96"
+    },
+    "6VixqvOcK8E": {
+      "count": 2860,
+      "sha256": "60c4226e976164cdd6c7debbd8ade3aa8d40868fe4ed9aa8b8e4f8819937fa13"
+    },
+    "PGDbwm6X-Ag": {
+      "count": 2860,
+      "sha256": "39a84f617ea0a2ec96a73b969ce60ebaed1de51f3e6d8ab6a9494749975aeccc"
+    },
+    "iy6ebyYvNoA": {
+      "count": 2860,
+      "sha256": "4e9378a2b19e44836d9ffad4c5e1fac31389f7170975be3d089ba8fa8c05b78b"
+    },
+    "n4rDZFh1pYA": {
+      "count": 2860,
+      "sha256": "1a6f5eecccc444b04555fbab175a1bb02cad460e0d1c76c45ea1c8291133205a"
+    },
+    "FGBzj8J_ns8": {
+      "count": 2860,
+      "sha256": "26e612401f1d3124caac2c259c0456cda8224ebbc764d5b7faf15a68614a4cf0"
+    },
+    "m8Bp6_zSvkw": {
+      "count": 2860,
+      "sha256": "20657def115a2d81e35a351475cac22400698a5c1e241dddd210d65ad094ff84"
+    },
+    "MevKTPN4ozw": {
+      "count": 2860,
+      "sha256": "186c2aceb3719f8a92872b69aed25e2a79643f8389243b80232ac9658f6b24fe"
+    },
+    "qAl4xbCQ2c4": {
+      "count": 2860,
+      "sha256": "29d3561594688e366c09a4704dfc894358bb822e3f79faf59ead02542a8dfa81"
+    },
+    "r8KOwietPhs": {
+      "count": 2860,
+      "sha256": "d805df09bce056fb4e57a68fc92886bef1e11002991e1707f251e09948066cb6"
+    },
+    "EWFsfU3mqMg": {
+      "count": 2860,
+      "sha256": "c39e0f6baf8b5a3adb18502295830c9616179e3a08cacbf59eba223fb6ab60ae"
+    },
+    "F5Y0-jnf5hw": {
+      "count": 2860,
+      "sha256": "29eaf6346d272dab30e719a1ce4f6225f66977db7ed5b267c85a9c60152f4005"
+    },
+    "pdA4FrHB9vM": {
+      "count": 2860,
+      "sha256": "aa853b61b939d69cc6dfaa382d89c18e1fb313982167b69e9cb6e93c72ddccfb"
+    },
+    "Nn8KJ5CUDiw": {
+      "count": 2860,
+      "sha256": "9a185d3fc2ad967154cfbce3a3071fa0c42fc9172d54c9825dd7db80109f0940"
+    },
+    "--ePzhMQU1w": {
+      "count": 2860,
+      "sha256": "ecb2b70ed357af583bc36f84026f3c11645e4d5e805f1e3a72070d3cc23a1bff"
+    },
+    "RQeZNFfEaBY": {
+      "count": 2860,
+      "sha256": "90e7936169eb1a907d79a1d70cbbd0538195eee2d1ac0592ceaed22d0e74b432"
+    },
+    "vRHyCj2Ka7o": {
+      "count": 2860,
+      "sha256": "99fe3fe8ef8280a2942fb424930bc7c276e828a14e9795fe47a63394ac8da7f1"
+    },
+    "oqLC2Jc6IOU": {
+      "count": 2860,
+      "sha256": "1c609e3110c5adcaf452551a8395772d8fb8487fd045c51898c7efb324836521"
+    },
+    "DCFK6RgYtRA": {
+      "count": 2860,
+      "sha256": "987401576e8c19c2c620268b2b2560b5b1135d9b00783ed6486023e2f602e2df"
+    },
+    "VmClSLDr5_4": {
+      "count": 2860,
+      "sha256": "c16389a8979adc193d57d1e95ad2477867faf88164fb1a0f16788958e27c871c"
+    },
+    "ml0EK-_H01Y": {
+      "count": 2860,
+      "sha256": "51816eaa0521678f9142017b8f8ac018c3d2afc9f149c6bb068e2ab0a22f16d9"
+    },
+    "GR5PrRtRakY": {
+      "count": 2860,
+      "sha256": "ec287d93dab027ec788858925644cfbcf7742aa5b645fc4b1eb7d2896a68e497"
+    },
+    "bB2ms7YWqdU": {
+      "count": 2860,
+      "sha256": "9c8474a2d4027d06185d9f353b43d5f2bf4b46d56e9cfc214202d2d11a0ea3bf"
+    },
+    "21cCX0V9_lw": {
+      "count": 2860,
+      "sha256": "2cb7d1efafbd1b68fe65802bf3aa590c0a04436a23fbd98f9bd079d39c714229"
+    },
+    "ytVneQUA5-c": {
+      "count": 2860,
+      "sha256": "ca27f1ed348aa019d07b454c847d465aa7faadf259e11f75374c97bca19e6d95"
+    },
+    "p-xe3RVaOmM": {
+      "count": 2860,
+      "sha256": "22f6d8693ec4ef8e1f9c6f542492aae12e274370632d195201a35ad47812884e"
+    },
+    "oze88D3okA8": {
+      "count": 2860,
+      "sha256": "5646ff1ef4e1969bacf69a50c970070a7b721ed27231f774eafbc86ec1268409"
+    },
+    "pTODjcJwSPg": {
+      "count": 2860,
+      "sha256": "aa40e39ec7cda057b9fd03e1756ede75998f8781bdcf4bf987423d3231ae7587"
+    },
+    "4rI3dBDtYBY": {
+      "count": 2860,
+      "sha256": "c6723a6810725031a6e4e84a606c14ee6adc7ab03659369b0b4ee57ec6cc599e"
+    },
+    "0FiW9cIXEoQ": {
+      "count": 2860,
+      "sha256": "885cd565f05974ae20193a88947d76412f919cd6aa200d340a7208ee163e1904"
+    },
+    "RiIBIb3oOXE": {
+      "count": 2860,
+      "sha256": "d07f85928add6e06a7225e4adf36ee37ea5f062efd77b6d0bda3221f89d1ef09"
+    },
+    "YXpr4gawkCw": {
+      "count": 2860,
+      "sha256": "ce904aad02436c31e76cb1e443099d820b179c000eb5eff2a43af8c8453b9aff"
+    },
+    "KuD9PtFNmOQ": {
+      "count": 2860,
+      "sha256": "2493f8d51e2a03cfeb5c5a5b90340e51c8cc475e9153d056c925354ba526cd56"
+    },
+    "bqPARIKHbN8": {
+      "count": 2860,
+      "sha256": "e3523d31ac6d7181d6699b1ebd37e40fc9615a1a56144e6a9e190423fa05b2df"
+    },
+    "2VcAA9uhDj8": {
+      "count": 2860,
+      "sha256": "ab169f82c004b5c95c3d822e3f24a1aacc2d20d0580ddb6d61d6cbbd502e26df"
+    },
+    "HHkPfHv8FhM": {
+      "count": 2860,
+      "sha256": "be9f11d0f9b0f1549cdc40a301d244ece3d2749ab2c95a06dda9ae77e84dc865"
+    },
+    "GcnnAo7NmXA": {
+      "count": 2860,
+      "sha256": "3ec425feb8ac9b8964bf2d69e195da0419933c9acf96f9a9003770e8991c6730"
+    },
+    "N2suABK0jSI": {
+      "count": 2860,
+      "sha256": "bbcf56a0f1a5288a378a63c7dfa2f6afb9d738a13928dcae7befca9e7b3063f1"
+    },
+    "u-61297MT1I": {
+      "count": 2860,
+      "sha256": "b1b048cbc7221660bb035748cb92563a1f76556c9d448d3177716173636fc231"
+    },
+    "u7B3CAFvKPc": {
+      "count": 2860,
+      "sha256": "58662d4d61b162a54a6550685d5d4ad73422c0fb990e34aa11d5cf4dd8ff6242"
+    },
+    "GlDatp51hMw": {
+      "count": 2860,
+      "sha256": "867ab9f60b717fcfc450b2f92fe1a9e214a974555a9a2a355700bdb2af970dcb"
+    },
+    "WxfILSbBZOY": {
+      "count": 2288,
+      "sha256": "913b590b33e4901329aa91c5537f77c6319dcf12c95f992f7283e2921ff2b795"
+    },
+    "QmK4UKKsROY": {
+      "count": 2860,
+      "sha256": "6ed89bdfef214a9007d09b408130fb4f2ca89c7fe9c2852ef7d369f556cb25f6"
+    },
+    "DAbmFsPx0bs": {
+      "count": 2860,
+      "sha256": "3429eff7ef1eb3480de2b3441422a9a06650ac4d0fd58715196b56e7c91b1d0a"
+    },
+    "iKi2gd5EAHo": {
+      "count": 2860,
+      "sha256": "0b749531c8622e3bf2b9bcfe24e0ea3d276162c4851f96c8b912c3e9e2b74885"
+    },
+    "moANeGDU7lQ": {
+      "count": 2356,
+      "sha256": "35853dcf369e81ce32acd8dc4e0f16e2c36aa421992d99f70d70379a3831db6b"
+    },
+    "kUA-SJ9U9cs": {
+      "count": 2860,
+      "sha256": "4d960864ae0e6d8d621920c3653b8d0b74b7e5e3a619998f93ceb25b82cc6033"
+    },
+    "ULCNxeadOGY": {
+      "count": 2425,
+      "sha256": "77bb0e21ff452e96852f53b20b0b02ff5d90f590f5f7c2461abc94b56864f208"
+    },
+    "bu9VbfB1Fi8": {
+      "count": 2860,
+      "sha256": "1686c16555af9e6ed767bf89f31900ad7a0a16d8a1ceb962b3c74bb746044855"
+    },
+    "zxStuhIpEfg": {
+      "count": 2860,
+      "sha256": "82feb7c071998263ad5e94c49919586c0ab3102cd11d8d40f5b7a9f72ffcfa72"
+    },
+    "JOi41In6kAo": {
+      "count": 2860,
+      "sha256": "3d9fb982c12ab4df343e46819df08e09a7a1b15b04fd189e953753b1b0d514b1"
+    },
+    "Q9_rO9T02Os": {
+      "count": 2860,
+      "sha256": "439054414c2b78832e7cfe94e913b99a2e35906661b53e3703082d80f491eb57"
+    },
+    "VeTk_-R8LPg": {
+      "count": 2860,
+      "sha256": "d1cd258e5f3d0b67abcd60ea8888b765377fb10d7a9db24f289ed01700093905"
+    },
+    "T3NCZjU-7s8": {
+      "count": 2860,
+      "sha256": "a5ee44585a7a1372c8433b25e0816bee03abfde7a09fe51a5dccf53c7033e472"
+    }
+  },
+  "per_episode": {
+    "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": {
+      "lattice": {
+        "bank_index": 44,
+        "interval": [
+          0.0,
+          70.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 44,
+        "interval": [
+          0.0,
+          70.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": {
+      "lattice": {
+        "bank_index": 2090,
+        "interval": [
+          72.0,
+          94.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2090,
+        "interval": [
+          72.0,
+          94.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": {
+      "lattice": {
+        "bank_index": 2370,
+        "interval": [
+          88.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2370,
+        "interval": [
+          88.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": {
+      "lattice": {
+        "bank_index": 2754,
+        "interval": [
+          120.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2754,
+        "interval": [
+          120.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": {
+      "lattice": {
+        "bank_index": 1334,
+        "interval": [
+          40.0,
+          70.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1334,
+        "interval": [
+          40.0,
+          70.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": {
+      "lattice": {
+        "bank_index": 2170,
+        "interval": [
+          76.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2170,
+        "interval": [
+          76.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": {
+      "lattice": {
+        "bank_index": 1658,
+        "interval": [
+          52.0,
+          100.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1658,
+        "interval": [
+          52.0,
+          100.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": {
+      "lattice": {
+        "bank_index": 2598,
+        "interval": [
+          104.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2598,
+        "interval": [
+          104.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "1dc410dceb855286fa47e93516343c78ff72eda698074b650d1fa816ba320534": {
+      "lattice": {
+        "bank_index": 2307,
+        "interval": [
+          84.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2307,
+        "interval": [
+          84.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "68df7bbbd93d94dd63e2fc5ff381744c2a1e5009ae0a2e76bf22bd236678a6cc": {
+      "lattice": {
+        "bank_index": 2713,
+        "interval": [
+          116.0,
+          130.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2713,
+        "interval": [
+          116.0,
+          130.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "475d014eef2ae4dc9713c65e47041e92af23f170f0d0e6853f0c9b041f1d368c": {
+      "lattice": {
+        "bank_index": 15,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 15,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "947135881df46a7b74bfab91de362af450fc74cfef38e8fe69ca925a3c855b00": {
+      "lattice": {
+        "bank_index": 1686,
+        "interval": [
+          54.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1686,
+        "interval": [
+          54.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cce74f50197f023c2add143aa538beae0126be3ebdfc9213ad3507e77ac8e42e": {
+      "lattice": {
+        "bank_index": 2002,
+        "interval": [
+          68.0,
+          76.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2002,
+        "interval": [
+          68.0,
+          76.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "892c69abb736fa00d48902d8ff91056b98ed4463e7c88fcb21372b0ae79c387e": {
+      "lattice": {
+        "bank_index": 2368,
+        "interval": [
+          88.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2368,
+        "interval": [
+          88.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f3e911c2292e40cad05215fe5ceac96c6eb47789f07383fd158d9cc856dbb252": {
+      "lattice": {
+        "bank_index": 2405,
+        "interval": [
+          90.0,
+          112.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2405,
+        "interval": [
+          90.0,
+          112.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "134a9b5c770abfce59d1c11f83f3d2e75e027a26ce7fdc8c151597d4774fcff8": {
+      "lattice": {
+        "bank_index": 2724,
+        "interval": [
+          118.0,
+          120.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2724,
+        "interval": [
+          118.0,
+          120.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "dd382750bdc739f9fddec58f2aed8d983850932a355ef754b2e2330ef5a4982d": {
+      "lattice": {
+        "bank_index": 969,
+        "interval": [
+          28.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 969,
+        "interval": [
+          28.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "35638848489cadf4e1fa155654eeee6339f1397e780db160e8dc11d35bc5fc3c": {
+      "lattice": {
+        "bank_index": 1734,
+        "interval": [
+          56.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1734,
+        "interval": [
+          56.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6c9903f3b003101877d4eb78a69f42c4841b7c85a3102b25f1ee0bc880b9c87b": {
+      "lattice": {
+        "bank_index": 2045,
+        "interval": [
+          70.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2045,
+        "interval": [
+          70.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6f413701287d270fa4a168c6f0da36685dc9eb7ded56aaf4855df89222d90d47": {
+      "lattice": {
+        "bank_index": 2331,
+        "interval": [
+          84.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2331,
+        "interval": [
+          84.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3b8f338621dccb3188c2aa3895a6eaea039a78c3cac762917215aa75d3d1adb4": {
+      "lattice": {
+        "bank_index": 1639,
+        "interval": [
+          52.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1639,
+        "interval": [
+          52.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "fa1352bfe677500aa59f74a4e2a2b3a4e7fed413e7e7a3a80f250b2371b518db": {
+      "lattice": {
+        "bank_index": 2045,
+        "interval": [
+          70.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2045,
+        "interval": [
+          70.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "787c92bd2dcad8198cad03d946b1e6d59fb5b24b3c97419ba586a31452d266e0": {
+      "lattice": {
+        "bank_index": 1320,
+        "interval": [
+          40.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1320,
+        "interval": [
+          40.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "de8c76b1d632b99ce40ed36ff1d8554a660ecf1a48a5a0c30d98f52fb3bbdf01": {
+      "lattice": {
+        "bank_index": 1588,
+        "interval": [
+          50.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1588,
+        "interval": [
+          50.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "19cab78244f890d6dbedf5a2189e11638342e7955558c9954ba5320f58b69356": {
+      "lattice": {
+        "bank_index": 913,
+        "interval": [
+          26.0,
+          40.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 913,
+        "interval": [
+          26.0,
+          40.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "69a8a0f6e296b35f3c5ee3549f7f78ef7c722380db34d1a4efc3d95ce26537ae": {
+      "lattice": {
+        "bank_index": 1375,
+        "interval": [
+          42.0,
+          44.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1375,
+        "interval": [
+          42.0,
+          44.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a0416254d457b2fa83b594a6c96ce29c585082af3ed014e8596fc47347db2fbc": {
+      "lattice": {
+        "bank_index": 2760,
+        "interval": [
+          122.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2760,
+        "interval": [
+          122.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "5947433371f85fb6563cbb1ab0ef64c12d36870f1dcaa66a84fe50993fd35cde": {
+      "lattice": {
+        "bank_index": 2838,
+        "interval": [
+          136.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2838,
+        "interval": [
+          136.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a9db47056eaddc6092d5526b0710d821671f58eb2b2ab86ddc174c7f3e5428c1": {
+      "lattice": {
+        "bank_index": 2199,
+        "interval": [
+          78.0,
+          90.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2199,
+        "interval": [
+          78.0,
+          90.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "1b2472e244bd45324d63a8ab1adb57d53bcda6332ec1bbc2aa0e4687021a6737": {
+      "lattice": {
+        "bank_index": 2440,
+        "interval": [
+          92.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2440,
+        "interval": [
+          92.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "424fe0ea963f49c5fe7ab6ae42687a04a5c10656e99f08132d0ac11faf168c63": {
+      "lattice": {
+        "bank_index": 1826,
+        "interval": [
+          60.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1826,
+        "interval": [
+          60.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f19c05f228b481647443501945b5e687cf5247a067a038d1477b2f82515a24f3": {
+      "lattice": {
+        "bank_index": 2334,
+        "interval": [
+          86.0,
+          92.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2334,
+        "interval": [
+          86.0,
+          92.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "951f0da9e7e21d76b58a5dc5fbabad79e8f588be81dfe05fd6d5e70f000f231c": {
+      "lattice": {
+        "bank_index": 1212,
+        "interval": [
+          36.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1212,
+        "interval": [
+          36.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "1a2ccb6b50012d1e009949564c1177f693a895f29e147109bd98f0c74236bb22": {
+      "lattice": {
+        "bank_index": 2358,
+        "interval": [
+          86.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2358,
+        "interval": [
+          86.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d0f454b919693f4b7ba76f3cb6191c735149619c4db682e9606e7d7a52262fb8": {
+      "lattice": {
+        "bank_index": 594,
+        "interval": [
+          16.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 594,
+        "interval": [
+          16.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "792da6ff9304bb4fd541f51b447efc7bb75a1893de7928c42c67535ff137a4b6": {
+      "lattice": {
+        "bank_index": 1688,
+        "interval": [
+          54.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1688,
+        "interval": [
+          54.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "8b1f0277dc2717ea0edc3b0985c2fa5bb160d2f93678952e5408e35f9f158568": {
+      "lattice": {
+        "bank_index": 2124,
+        "interval": [
+          74.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2124,
+        "interval": [
+          74.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d90e360617e6b427f31d3622067790158f67e543d618c36b4561c651f452ae3d": {
+      "lattice": {
+        "bank_index": 2691,
+        "interval": [
+          114.0,
+          120.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2691,
+        "interval": [
+          114.0,
+          120.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "8b8170e1b139d96c13744d89450fc1f39e805387f4bcd164954d181c655a71c2": {
+      "lattice": {
+        "bank_index": 2232,
+        "interval": [
+          80.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2232,
+        "interval": [
+          80.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a0906c574ad92131f1ef6771b66a9803a8e17c6a0d976fcd773d606639f92638": {
+      "lattice": {
+        "bank_index": 2510,
+        "interval": [
+          98.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2510,
+        "interval": [
+          98.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4585f680712dc752d66841d062304e949c8b7937de21ac114bc0f2736cf6bbd1": {
+      "lattice": {
+        "bank_index": 2805,
+        "interval": [
+          130.0,
+          132.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2805,
+        "interval": [
+          130.0,
+          132.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ce12da86c00f08402c35f67e3a0bee682754f1383ced07acf477b06becd71f1e": {
+      "lattice": {
+        "bank_index": 2856,
+        "interval": [
+          144.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2856,
+        "interval": [
+          144.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a1c6d86688870abad3feb0fcd714fa92b2e764a46d9ace90608ccfcae92caa6f": {
+      "lattice": {
+        "bank_index": 2631,
+        "interval": [
+          108.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2631,
+        "interval": [
+          108.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "bf0b88a2e5936aed0a0ec5dea391b0327674bb2fd64c8cdb28b132b3477d6399": {
+      "lattice": {
+        "bank_index": 2849,
+        "interval": [
+          140.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2849,
+        "interval": [
+          140.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "535074511c5a343de60edec9c12b729810f1a7bd7dac75aca9fb0d73a7aa5846": {
+      "lattice": {
+        "bank_index": 239,
+        "interval": [
+          6.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 239,
+        "interval": [
+          6.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3aae7b1e818905439ff070bc74628cd95694f6691548b3af67ce072dcba9c6bc": {
+      "lattice": {
+        "bank_index": 1789,
+        "interval": [
+          58.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1789,
+        "interval": [
+          58.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "31dc99e9a22f9ad2b4887b6f5c24250cf5e76618b5324b7a512fbdbdcdd591ca": {
+      "lattice": {
+        "bank_index": 1434,
+        "interval": [
+          44.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1434,
+        "interval": [
+          44.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "7f67cf9d6e736479c914975082ff88e9314cb300e328c38f2245894ee782a0d4": {
+      "lattice": {
+        "bank_index": 2630,
+        "interval": [
+          108.0,
+          112.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2630,
+        "interval": [
+          108.0,
+          112.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "abfc72ad3ab675a0ca16d1ab1e968d818d73151d9e1d69900c67ff24a246d5d6": {
+      "lattice": {
+        "bank_index": 87,
+        "interval": [
+          2.0,
+          8.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 87,
+        "interval": [
+          2.0,
+          8.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4697254b0d9a3cbcffb15ee8ac1c504b9f66a29e3c0ba02dc29284495d0123f6": {
+      "lattice": {
+        "bank_index": 517,
+        "interval": [
+          14.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 517,
+        "interval": [
+          14.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ae51590e1cd5d14fe3063c5c54efffa4e7054ceb39b803066bf803bd00b591f9": {
+      "lattice": {
+        "bank_index": 411,
+        "interval": [
+          10.0,
+          84.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 411,
+        "interval": [
+          10.0,
+          84.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "62b638ee3fc097ee4373a64ab297f6663b530b576233635d1663446d143ce66e": {
+      "lattice": {
+        "bank_index": 2424,
+        "interval": [
+          90.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2424,
+        "interval": [
+          90.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "e34ec4344cf7639b331c68e9784859fd75870abd55528a9cde23a1cfd688e855": {
+      "lattice": {
+        "bank_index": 21,
+        "interval": [
+          0.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 21,
+        "interval": [
+          0.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "01dea33a9acef353af3af7f9da4a98f916c71742dc2164c8b96b888a6b62f8ee": {
+      "lattice": {
+        "bank_index": 2706,
+        "interval": [
+          114.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2706,
+        "interval": [
+          114.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "9eb0243978d835cdc810ff930d7a0938ba7469b43823b7dfbc22ebc2c72f47d6": {
+      "lattice": {
+        "bank_index": 1158,
+        "interval": [
+          34.0,
+          54.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1158,
+        "interval": [
+          34.0,
+          54.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "b24296db3066387e9637b03fbccdfb7057c4bcf9550ef52606bee77ab75b8397": {
+      "lattice": {
+        "bank_index": 2397,
+        "interval": [
+          90.0,
+          96.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2397,
+        "interval": [
+          90.0,
+          96.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ffdd7b37b95c5d879bcac2e259859b0f9e986efa93b718d6548418cace0b0248": {
+      "lattice": {
+        "bank_index": 88,
+        "interval": [
+          2.0,
+          10.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 88,
+        "interval": [
+          2.0,
+          10.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ae8560eb1c32c2ac5900796fec289913a492214d9232d8547bcbbdb68ed75dc6": {
+      "lattice": {
+        "bank_index": 448,
+        "interval": [
+          12.0,
+          20.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 448,
+        "interval": [
+          12.0,
+          20.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "05c36966e0e5bfe5bc5eedc10cf2930c73f1ccbf0f5c116125e036ccbd0adf3d": {
+      "lattice": {
+        "bank_index": 1214,
+        "interval": [
+          36.0,
+          52.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1214,
+        "interval": [
+          36.0,
+          52.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3b98b38b70280b003c2b8583f06bbed146aa4e0711bba8d5540edc194f09826c": {
+      "lattice": {
+        "bank_index": 2636,
+        "interval": [
+          108.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2636,
+        "interval": [
+          108.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "67377c109a106b2a8b23dc562f9d879d8a5357d0bf13c156fa062200cde8effe": {
+      "lattice": {
+        "bank_index": 1870,
+        "interval": [
+          62.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1870,
+        "interval": [
+          62.0,
+          64.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "103c6f20aefddeb19d973d8005ef23b8a84ac49340420613983585e1d5a470fd": {
+      "lattice": {
+        "bank_index": 2016,
+        "interval": [
+          68.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2016,
+        "interval": [
+          68.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d1b2c2459a3fd43151a7a079d1a16ac9fee61209ab3da308a97d73310f047a6e": {
+      "lattice": {
+        "bank_index": 786,
+        "interval": [
+          22.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 786,
+        "interval": [
+          22.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "5305c3f03312cbc6cf25690f0c118bde173f2714bb72bb090b3898a20ed7c2b2": {
+      "lattice": {
+        "bank_index": 1265,
+        "interval": [
+          38.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1265,
+        "interval": [
+          38.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "01f49252630c294dc08fac8a53f80b9eb37ce6453f41464e4955fe3122982e2e": {
+      "lattice": {
+        "bank_index": 1030,
+        "interval": [
+          30.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1030,
+        "interval": [
+          30.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6ef7194a287bc1361c279b02e7f56efd87eae25ad8275c97a4330b1d73cd7b4a": {
+      "lattice": {
+        "bank_index": 1323,
+        "interval": [
+          40.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1323,
+        "interval": [
+          40.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "26eb3c566398a206e06cc80c4b41990c4dc58e471327873f6f375881fa4fa753": {
+      "lattice": {
+        "bank_index": 89,
+        "interval": [
+          2.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 89,
+        "interval": [
+          2.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cfbf865178a62440de7a43a88ab5d94d5dd2ff4b9de89a65250c28a1bf20b424": {
+      "lattice": {
+        "bank_index": 1874,
+        "interval": [
+          62.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1874,
+        "interval": [
+          62.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3e6fdaf6b61aac16dc1d59270f26d980dacf9e8e87eec9b990619f11fddd0122": {
+      "lattice": {
+        "bank_index": 850,
+        "interval": [
+          24.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 850,
+        "interval": [
+          24.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "0e08cdfd63ecab9ca12b572fa9cb8f1dfac18bb8fc1f78c1a4741a8d57f60520": {
+      "lattice": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6d5c1498aabfcaa739a7985d25ae0b557649bba4bf864114459e4b0f3b62d7ae": {
+      "lattice": {
+        "bank_index": 1686,
+        "interval": [
+          54.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1686,
+        "interval": [
+          54.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3fca3ebc92f4d4e57b62847808acbf124807e4dde6c119f0424386eaf6567d58": {
+      "lattice": {
+        "bank_index": 1955,
+        "interval": [
+          64.0,
+          148.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1955,
+        "interval": [
+          64.0,
+          148.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a232192042d9dbb366d955840367202c34c34c601b076b8b6c43007acbc2cb96": {
+      "lattice": {
+        "bank_index": 2539,
+        "interval": [
+          100.0,
+          110.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2539,
+        "interval": [
+          100.0,
+          110.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "dab5e28de094a3a97775ccfc9a4cdbeeefe1a376e3146c71375d40d3168e6cbe": {
+      "lattice": {
+        "bank_index": 2853,
+        "interval": [
+          142.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2853,
+        "interval": [
+          142.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "946e44cece03b483ef5ece17f403bacbe99c4f528f7ae7b36369acba6123cff8": {
+      "lattice": {
+        "bank_index": 2427,
+        "interval": [
+          92.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2427,
+        "interval": [
+          92.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c9cbbd9834808331314017de1b255a7d3e9baa74ff907b917e51a06e58ebff36": {
+      "lattice": {
+        "bank_index": 2806,
+        "interval": [
+          130.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2806,
+        "interval": [
+          130.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4c996019dcaeca8413d0c012c225e923065ea0f5b56f66fa83fac40a51195f58": {
+      "lattice": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cba11ee8fa69ae285713bc29c807eb78849f9db4564fbbaa3a0f71c30956ea80": {
+      "lattice": {
+        "bank_index": 1587,
+        "interval": [
+          50.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1587,
+        "interval": [
+          50.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "37a4063cacc66db380123bc60d70fe8ceafb16f183dfa9137614200e2ddaf9eb": {
+      "lattice": {
+        "bank_index": 1980,
+        "interval": [
+          66.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1980,
+        "interval": [
+          66.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3b3cc5d709cc467b0d84503d36147c74969488aed546487981a622a385811c9a": {
+      "lattice": {
+        "bank_index": 2740,
+        "interval": [
+          120.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2740,
+        "interval": [
+          120.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "136ef2fcba3c41fa6b78c0037c64a963c7763f099709a4411077bcf8a727b7cc": {
+      "lattice": {
+        "bank_index": 2300,
+        "interval": [
+          84.0,
+          88.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2300,
+        "interval": [
+          84.0,
+          88.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c10f839bdbb10b686de7630ad5e7f6e199f242b4ca53a61fec0155566c9af084": {
+      "lattice": {
+        "bank_index": 2588,
+        "interval": [
+          104.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2588,
+        "interval": [
+          104.0,
+          114.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f94d1a36f48f619f15d450a7d7685e45d07fb71eef48f828142dcb402475e39b": {
+      "lattice": {
+        "bank_index": 1322,
+        "interval": [
+          40.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1322,
+        "interval": [
+          40.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f142442c6cc5cbb1cb54172c9faf13412789b5ca3bb356bda0c477973fb48f17": {
+      "lattice": {
+        "bank_index": 2268,
+        "interval": [
+          82.0,
+          90.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2268,
+        "interval": [
+          82.0,
+          90.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c934a6f3c79f231a6b4bd55ee68e5a3e4d6a3b78c056ddb81b8228e5ce66f283": {
+      "lattice": {
+        "bank_index": 20,
+        "interval": [
+          0.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 20,
+        "interval": [
+          0.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "e6946a1de86c37189f67272c83bb1afa8257eff1a3c4c2f44586637e42121a22": {
+      "lattice": {
+        "bank_index": 1831,
+        "interval": [
+          60.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1831,
+        "interval": [
+          60.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "9bc4b3fad293778e4e400cc55144a33cebe04e50edf12e291313d02ecf899b70": {
+      "lattice": {
+        "bank_index": 973,
+        "interval": [
+          28.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 973,
+        "interval": [
+          28.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "5317df837614948dff534c64de35ee80bdfcbea193663c48080227ae19c8213a": {
+      "lattice": {
+        "bank_index": 1637,
+        "interval": [
+          52.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1637,
+        "interval": [
+          52.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ab675e15d1373cf6c7cfc50555d4a51db746cf0c46185e4e9d852aa8c8056ac0": {
+      "lattice": {
+        "bank_index": 651,
+        "interval": [
+          18.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 651,
+        "interval": [
+          18.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d54ffcbff3453d7f69c2d6a6b1d6f0239db7d303571e8a520d907a45b774aa1a": {
+      "lattice": {
+        "bank_index": 1043,
+        "interval": [
+          30.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1043,
+        "interval": [
+          30.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3b7965d79403ff03994c03ec0b67d55aa870c8ffe5434aab9f78beb823467a00": {
+      "lattice": {
+        "bank_index": 15,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 15,
+        "interval": [
+          0.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "b4398ebd812cc389cd4f1857a6b128ee5ccb9c9536acf88d81908dc1f49e43d1": {
+      "lattice": {
+        "bank_index": 598,
+        "interval": [
+          16.0,
+          50.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 598,
+        "interval": [
+          16.0,
+          50.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "423597720788ee7768dc2be6a87044df3ba420d85d4bdcaed012c9702cd276a7": {
+      "lattice": {
+        "bank_index": 474,
+        "interval": [
+          12.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 474,
+        "interval": [
+          12.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "de4a9fc835dc5054aff7a93adec82cfd923191d2fbe3e130a6e53c0d2002597a": {
+      "lattice": {
+        "bank_index": 2299,
+        "interval": [
+          84.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2299,
+        "interval": [
+          84.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "484505e26975db24b09fca71eacb1257906d3efa34128b0c490adffbe59d8362": {
+      "lattice": {
+        "bank_index": 10,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 10,
+        "interval": [
+          0.0,
+          2.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "33c34f62f40812036601984eef3fe4a5aa0db9be0a134554a97e2e0f94d92cb1": {
+      "lattice": {
+        "bank_index": 2635,
+        "interval": [
+          108.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2635,
+        "interval": [
+          108.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ac1b279cf1deb0fce088697c1f97e63d51c97f913157e01da404545363f9de15": {
+      "lattice": {
+        "bank_index": 314,
+        "interval": [
+          8.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 314,
+        "interval": [
+          8.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "90411dea574cc3333474a5e68eab77ce27b26e8f2c94c4cdbff9c7ce8ade9fec": {
+      "lattice": {
+        "bank_index": 1929,
+        "interval": [
+          64.0,
+          96.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1929,
+        "interval": [
+          64.0,
+          96.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "0cf67b97949ae2da925d5c51700cf483757c351b9e7b9ce060b6342fd857fe4f": {
+      "lattice": {
+        "bank_index": 16,
+        "interval": [
+          0.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 16,
+        "interval": [
+          0.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3432a76ae13e3b96dbcdab09f7151dc62666f19f126b42bd53d25f2ca6525399": {
+      "lattice": {
+        "bank_index": 849,
+        "interval": [
+          24.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 849,
+        "interval": [
+          24.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "b6fe4c69c877d8f6f1a920f34d152b4d10b982dba4aefb4ca958e95f8fb1d44e": {
+      "lattice": {
+        "bank_index": 782,
+        "interval": [
+          22.0,
+          28.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 782,
+        "interval": [
+          22.0,
+          28.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "fae7ca22102ef9c529e2f1b818947dca62b90a99b63ccfe93a6caa820e8e4461": {
+      "lattice": {
+        "bank_index": 2855,
+        "interval": [
+          144.0,
+          148.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2855,
+        "interval": [
+          144.0,
+          148.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a023c18da27bb347ea183a88f41f6018defc0355c424da5ca046077da14c9cad": {
+      "lattice": {
+        "bank_index": 11,
+        "interval": [
+          0.0,
+          4.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 11,
+        "interval": [
+          0.0,
+          4.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ac19d7c9d73f06abe6a9ace7080af3de030113e71915d3f6abca8a79f82e9590": {
+      "lattice": {
+        "bank_index": 243,
+        "interval": [
+          6.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 243,
+        "interval": [
+          6.0,
+          30.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "bd1411cd3d6e4d73989925008e2d1d5b26370738bfb55fdd03c32a79591d8df2": {
+      "lattice": {
+        "bank_index": 2671,
+        "interval": [
+          112.0,
+          116.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2671,
+        "interval": [
+          112.0,
+          116.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "03c1a38033a0e95f47fa1fe08be20ad1834121287c3d569c4a47508ac7e00bb3": {
+      "lattice": {
+        "bank_index": 2781,
+        "interval": [
+          124.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2781,
+        "interval": [
+          124.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "aea69a227832f7e3144d58c99f9180cddc730bab19049f48b66150686455618e": {
+      "lattice": {
+        "bank_index": 445,
+        "interval": [
+          12.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 445,
+        "interval": [
+          12.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "79af9006e33e3b1a3275c09483696df65eceebeb9c78f0f9d726d42d950048d3": {
+      "lattice": {
+        "bank_index": 1384,
+        "interval": [
+          42.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1384,
+        "interval": [
+          42.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "94f2a185d84c9bfcab7eab6f55d4442c83d16df24c62b8889335f90c44e24049": {
+      "lattice": {
+        "bank_index": 2428,
+        "interval": [
+          92.0,
+          100.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2428,
+        "interval": [
+          92.0,
+          100.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "8a86996d0ecea9afa1d08b64f93d260f77178d2a7f545df315dee675e1f4f4cc": {
+      "lattice": {
+        "bank_index": 2793,
+        "interval": [
+          126.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2793,
+        "interval": [
+          126.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6dba95549d4bcf07f9c7c2afeaeff1c7e3992af655edddad4d93b768f82254e0": {
+      "lattice": {
+        "bank_index": 2121,
+        "interval": [
+          74.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2121,
+        "interval": [
+          74.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4590e5dcc1a857d1648e380f860a6f860c45272c87cb753723a56b30bb50bbb0": {
+      "lattice": {
+        "bank_index": 2819,
+        "interval": [
+          132.0,
+          142.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2819,
+        "interval": [
+          132.0,
+          142.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "e461c35fa7f81a9770e59c754015074a6dcafd6bb4510df86ce30a9c9c8f5ff9": {
+      "lattice": {
+        "bank_index": 1698,
+        "interval": [
+          54.0,
+          84.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1698,
+        "interval": [
+          54.0,
+          84.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d4f6e590cd3c25050f3dc38936089f1156e21ec735f2cd4beddc0b33bff97ed2": {
+      "lattice": {
+        "bank_index": 2585,
+        "interval": [
+          104.0,
+          108.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2585,
+        "interval": [
+          104.0,
+          108.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "949780d1348d9198261b63dbb57c37fdf0cd867e72508c7fb813fc792da9bced": {
+      "lattice": {
+        "bank_index": 464,
+        "interval": [
+          12.0,
+          52.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 464,
+        "interval": [
+          12.0,
+          52.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "28b6fa729e033cd65de2310e909921f018a4d00b388c6ea44c01284068470190": {
+      "lattice": {
+        "bank_index": 2084,
+        "interval": [
+          72.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2084,
+        "interval": [
+          72.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "298d5b826f5934dabb214afcd5065e98737fcf3e2a1fa73dd6c97e64d148db96": {
+      "lattice": {
+        "bank_index": 662,
+        "interval": [
+          18.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 662,
+        "interval": [
+          18.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "61e5e823efbe06160fa60a1f0bc02f64e8e1c3f1a5f75adb887913bc5ab03f95": {
+      "lattice": {
+        "bank_index": 1878,
+        "interval": [
+          62.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1878,
+        "interval": [
+          62.0,
+          80.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a08ef1b94ac4689c331960a6dcfb885e0ac792b8b6120c2a1ee3a5b9139bca3b": {
+      "lattice": {
+        "bank_index": 796,
+        "interval": [
+          22.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 796,
+        "interval": [
+          22.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f3f572ae20ca5360c87c43b69a410fbebab41793e83341861b6bd3cf824778ca": {
+      "lattice": {
+        "bank_index": 1811,
+        "interval": [
+          58.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1811,
+        "interval": [
+          58.0,
+          124.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cdc038eb118929da56077d4415f5f95caa1cca63564b5fc776480c47c63ec1d3": {
+      "lattice": {
+        "bank_index": 1872,
+        "interval": [
+          62.0,
+          68.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1872,
+        "interval": [
+          62.0,
+          68.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "bdfad447397c68a1863309c60c44fa02c4a781f63a2fd65ab94d41311de9b296": {
+      "lattice": {
+        "bank_index": 2122,
+        "interval": [
+          74.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2122,
+        "interval": [
+          74.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "0c7dc8a4fbf97eb82ec719c723f572d387a387e4a828398b464c7d909d31afa8": {
+      "lattice": {
+        "bank_index": 1030,
+        "interval": [
+          30.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1030,
+        "interval": [
+          30.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c58de0f0ff189974b49e6883012aff08140e6913a5302e4b8cbf4dfebb0a6faa": {
+      "lattice": {
+        "bank_index": 1548,
+        "interval": [
+          48.0,
+          78.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1548,
+        "interval": [
+          48.0,
+          78.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3b3882d9ce9dd99712996a2337a14fe4d1db3be4f2fcd36fc086d8d4b28a99c2": {
+      "lattice": {
+        "bank_index": 236,
+        "interval": [
+          6.0,
+          16.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 236,
+        "interval": [
+          6.0,
+          16.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "e94c2afec944f5fa2a2cd85818cda9ac09e4da1190ff1e7637c457a808a88710": {
+      "lattice": {
+        "bank_index": 847,
+        "interval": [
+          24.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 847,
+        "interval": [
+          24.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d0e426816c7c7159c4cc7af61653f864b86d935c445ac393e3976a44d197225a": {
+      "lattice": {
+        "bank_index": 16,
+        "interval": [
+          0.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 16,
+        "interval": [
+          0.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "75cba28bf17af63da9277f33587f424c617dc4f125a6300fd09aa7ec532d8a24": {
+      "lattice": {
+        "bank_index": 914,
+        "interval": [
+          26.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 914,
+        "interval": [
+          26.0,
+          42.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "2f53118414994c2022a437de313093a5a213d7482905b2062ffbd612507a813e": {
+      "lattice": {
+        "bank_index": 14,
+        "interval": [
+          0.0,
+          10.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 14,
+        "interval": [
+          0.0,
+          10.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "98e9d12b3db4ac935897a0c46cb27e6126f5472c283bc79e23d1801d0047331a": {
+      "lattice": {
+        "bank_index": 2823,
+        "interval": [
+          132.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2823,
+        "interval": [
+          132.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "bdc7768351103ed5c03c4eda36e75f0babcbfae5d205c9fd00ac26f344726371": {
+      "lattice": {
+        "bank_index": 2635,
+        "interval": [
+          108.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2635,
+        "interval": [
+          108.0,
+          122.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "3d3f8f4ea7326f4a8926a09722c79765d428b584502bf3961d4fd6b3ae5c24d0": {
+      "lattice": {
+        "bank_index": 2799,
+        "interval": [
+          128.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2799,
+        "interval": [
+          128.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "db4e2b5f0345de9406830eee6ecceb6b5d39b2cefc0524cdc8aba1305453577e": {
+      "lattice": {
+        "bank_index": 375,
+        "interval": [
+          10.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 375,
+        "interval": [
+          10.0,
+          12.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "5d7a9a725a84477bb5dceacdeaccce80e87d6e9ed9e57a2c55d46bb1910eacf0": {
+      "lattice": {
+        "bank_index": 1645,
+        "interval": [
+          52.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1645,
+        "interval": [
+          52.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "7afd5e47f0a5ce7f30d1c5fc7525a0edd12c793e0e24ac77d0073fda81855e45": {
+      "lattice": {
+        "bank_index": 514,
+        "interval": [
+          14.0,
+          16.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 514,
+        "interval": [
+          14.0,
+          16.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4a2331323ef0c25b518362582ee48a59ae491a0ef4272d019bc547f51e68874d": {
+      "lattice": {
+        "bank_index": 1396,
+        "interval": [
+          42.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1396,
+        "interval": [
+          42.0,
+          86.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "2c5eb92f4d1691f7fa3b93d979cdbd40c4ad9335bbdafbd8429ad9c09213186f": {
+      "lattice": {
+        "bank_index": 2561,
+        "interval": [
+          102.0,
+          106.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2561,
+        "interval": [
+          102.0,
+          106.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "825b68befc635c678463a740cb3e6158ab639416449d35882eb95c9fb33ccd9a": {
+      "lattice": {
+        "bank_index": 2657,
+        "interval": [
+          110.0,
+          126.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2657,
+        "interval": [
+          110.0,
+          126.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "fd59e2117bbda57981413f2c0ade439ebd9d3c50bfa155b51f25b5c108d7bbb5": {
+      "lattice": {
+        "bank_index": 163,
+        "interval": [
+          4.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 163,
+        "interval": [
+          4.0,
+          14.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f415a6c7163c3f32a23ae0a1160cb0ac06cd85f933704120a124ee93636140f8": {
+      "lattice": {
+        "bank_index": 1211,
+        "interval": [
+          36.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1211,
+        "interval": [
+          36.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "de7e0db6598899727602958484f0a1500468795443498eb8e6baf539794f2cbf": {
+      "lattice": {
+        "bank_index": 519,
+        "interval": [
+          14.0,
+          26.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 519,
+        "interval": [
+          14.0,
+          26.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "6caf04637828f1ee60ed0a248b2645e8ae3d6d8363dc4e42779047e164600b0e": {
+      "lattice": {
+        "bank_index": 2781,
+        "interval": [
+          124.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2781,
+        "interval": [
+          124.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "dbefbc8573dc7289d0adf1b37a98221b6e146f82875cb944dcc3f1a185d9e540": {
+      "lattice": {
+        "bank_index": 2002,
+        "interval": [
+          68.0,
+          76.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2002,
+        "interval": [
+          68.0,
+          76.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "895d0e4dec7fe9317d79c18240f81631961bfcae851aa8a4f96c051a40f9808a": {
+      "lattice": {
+        "bank_index": 2695,
+        "interval": [
+          114.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2695,
+        "interval": [
+          114.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "560ced310b5acafdb256814f34cd3cee779f73a96ec1642c558a92c756bcb48a": {
+      "lattice": {
+        "bank_index": 604,
+        "interval": [
+          16.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 604,
+        "interval": [
+          16.0,
+          62.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ac01dd39d0a84a71c0708b4415ee232d6a67eab57427da83de9659086298af8a": {
+      "lattice": {
+        "bank_index": 2040,
+        "interval": [
+          70.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2040,
+        "interval": [
+          70.0,
+          72.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "4e1e1d723c92ca0bbd7854518c27622215f667abae5f956d009bb83abb8adf3e": {
+      "lattice": {
+        "bank_index": 2757,
+        "interval": [
+          122.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2757,
+        "interval": [
+          122.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "b99b87b1d36b60506c3054bdd159979a24aa2d70f90a4eb38029252688ce3e8f": {
+      "lattice": {
+        "bank_index": 2827,
+        "interval": [
+          134.0,
+          142.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2827,
+        "interval": [
+          134.0,
+          142.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "989af07369f5c4316a094ea23a66603de4dde13fee52701fb87b36ce1075d860": {
+      "lattice": {
+        "bank_index": 2003,
+        "interval": [
+          68.0,
+          78.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2003,
+        "interval": [
+          68.0,
+          78.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "fc3eb29852c65ffb98eb821b0e9be497d9ca36562f4018a62dbefa2fb1ed398a": {
+      "lattice": {
+        "bank_index": 2818,
+        "interval": [
+          132.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2818,
+        "interval": [
+          132.0,
+          140.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "214e9b513efefad3a3982b8989eb9ddeffaf3a8edbecb3ba9557e0c9698e0598": {
+      "lattice": {
+        "bank_index": 913,
+        "interval": [
+          26.0,
+          40.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 913,
+        "interval": [
+          26.0,
+          40.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "9841efab4bea52cac955af6ccf911bbece9237b1856dd1fa1dc336dfbed610ca": {
+      "lattice": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1430,
+        "interval": [
+          44.0,
+          48.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c65129133bf7e7d77eb0fab3b76137eb58c8ca90dc09f0e4357fcbd40fc9a3a2": {
+      "lattice": {
+        "bank_index": 2633,
+        "interval": [
+          108.0,
+          118.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2633,
+        "interval": [
+          108.0,
+          118.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ece4645a3222f18a398c9cde9920fce971a7eba91a8b2f921e1a8226b9ebb2f2": {
+      "lattice": {
+        "bank_index": 2760,
+        "interval": [
+          122.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2760,
+        "interval": [
+          122.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "37183c824797307dae86d76a0b186f395f3f1bc9e4fcbc719758b9e3df80784f": {
+      "lattice": {
+        "bank_index": 1779,
+        "interval": [
+          58.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1779,
+        "interval": [
+          58.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "ef2fea209e20d66548c6ae514bd4f475d861512806c8a7274a4fa901ce3b0704": {
+      "lattice": {
+        "bank_index": 1872,
+        "interval": [
+          62.0,
+          68.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1872,
+        "interval": [
+          62.0,
+          68.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cf4e5212fb18294247e03dccccaa8e1099a8fee0836dfb3d447213dfc4ac9a2b": {
+      "lattice": {
+        "bank_index": 2492,
+        "interval": [
+          96.0,
+          118.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2492,
+        "interval": [
+          96.0,
+          118.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "9cdecae9034b04aa81d4a1435b8bc8d2ba1749d7a7238b3277a2dda6ee88da09": {
+      "lattice": {
+        "bank_index": 2773,
+        "interval": [
+          124.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2773,
+        "interval": [
+          124.0,
+          134.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "772bec6d94c12b851d3085c1f3c80cf07badd7549e560391f7913b53d8842ec7": {
+      "lattice": {
+        "bank_index": 385,
+        "interval": [
+          10.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 385,
+        "interval": [
+          10.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "455c5233e23a1c684020126ffdc60d05262a2f821864a05ebc7b10132277f3d4": {
+      "lattice": {
+        "bank_index": 1207,
+        "interval": [
+          36.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1207,
+        "interval": [
+          36.0,
+          38.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "8fce3a7530eb0b81e8227d09e3a32df00413cc1e73b0ca6c078724aa3858910a": {
+      "lattice": {
+        "bank_index": 582,
+        "interval": [
+          16.0,
+          18.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 582,
+        "interval": [
+          16.0,
+          18.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f738eca7062f5b9e9bf7ea6b07db3ffe20ead34b7f6733f8f6ef30e0e1449404": {
+      "lattice": {
+        "bank_index": 2642,
+        "interval": [
+          108.0,
+          136.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2642,
+        "interval": [
+          108.0,
+          136.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "7208063a014049e024a60592e03b1191faf5601b31facffea6f7d257e6e760d2": {
+      "lattice": {
+        "bank_index": 1558,
+        "interval": [
+          58.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1558,
+        "interval": [
+          58.0,
+          82.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "da31b96c04818cc5f46e47c0f69de58a733ec3f5ffcc0d873cc3a13b471f87cb": {
+      "lattice": {
+        "bank_index": 1969,
+        "interval": [
+          84.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1969,
+        "interval": [
+          84.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "0238a6368074a2702a6e50ed47c8ac63b763a8641ac580d33ddaadaf9e8787fa": {
+      "lattice": {
+        "bank_index": 25,
+        "interval": [
+          0.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 25,
+        "interval": [
+          0.0,
+          32.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a417ea1f056ba32e4ae591bc510c14aec99a68c6f6f687b30da2aa95093557f4": {
+      "lattice": {
+        "bank_index": 1638,
+        "interval": [
+          52.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1638,
+        "interval": [
+          52.0,
+          60.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "f503c9157631ca66e4d3564112b0cb27f93e1efec6c39dc3d5469d39af296726": {
+      "lattice": {
+        "bank_index": 2713,
+        "interval": [
+          116.0,
+          130.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2713,
+        "interval": [
+          116.0,
+          130.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "65328324f310f64d4a748329416e444714ee608b096a5cc5350f40ce1191adf1": {
+      "lattice": {
+        "bank_index": 2831,
+        "interval": [
+          134.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2831,
+        "interval": [
+          134.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d9f58dfd9844bbdbff6cac45b650d8b9217bd1394409fc876988948accd1b587": {
+      "lattice": {
+        "bank_index": 2536,
+        "interval": [
+          100.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2536,
+        "interval": [
+          100.0,
+          104.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "2e802b88f17931b12eee79bc5f4a5057fdca2f55e44c0070c1b6afc9d722a592": {
+      "lattice": {
+        "bank_index": 2649,
+        "interval": [
+          108.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2649,
+        "interval": [
+          108.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a2f9bfc9ddf4c14dd97aee2900fffedbdc39f15c9a3ae183724bb1a019e94bdc": {
+      "lattice": {
+        "bank_index": 11,
+        "interval": [
+          0.0,
+          4.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 11,
+        "interval": [
+          0.0,
+          4.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "949b096cdd7a7749118af9ef85775f4aa2b6e0db3bfdcd41b03ede76224a8079": {
+      "lattice": {
+        "bank_index": 218,
+        "interval": [
+          6.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 218,
+        "interval": [
+          6.0,
+          22.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a498288550d80d9358e77d53cc18db0bf0d2b0b9029a54f537697c10fe4c3afa": {
+      "lattice": {
+        "bank_index": 2427,
+        "interval": [
+          92.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2427,
+        "interval": [
+          92.0,
+          98.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "25fd7143d1e1143eb16a49fd9b40447dee3a0868425468f30a62aefc573a2d38": {
+      "lattice": {
+        "bank_index": 2850,
+        "interval": [
+          142.0,
+          144.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2850,
+        "interval": [
+          142.0,
+          144.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "1b4953ccd4fdf14d9c0d15e5950d7b64becc8615b64dba13ede8945f55061516": {
+      "lattice": {
+        "bank_index": 18,
+        "interval": [
+          0.0,
+          18.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 18,
+        "interval": [
+          0.0,
+          18.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "74ab14bf74011ae5bf616345fdeb21e9fe009906ceba974e959a53bfc3348676": {
+      "lattice": {
+        "bank_index": 720,
+        "interval": [
+          22.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 720,
+        "interval": [
+          22.0,
+          36.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "c155c2ecf53147e50ee66700961506adf99a49ea65f244e5bf243408b1e8e8e6": {
+      "lattice": {
+        "bank_index": 38,
+        "interval": [
+          0.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 38,
+        "interval": [
+          0.0,
+          58.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "a2536eea383b1f744d26f22d6d8f077a8f4ae55ab0e8173551be52acb1b6283a": {
+      "lattice": {
+        "bank_index": 1869,
+        "interval": [
+          60.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1869,
+        "interval": [
+          60.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "422c8823d398a5d7ce9bbf55b902f096f4f1c637c31ea467877f563539645ac6": {
+      "lattice": {
+        "bank_index": 12,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 12,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "76f773c291675211f64240abe4ba82e2c9108b4bec8cf2932ebd069cbca6f4db": {
+      "lattice": {
+        "bank_index": 311,
+        "interval": [
+          8.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 311,
+        "interval": [
+          8.0,
+          24.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "2524c934ab5e12a0971f3e44c4a1f71746a152f0f2d8dc7080d720a8b10f94cc": {
+      "lattice": {
+        "bank_index": 12,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 12,
+        "interval": [
+          0.0,
+          6.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "9723636cc5f3bd55d56cd2944673a26130352982daf9754eb2a671d6bb908003": {
+      "lattice": {
+        "bank_index": 2583,
+        "interval": [
+          102.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2583,
+        "interval": [
+          102.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "2ba10e5f50b1de621f149f6be7ac06b4e80c0d215f1fcb4ed8831bcad1998a24": {
+      "lattice": {
+        "bank_index": 1042,
+        "interval": [
+          30.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1042,
+        "interval": [
+          30.0,
+          56.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "cd8f67c660d6ef0b5ca350514f6ad73ea15b34143e3614a32a09b8ee5b8cc1ef": {
+      "lattice": {
+        "bank_index": 1913,
+        "interval": [
+          62.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1913,
+        "interval": [
+          62.0,
+          150.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "d47e38750c64acaae4c7278b8142a7d8f99fb14a670b2871163458015b96c464": {
+      "lattice": {
+        "bank_index": 1960,
+        "interval": [
+          66.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 1960,
+        "interval": [
+          66.0,
+          74.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "bb58e8d2e23283384eb04fa5082d1ef05baaead3b12e0281f5043f8e0a861a31": {
+      "lattice": {
+        "bank_index": 2169,
+        "interval": [
+          76.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2169,
+        "interval": [
+          76.0,
+          102.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "07e60abe9cdbc2809fae54e1e45e23c6a4e0cac98cd9345c5be798c863b6c53d": {
+      "lattice": {
+        "bank_index": 2513,
+        "interval": [
+          98.0,
+          108.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2513,
+        "interval": [
+          98.0,
+          108.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    },
+    "26b8d35b09b9ad451673c4b011d5865bd8a4d547fd3fed14aba5964feb229c1a": {
+      "lattice": {
+        "bank_index": 2743,
+        "interval": [
+          120.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      },
+      "compatible": {
+        "bank_index": 2743,
+        "interval": [
+          120.0,
+          128.0
+        ],
+        "iou": 1.0,
+        "hit": true
+      }
+    }
+  },
+  "feasibility": {
+    "passed": true,
+    "conditions": {
+      "episode_headroom": true,
+      "paired_headroom": true,
+      "diagnostic_all_covered": true
+    },
+    "thresholds": {
+      "minimum_covered_episodes": 170,
+      "minimum_complete_pairs": 80,
+      "diagnostic_episodes_required": 8
+    }
+  },
+  "model_fitting_authorized": false,
+  "encoder_localizer_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "scope": "privileged TRAIN-only lattice coverage; no learned/generalization result"
+}

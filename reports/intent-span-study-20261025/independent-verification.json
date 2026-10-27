@@ -1,0 +1,60 @@
+{
+  "status": "independently_reconstructed",
+  "coverage": {
+    "lattice": {
+      "hits": 188,
+      "episodes": 188,
+      "complete_pairs": 94,
+      "sources": 94
+    },
+    "compatible": {
+      "hits": 188,
+      "episodes": 188,
+      "complete_pairs": 94,
+      "sources": 94
+    }
+  },
+  "capacity": {
+    "anchor": {
+      "hits": 3,
+      "episodes": 8,
+      "fully_resolved_pairs": 0,
+      "sources": 4,
+      "mean_iou": 0.29842162214405277
+    },
+    "feedback": {
+      "hits": 7,
+      "episodes": 8,
+      "fully_resolved_pairs": 3,
+      "sources": 4,
+      "mean_iou": 0.7581439505750603
+    }
+  },
+  "capacity_gate_passed": false,
+  "snapshots": 14,
+  "selected_intervals_checked": 224,
+  "manifest_sha256": "9b80134672fdb5d4d1b1931dfbe2deb3bfebe1595fa52116883b1d310315582b",
+  "capacity_manifest_sha256": "7a8a5f64883ca2f28275ab26fdc13f33ab830359ae57a91048fd6a1ce79f3b2c",
+  "capacity_result_sha256": "88590becb5d7016cfcf16e7f027f75d9dd99d7c11719f5cb8f250eb70f7ee227",
+  "reconstruction_sha256": "5a966f13dbdf33f04e618c0e47295f580769d20a35b37c79e65257521931e3e3",
+  "identities_checked": 4,
+  "all_owned_ended": true,
+  "diagnostic_positive_candidate_counts": {
+    "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": 496,
+    "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": 150,
+    "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": 63,
+    "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": 101,
+    "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": 271,
+    "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": 240,
+    "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": 680,
+    "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": 233
+  },
+  "elapsed_seconds": 0.8490388330537826,
+  "encoder_localizer_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "limits": [
+    "Checkpoint bytes verified without independent model deserialization/forwards; exact reload was verified by the execution worker.",
+    "TRAIN coverage and memorization do not establish held-out improvement."
+  ]
+}

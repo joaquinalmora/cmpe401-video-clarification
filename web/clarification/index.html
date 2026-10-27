@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moment — Help check the questions</title>
+  <link rel="stylesheet" href="base.css"><link rel="stylesheet" href="review.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">moment<span> / help check the questions</span></a><span class="course">CMPE 401 · draft review</span></header>
+<div id="qa-banner" hidden>QA mode — test answers are kept separate from human reviews.</div>
+<main>
+  <aside>
+    <div class="queue-heading"><h1>Your review</h1><span id="progress">Loading…</span></div>
+    <p id="set-description">Loading the review…</p>
+    <nav id="queue" aria-label="Draft example queue"></nav>
+    <button id="export" class="secondary" disabled>Export my answers</button>
+    <p class="tiny muted">Save at each step. Progress stays in this browser. Export when finished, then tell me you’re done.</p>
+    <p id="export-status" role="status" class="tiny"></p>
+  </aside>
+  <section class="workspace" aria-labelledby="request">
+    <div id="error" role="alert" hidden></div>
+    <div id="finished" hidden><h2>All examples are saved.</h2><p>Export your answers using the button on the left. You can revisit any example below.</p></div>
+    <div id="content" hidden>
+      <div class="eyebrow"><span id="case-number"></span><span>Draft choices · manually selected</span></div>
+      <p id="search-goal" class="intent" hidden></p><p class="prompt-label">Someone searches for:</p><h2 id="request"></h2>
+      <p class="intro">Watch A and B, then judge the request. Focus on what you can see; audio is not required. These choices may not cover every match in the full video.</p>
+      <details id="field-guide" class="field-guide"><summary>What am I judging?</summary>
+        <p><strong>First impression:</strong> select every clip that fits the words, even if the searcher wants only one. Then choose what the system should do, using the search goal above. Two matching clips do not automatically mean a question is useful.</p>
+        <p><strong>After saving:</strong> we reveal an invented target. Judge which clips fit that more specific target. Your first answer may differ; that is expected.</p>
+        <p><strong>Visible difference:</strong> can you actually see the things the question mentions? A plausible description is not enough.</p>
+        <p><strong>Useful question:</strong> would it help with the original request and search goal? A question can describe a visible difference and still be unnecessary. If all matches were requested, choosing just A or B could leave some out.</p>
+        <p>Watch both short clips. Choose “Not sure” if the task or video is unclear. We are checking the examples, not grading you.</p>
+      </details>
+      <div id="choices" class="candidates"></div>
+      <video id="player" controls preload="metadata" playsinline aria-label="Selected moment preview"></video>
+      <div class="player-footer"><span id="playing"></span><button id="full-video" class="text-button">Watch the full video</button></div>
+      <div id="save-error" role="alert" hidden></div>
+      <form id="first-form" class="review-form">
+        <div class="section-heading"><h3>1. Your first impression</h3><span>The draft question is hidden for now</span></div>
+        <div class="fields">
+          <label>Which shown moments fit the words in the original request?
+            <select id="matches" required><option value="">Choose…</option><option value="A">Only A</option><option value="B">Only B</option><option value="both">Both A and B</option><option value="neither">Neither</option><option value="unsure">Not sure</option></select>
+          </label>
+          <label>What would you do with this request?
+            <select id="action" required><option value="">Choose…</option><option value="ask">Ask which moment they mean</option><option value="answer">Return a moment directly — it is clear</option><option value="all">Return all matches — that is what they asked for</option><option value="absent">Neither shown moment fits</option><option value="unsure">Not sure</option></select>
+          </label>
+        </div>
+        <button class="primary" type="submit">Save first impression →</button>
+      </form>
+      <section id="first-summary" hidden><p id="first-summary-text"></p><p class="tiny muted">Your first impression is saved and locked now that the draft question is visible.</p></section>
+      <form id="question-form" class="review-form" hidden>
+        <div class="section-heading"><h3>2. Check this draft question</h3><span id="saved" role="status"></span></div>
+        <blockquote id="question"></blockquote><p id="answer-options" class="muted"></p>
+        <div class="intent"><strong>For this scenario, the searcher intended:</strong><p id="intent"></p></div>
+        <p class="muted tiny">This is an invented scenario to check the example. Disagree if the clips or question do not support it.</p>
+        <div class="fields">
+          <label>Which shown moments satisfy that intended target?
+            <select id="target" required><option value="">Choose…</option><option value="A">Only A</option><option value="B">Only B</option><option value="both">Both A and B</option><option value="neither">Neither</option><option value="unsure">Not sure</option></select>
+          </label>
+          <label>Are the question’s distinctions visible in the clips?
+            <select id="grounded" required><option value="">Choose…</option><option value="yes">Yes</option><option value="no">No — it assumes something not shown</option><option value="unsure">Not sure</option></select>
+          </label>
+        </div>
+        <label>Would asking help with the original request and search goal?
+          <select id="helpfulness" required><option value="">Choose…</option><option value="yes">Yes — it resolves a real uncertainty</option><option value="unnecessary">Unnecessary — we can already return what was requested</option><option value="no">No — it is confusing or does not resolve it</option><option value="unsure">Not sure</option></select>
+        </label>
+        <label>Anything to fix? <span class="muted">Optional</span><textarea id="notes" rows="2" maxlength="2000" placeholder="A better question, a misleading thumbnail, or why this example does not work…"></textarea></label>
+        <div class="actions"><button id="save-final" class="primary" type="submit">Save & next example →</button><span class="muted tiny">Honest disagreement is useful.</span></div>
+      </form>
+      <section id="practice-feedback" class="intent" hidden>
+        <h3>Practice explanation</h3><p id="practice-explanation"></p>
+        <p class="tiny muted">This explains the draft's reasoning, not a grade. If the clips disagree, your judgment matters. Practice answers are saved separately.</p>
+        <button id="practice-next" class="primary" type="button">I understand — continue →</button>
+      </section>
+    </div>
+  </section>
+</main>
+<footer>Draft-example validation · your answers will be kept separate from AI suggestions · no model training happens here</footer>
+</body></html>

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "counts": {
+    "source_sha256": 25,
+    "train_input_sha256": 100,
+    "score_input_sha256": 3,
+    "parent_provenance_sha256": 213
+  },
+  "all_frozen_bindings_intact": true,
+  "no_model_calls": true,
+  "holdout_labels_not_parsed": true
+}

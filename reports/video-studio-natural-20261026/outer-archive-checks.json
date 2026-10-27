@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "check_count": 8,
+  "checks": [
+    "closed synthetic autoactivation accepts separately bound outer memo and archives extra text without executing it",
+    "extra working-source drift is reported but archived bytes and exact outer memo remain authoritative",
+    "workspace/reply/source conflicts and raw contract-freeze tampering refuse",
+    "opaque outer inputs retain exact byte bindings without being parsed",
+    "arbitrary additional memo and inconsistent activation outer binding refuse",
+    "lexical Confidential outer paths and changed additional source archives refuse",
+    "outer metadata symlinks are scope-checked before any read",
+    "genuine live owner refuses; extra initial session remains outside fixed outer call budget after shutdown"
+  ],
+  "synthetic_only": true,
+  "real_model_calls": 0
+}

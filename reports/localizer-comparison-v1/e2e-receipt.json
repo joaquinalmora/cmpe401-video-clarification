@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "real_historical_pairs": 2,
+  "baseline_predictions_reproduced": true,
+  "no_overwrite": true,
+  "tampered_freeze_rejected": true,
+  "fresh_source_exclusions_verified": true,
+  "fresh_evaluation_inference_performed": false,
+  "script_sha256": "74e097cfd2ab3acfa512e5681699921230f17adceacc818db08227ac4baacac6",
+  "qa_metrics": {
+    "paired_count": 2,
+    "planned_count": 2,
+    "failures": 0,
+    "unattempted": 0,
+    "scope": "Fresh to this project evaluation; official validation informed upstream checkpoint selection. Not an independent untouched test set. CLIP pretraining exposure unknown. Mirror equivalence to original media not independently authenticated.",
+    "baseline": {
+      "planned_queries": 2,
+      "completed_queries": 2,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.0,
+      "recall_at_3_iou_0_5_completed": 0.0,
+      "mean_top1_iou_completed": 0.20558102878401932,
+      "recall_at_1_iou_0_5_all_planned": 0.0,
+      "recall_at_3_iou_0_5_all_planned": 0.0
+    },
+    "adapted": {
+      "planned_queries": 2,
+      "completed_queries": 2,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.5,
+      "recall_at_3_iou_0_5_completed": 1.0,
+      "mean_top1_iou_completed": 0.49493060801313093,
+      "recall_at_1_iou_0_5_all_planned": 0.5,
+      "recall_at_3_iou_0_5_all_planned": 1.0
+    },
+    "transitions": {
+      "both_match": 0,
+      "both_miss": 1,
+      "improved": 1,
+      "regressed": 0
+    },
+    "recall_difference": {
+      "estimate": 0.5,
+      "paired_bootstrap_95_percentile": [
+        0.0,
+        1.0
+      ]
+    },
+    "mean_iou_difference": {
+      "estimate": 0.2893495792291116,
+      "paired_bootstrap_95_percentile": [
+        0.08183868582747167,
+        0.4968604726307515
+      ]
+    },
+    "mcnemar_exact_two_sided_p": 1.0,
+    "freeze_sha256": "a09da839fa5e3f71827a7a855ab06d40b86eb0bf5442fb81e5f7199d882a2902",
+    "predictions_sha256": "756ee403857a5e6147f45027b11f41f3c7d57c7def3e6bdb4c74dd691ff91c17"
+  }
+}

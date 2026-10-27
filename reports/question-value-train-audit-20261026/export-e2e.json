@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": [
+    "inline code skipped",
+    "multi-backtick code skipped",
+    "backtick fences skipped",
+    "tilde fences skipped",
+    "real links and code-styled labels retained",
+    "original line numbers and local-evidence classification retained",
+    "compressed CSV report bytes survive source/ZIP export",
+    "arbitrary compressed formats and participant reports remain excluded",
+    "complete source/ZIP verification"
+  ],
+  "synthetic_only": true
+}

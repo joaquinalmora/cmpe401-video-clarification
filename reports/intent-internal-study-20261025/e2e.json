@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "check_count": 9,
+  "checks": [
+    "gate_pass follows prespecified comparator/headroom/remaining-error/swap rules",
+    "gate_fail follows prespecified comparator/headroom/remaining-error/swap rules",
+    "precision_disagreement follows prespecified comparator/headroom/remaining-error/swap rules",
+    "source-disjoint hash split, all forced representation sources kept in fitting",
+    "all three convex learners/certificates and effective parameter counts",
+    "actual denial of holdout labels before immutable model/prediction locking",
+    "one scoring worker, complete paired denominators and bootstrap artifacts",
+    "single-use study activation replay refused",
+    "inadequate fit certificate prevents any holdout scoring"
+  ],
+  "synthetic_only": true,
+  "real_data_access": false
+}

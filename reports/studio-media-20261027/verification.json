@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "owned_processes_ended": 132,
+  "charged_seconds": 1281.5920944579411,
+  "peak_tree_rss_bytes": 95010816,
+  "verification_seconds": 5.680474666878581,
+  "verification_seconds_cap": 120,
+  "sources": 70,
+  "class_counts": {
+    "identity": 29,
+    "overhang": 38,
+    "padding": 3
+  },
+  "model_calls": 0,
+  "quality_scoring": false
+}

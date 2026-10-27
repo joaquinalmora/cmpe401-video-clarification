@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "scope": "Copied-source stdlib replay, no inference or third-party media",
+  "replayed_policies": [
+    "original",
+    "filter",
+    "recover_if_empty",
+    "always_search"
+  ],
+  "session_checks": {
+    "status": "passed",
+    "check_count": 8,
+    "checks": [
+      "later answer locks6..12 crop, completes8..10 selection and replays without mutating inputs",
+      "unsure/finish/cancel/recovery failure are explicit and terminal; repeated answers refuse",
+      "compatible selection, original tie priority, filter/no-budget/empty-region/miss and failure fallback obey bounded search",
+      "query/video/checkpoint/backend/duration/crop provenance and privileged fields strictly refuse",
+      "hash and stored-state tampering including bool/int substitution refuse replay",
+      "rehashed privileged payloads and illegal transitions still fail; initial event binds request",
+      "strict JSON, lexical Confidential and fresh output constraints preserve artifacts",
+      "all seven pure APIs preserve old in-memory inputs and returned data has no mutable alias"
+    ],
+    "synthetic_only": true,
+    "model_calls": 0,
+    "real_data_access": false
+  },
+  "archive_sha256": "755a258baef9fc354b0e966364f2e331c2cfe9f7a5fbb6473c372996ccf186da",
+  "real_model_calls": 0,
+  "python": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+  "archive_bytes": 78595
+}

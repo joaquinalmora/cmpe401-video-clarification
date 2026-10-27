@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "check_count": 7,
+  "checks": [
+    "ill-conditioned and rank-deficient problem reaches analytical optimum with independent certificate",
+    "active coefficient bounds attain the independently known constrained optimum",
+    "coupled box quadratic and active-bound release are solved rather than clipping unconstrained Newton",
+    "centered covariance Hessian, PSD, null columns and global140episode response weighting verified independently",
+    "runtime and unrepresentable line-search steps preserve the last accepted feasible endpoint",
+    "forty-trial cap, repaired-displacement Armijo slope and CLI-only synthetic QP-failure recovery verified",
+    "infeasible warm starts are refused before optimization"
+  ],
+  "synthetic_only": true,
+  "real_data_access": false,
+  "model_calls": 0
+}

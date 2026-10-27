@@ -1,0 +1,27 @@
+{
+  "status": "verified",
+  "state": {
+    "status": "complete",
+    "query": "A light flashes in the center of the screen.",
+    "duration": 12.0,
+    "backend": "moment_detr",
+    "shown": [
+      8.216782569885254,
+      10.569149017333984
+    ],
+    "selected": {
+      "start": 8.659095287322998,
+      "end": 10.56238317489624,
+      "score": 0.9939994812011719
+    },
+    "reply": "overlap",
+    "region": [
+      4.0,
+      12.0
+    ],
+    "recovery_attempts": 1,
+    "retrieval_calls": 2,
+    "reason": "recovery_selected_compatible"
+  },
+  "events": 3
+}

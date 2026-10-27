@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "run_outcome": "complete",
+  "source_count": 70,
+  "episode_count": 140,
+  "owned_processes_alive": 0,
+  "owned_processes_ended": 1065,
+  "charged_seconds": 3986.0196351250634
+}

@@ -1,0 +1,18 @@
+{
+  "status": "prepared_not_activated",
+  "prepared": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-media-main-20261026-resumed",
+  "plan_sha256": "f9e9a8b1d51da0dd0b11cf645436debdba1bc81f1639c6b66a7bfc8b5a5b300e",
+  "source_count": 70,
+  "input_bindings": 148,
+  "source_bindings": 7,
+  "prepared_seconds": 0.5556119170505553,
+  "activation_consumed": false,
+  "classified": false,
+  "derivatives_rendered": false,
+  "real_model_calls": 0,
+  "annotation_targets_read": false,
+  "seconds_cap": 1800,
+  "worker_seconds_cap": 1380,
+  "qa_debit_seconds": 300,
+  "report_reserve_seconds": 120
+}

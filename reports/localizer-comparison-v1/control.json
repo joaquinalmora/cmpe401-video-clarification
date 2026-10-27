@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "termination_reason": null,
+  "returncode": 0,
+  "wall_seconds": 149.38328249996994,
+  "peak_tree_rss_bytes": 1713029120,
+  "limits": {
+    "cumulative_wall_seconds": 900,
+    "memory_mb": 3000,
+    "cpu_threads": 2,
+    "poll_seconds": 0.1,
+    "grace_seconds": 15,
+    "initialization_threads": 4
+  },
+  "compute": "Local CPU; no paid compute; bounded media downloads from pinned public mirror"
+}

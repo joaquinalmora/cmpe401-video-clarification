@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "numerical_libraries": {
+    "numpy": false,
+    "scipy": false,
+    "torch": false,
+    "tensorflow": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "source": "docs/paper/selective-clarification-20261026-internal.tex",
+  "source_sha256": "2ad6c9ee43f38e9e5bee93e330bcd5bd4641613f138eda64a3857c1c38a6913e",
+  "pdf": "output/pdf/selective-clarification-review-20261026-internal.pdf",
+  "pdf_sha256": "832d46b08bf8e2b7e66d1d84188da30b4fc52e7e9a3e9a189f6312f576498466",
+  "pages": 6,
+  "double_column": true,
+  "font_points": 10,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "historical_versions_preserved": true,
+  "interpretation": "Completed internalnegative3/48vscrop30/48; gatefailed; nooverfittingclaim, noSOTA/humanbenefitclaim; numericalcertificationseparatefromaccuracy",
+  "source_evidence": "reports/intent-internal-assessment-20261026/summary.md; metrics-summary.json; independent-review.json",
+  "visual_note": "Allsixpagesinspected; finalpage5/6changesre-renderedandchecked; conclusionstartsnewcolumnwithoutorphanheading",
+  "build_commands": [
+    "pdflatex -interaction=batchmode -halt-on-error -output-directory=outputs/paper-build-internal-20261026 docs/paper/selective-clarification-20261026-internal.tex",
+    "pdftoppm -scale-to 1400 -png outputs/paper-build-internal-20261026/selective-clarification-20261026-internal.pdf outputs/paper-build-internal-20261026/page"
+  ],
+  "remaining": [
+    "human authorship/claims review",
+    "timed rehearsal andactualpresentationrecording",
+    "explicit publication/submission instruction"
+  ]
+}

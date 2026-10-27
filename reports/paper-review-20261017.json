@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source": "docs/paper/selective-clarification-20261017.tex",
+  "source_sha256": "6f0f6992af6835daadf0fecbf7954612a3fdfe926e2fdb184a1bcefe6bff6259",
+  "paper_pdf": "output/pdf/selective-clarification-review-20261017.pdf",
+  "pdf_sha256": "3b49f7e5bb30dfd8d7a145863c0c99469846f65e857004696648052d7b46dbcc",
+  "pages": 5,
+  "all_pages_visually_reviewed": true,
+  "no_clipping_or_overlap_seen": true,
+  "no_overfull_or_undefined_reference_warnings": true,
+  "change": "Removed unverified FuzzySeek participant-evaluation detail; narrowed to multimodal query refinement; draft date updated. Quantitative outcomes and conclusions unchanged.",
+  "historical_source_and_PDF_preserved_at_original_paths": true,
+  "historical_verification": "reports/paper-review-20261015.json",
+  "historical_pdf_sha256": "6dfc7d485d3e80296b08d8d380af0c41404f51f308ee5d38412c27ba6a80d42e",
+  "historical_source_sha256": "daeb8d995058a9d6806edd550eae1b9851b5c67ed07ec9c4f7889d082caafe8f",
+  "authorship": "Placeholder retained; human authorship required",
+  "new_experiment_or_final_scoring": false
+}

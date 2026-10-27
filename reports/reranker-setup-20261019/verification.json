@@ -1,0 +1,64 @@
+{
+  "status": "prepared_waiting_for_user_availability",
+  "created_at": "2026-10-19T16:08:00.133315+00:00",
+  "scope": "video reranker setup only",
+  "manifest_sha256": "50ae75c7857dbb8b907e26fd265b5a41ffee8e84bbb0547b4ebf58f9eac83c2d",
+  "sources": 399,
+  "timing_sources": 32,
+  "frozen_implementation_files": 16,
+  "cached_feature_hashes": 399,
+  "real_feature_arrays_decoded": false,
+  "real_checkpoint_loaded": false,
+  "real_training_fits": 0,
+  "real_timing_benchmarks": 0,
+  "new_job_or_monitor_started": false,
+  "activation_created": false,
+  "new_ledger_created": false,
+  "scientific_cv_authorized": false,
+  "full_nested_executor_implemented": false,
+  "production_prepare_numerical_imports_blocked": [
+    "numpy",
+    "torch",
+    "scipy"
+  ],
+  "verification": {
+    "synthetic_model_and_tiny_timing_e2e": "passed",
+    "metadata_and_activation_e2e": "passed",
+    "existing_project_tests": {
+      "command": ".venv/bin/python -B run.py test",
+      "passed": 62,
+      "failures": 0
+    },
+    "new_python_files_parsed": 7,
+    "source_and_input_bindings_unchanged": true,
+    "test_first_red_signals": [
+      "missing CLI before scorer implementation",
+      "prepare command absent before metadata freezer",
+      "timing-fixture command absent before timing worker",
+      "check-activation absent before receipt-validation interface",
+      "projection probe absent before CLI verification output"
+    ]
+  },
+  "research_review": {
+    "reviewer": "Astra",
+    "mode": "read-only static research/implementation review",
+    "blocking_findings": 0,
+    "live_supervisor_or_real_models_exercised": false
+  },
+  "preservation": {
+    "old_phase2_state_sha256": "48640c2b7f42ecc40ef977f63d1f8a4b6d719a35885e5c8231b0c506dd9bb729",
+    "old_stage_receipts": 56,
+    "old_seconds_used": 4029.8783270452404,
+    "old_active_stage": null,
+    "old_STOP_retained": true,
+    "historical_results_and_human_materials_not_modified": true
+  },
+  "limits_for_future_pilot": {
+    "seconds": 1800,
+    "cpu_threads": 2,
+    "sampled_process_tree_rss_bytes": 3000000000,
+    "real_quality_metrics_allowed": false,
+    "scientific_fitting_allowed": false
+  },
+  "next_action": "Wait for the user to say the laptop is free; create a fresh single-use feasibility activation only then."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "Required legacy project regressions at paused checkout; not full canonicalizer/batch readiness",
+  "tests": 62,
+  "exit_code": 0,
+  "seconds": 2.258421041071415,
+  "bytecode_writes": false,
+  "numerical_threads": 2,
+  "log": "outputs/studio-paused-regressions-20261026.log"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "plotted",
+  "summary_sha256": "2cba25157d77356ab28804e4bb0a7a705f6e8b0318935b867dd3057f6751a630",
+  "source_sha256": "cfc665ddd902d68d3fa78a3a27721f2fad33fe6e45226e5b21f92e3e0140fec7",
+  "values": [
+    {
+      "policy": "original",
+      "hits": 43,
+      "logical_calls": 140
+    },
+    {
+      "policy": "filter",
+      "hits": 83,
+      "logical_calls": 140
+    },
+    {
+      "policy": "recover_if_empty",
+      "hits": 83,
+      "logical_calls": 141
+    },
+    {
+      "policy": "always_search",
+      "hits": 79,
+      "logical_calls": 280
+    }
+  ],
+  "cohort_label": "70 reused TRAIN sources; both intents retained. Descriptive comparison with simulated replies.",
+  "actual_shared_initials": 70,
+  "actual_shared_crops": 137,
+  "annotation_targets_read": false,
+  "model_calls": 0
+}

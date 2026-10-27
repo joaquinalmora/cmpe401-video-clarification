@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "counts": {
+    "source_sha256": 36,
+    "prediction_input_sha256": 55,
+    "scoring_input_sha256": 2,
+    "parent_provenance_sha256": 431
+  },
+  "all_frozen_bindings_intact": true,
+  "source_manifest_sha256": "b0542ffa904376609599b383c9e2857cd6c1dc9336376e490fd9d04d8458b71e",
+  "prediction_lock_sha256": "2c005cf9530e63bca0764b2b9f6e17e1af374f6595502f4bd22977a1cdf91182"
+}

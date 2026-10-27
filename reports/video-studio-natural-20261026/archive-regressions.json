@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "genuine owned live studio parent refuses archival before source copy",
+    "idle complete-worker run with an unresolved filter result completes operationally without a quality-success claim",
+    "faithful copied synthetic pipeline freezes and verifies historical closure without models",
+    "verification leaves snapshot bytes and inventory untouched even without Python-B",
+    "archive proof survives exactly one source drift while strict active-runtime verification refuses",
+    "manifest-authoritative custom source snapshot verifies without convenience index",
+    "sealed artifact byte corruption refuses independently of archived code",
+    "closed failed ledger stays failed despite otherwise complete artifacts",
+    "active ledger and lexical Confidential paths refuse without traversal",
+    "corrupted archived engine refuses before source import"
+  ],
+  "check_count": 10,
+  "synthetic_only": true,
+  "real_model_calls": 0
+}

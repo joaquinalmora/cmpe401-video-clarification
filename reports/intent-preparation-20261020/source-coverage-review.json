@@ -1,0 +1,23 @@
+{
+  "status": "GO_metadata_freeze_only",
+  "reviewer": "/root/video_next_research",
+  "model": "gpt-6-astra",
+  "inventory_sha256": "5ff49eee76a0613e1418e55cb9949071aabaae98ff35aa1ab94321c1e9164e05",
+  "manifests_verified": 15,
+  "unique_groups": 1281,
+  "missing_sources": 0,
+  "extra_sources": 0,
+  "all_input_hashes_match": true,
+  "localizer_comparison_selected_sources": 30,
+  "all_localizer_selected_sources_already_excluded": true,
+  "localizer_freeze_sha256": "5ac07a9dd84760c9b61b60940f326e72aaea6a91402e80de29389a38261569f7",
+  "localizer_entire_exclusion_list_deliberately_not_unioned": true,
+  "participant_answers_read": false,
+  "final_outcomes_read": false,
+  "raw_validation_annotations_read": false,
+  "model_or_feature_arrays_read": false,
+  "limits": [
+    "Reviewed local selection history only; upstream model pretraining independence unestablished",
+    "Metadata freeze only; no collection/inference/fitting activation"
+  ]
+}

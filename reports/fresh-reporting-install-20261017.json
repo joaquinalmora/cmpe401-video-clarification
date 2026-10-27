@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-10-18T03:46:00.473991+00:00",
+  "scope": "Fresh report-only dependency install and non-model import/plot checks; not full model setup or retraining",
+  "training_or_inference": false,
+  "attempts": 1,
+  "install_returncode": 0,
+  "install_wall_seconds": 31.95256912498735,
+  "imports": {
+    "python": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-reporting-20261017/runtime/bin/python",
+    "numpy": "2.5.3",
+    "numpy_location": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-reporting-20261017/runtime/lib/python3.12/site-packages/numpy/__init__.py",
+    "requests_location": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-reporting-20261017/runtime/lib/python3.12/site-packages/requests/__init__.py",
+    "matplotlib_location": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-reporting-20261017/runtime/lib/python3.12/site-packages/matplotlib/__init__.py",
+    "model_libraries_imported": false
+  },
+  "status": "complete",
+  "fresh_report_only_install_verified": true,
+  "full_model_environment_install_verified": false,
+  "finished_at": "2026-10-18T03:46:49.299725+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "synthetic": false,
+  "sgd_updates": 0,
+  "encoder_localizer_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 1.5809969999827445,
+    "peak_tree_rss_bytes": 543932416,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "af111ad4468dfdf4ef4f025d163f8eef1753f8780492efc24da8393834a37bc3",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 360.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "verification": {
+    "status": "verified",
+    "classification": "verified_witness",
+    "source_count": 4,
+    "episode_count": 8
+  },
+  "result_sha256": "07b377526df0a0007642a8ebc311f6bb1244b8f7c0af319615abb440fa46c6d3",
+  "charged_seconds": 241.58099699998274,
+  "ledger_sha256": "7675a91ea90ebeb8fa6a8b655aea24486cc6864a5320c2f1e6af9ef45e51560a"
+}

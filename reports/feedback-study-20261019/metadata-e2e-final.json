@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "mode": "relocated_synthetic_metadata_only",
+  "checks": [
+    "scientific freeze without numerical imports or array decoding",
+    "399 distinct sources split299/100 before fitting",
+    "new output and pilot pass required",
+    "wrong scope/resource/hash/deadline and consumed activation refused"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_feedback_study_prepare.py"
+}

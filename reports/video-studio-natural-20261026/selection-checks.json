@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "check_count": 5,
+  "checks": [
+    "fixed first fitting source selected from hash-bound case0; malformed second aggregate row is never parsed",
+    "wrong first membership never redraws; privileged fields, missing/changed media and lineage hashes refuse",
+    "fixture overrides require synthetic authority; Confidential path refused before traversal",
+    "fixture manifest symlinks are scope-checked before reading",
+    "escaped braces/quotes and exact one-byte first-object stopping are independently verified"
+  ],
+  "synthetic_only": true,
+  "actual_parent_access": false
+}

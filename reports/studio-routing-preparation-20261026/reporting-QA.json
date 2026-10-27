@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "closed cached70/140 known rescue totals, pair counts and logical versus shared calls; aggregate-only output preserves fixture bytes",
+    "incomplete closed ending never opens malformed provisional score or publishes metrics",
+    "active family refused before publication",
+    "completed publication refuses changed sealed score before creating output",
+    "fresh-output and lexical Confidential boundaries"
+  ],
+  "check_count": 5,
+  "synthetic_only": true,
+  "inference_calls": 0,
+  "source_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/report_studio_routing.py": "c0ae4475cf278102bcc92a3148fb46d08c4669035d4b90ff104749dd43df02c0",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_routing_report.py": "7b56664db466a195f6a3c72e84b29018faee0133c248881e831755f11e2850e5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "no_model_execution": true,
+  "manifest_sha256": "9a316c53ac7668898e001a05b5f7148197a09a5b7d1b536f7f3775a4be8757b9",
+  "committed_cases_features_and_choices_verified": 128,
+  "paired_counts_recomputed": true,
+  "all_AB_and_direct_identical": true,
+  "historical_final_outcomes_unread": true
+}

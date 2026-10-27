@@ -1,0 +1,186 @@
+{
+  "status": "passed",
+  "upstream_tree_sha256": "a827e34bb503ee8305c22e5f0b3a2d0d46ede1abb527f57083da35b123a976d9",
+  "git_blob_verified_files": [
+    {
+      "path": "moment_detr/__init__.py",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "moment_detr/config.py",
+      "git_blob_sha1": "fb12952b5a9533553f18a79582fefd011274efe1",
+      "sha256": "90abc744b15f48c4c30da660156774077b3dbe8995f6fdbbae3c1cce68672dad"
+    },
+    {
+      "path": "moment_detr/inference.py",
+      "git_blob_sha1": "87617a82183e4445fb12b60ea93d8cbfd7d45126",
+      "sha256": "31a99a2af7e6dd0c75b289dee03e53765639cb1deef98788beb4dd3ab176bfe8"
+    },
+    {
+      "path": "moment_detr/matcher.py",
+      "git_blob_sha1": "9d1eeebf94c25201fe366f8e924c3fbca8db5c87",
+      "sha256": "966ef0a7fe8060db4c836b08dfef0d09308558bc35642a45daeb81cd411ce7e4"
+    },
+    {
+      "path": "moment_detr/misc.py",
+      "git_blob_sha1": "09c4b2445ce614ff3ac371307aa2cc3494c3f862",
+      "sha256": "dcb02d459d0db988f7bec7f2ef11320274456688ef19725b6e1aab68bd2ad8eb"
+    },
+    {
+      "path": "moment_detr/model.py",
+      "git_blob_sha1": "799d31c04732fb7f28e5fff35ef014db10fb8827",
+      "sha256": "44d8d53b4af42f0fcf2f2abdba86eb8029981c02b781510938195c9b128309bf"
+    },
+    {
+      "path": "moment_detr/position_encoding.py",
+      "git_blob_sha1": "d8bd6ad6b221e67b0b1ffa1c3841474f3c10b897",
+      "sha256": "73b08a01db79c44dacd6859514d504b943a76a3d3ac3067a1505ee41034ffa6d"
+    },
+    {
+      "path": "moment_detr/postprocessing_moment_detr.py",
+      "git_blob_sha1": "f6e828cef7d630d1ee09dcd261d09d99387c40c9",
+      "sha256": "6202a2da1f2628175d82bc6322f95f6d733135b44a3eea3eb89d1eac69dda3b5"
+    },
+    {
+      "path": "moment_detr/span_utils.py",
+      "git_blob_sha1": "99f7e1247181a93fcf5ba89ee21ee74cdff208d1",
+      "sha256": "82ec89bdaca05cfb6382551597c3c60d2b79733e7e721b69eacb2cd02c6e001c"
+    },
+    {
+      "path": "moment_detr/start_end_dataset.py",
+      "git_blob_sha1": "930c22b15741518a2752c0d73341abb329e4199b",
+      "sha256": "072104a95e48f633fccc5b1b507f6a33272c66a66a46b875105a718237a6645a"
+    },
+    {
+      "path": "moment_detr/text_encoder.py",
+      "git_blob_sha1": "929dd7c90b15c382bc0ad2169be7deb421219e50",
+      "sha256": "d3154e03fddb35397044af07c1e0eadab48757528bbf5a6959f7bf4ae6a66420"
+    },
+    {
+      "path": "moment_detr/train.py",
+      "git_blob_sha1": "4c18c898cecaafba20a56473e8e7bab95bb97377",
+      "sha256": "60e8c13babf8cc73350d8a84cf319d67d8cdea6b39fbd9d268e0b721ef84688e"
+    },
+    {
+      "path": "moment_detr/transformer.py",
+      "git_blob_sha1": "1a4958ec06d8c1fd1f091362d2c5a22714ed0714",
+      "sha256": "ff5c08e7abfafae8845f925d4aa5fee3304a234810e5d528271fd9fef0a687cb"
+    },
+    {
+      "path": "run_on_video/clip/__init__.py",
+      "git_blob_sha1": "dcc5619538c0f7c782508bdbd9587259d805e0d9",
+      "sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8"
+    },
+    {
+      "path": "run_on_video/clip/bpe_simple_vocab_16e6.txt.gz",
+      "git_blob_sha1": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+    },
+    {
+      "path": "run_on_video/clip/clip.py",
+      "git_blob_sha1": "9000dd80de5171b359dc336d0c955cc2332d12d4",
+      "sha256": "479207dfc7562501ff231f98ca90b0e61569e5f7d5b985a0046e0d746ccc542a"
+    },
+    {
+      "path": "run_on_video/clip/model.py",
+      "git_blob_sha1": "658fbbf5ed1379f9c0179fa456635a9ed6d4d4de",
+      "sha256": "e8e189318c30073ee3ed96cff5a606691738d10d529a7bef1b943f62f0030c41"
+    },
+    {
+      "path": "run_on_video/clip/simple_tokenizer.py",
+      "git_blob_sha1": "0a66286b7d5019c6e221932a813768038f839c91",
+      "sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+    },
+    {
+      "path": "run_on_video/data_utils.py",
+      "git_blob_sha1": "44c073f4689b20bd8f7adb2aac77c0b7523ed8dd",
+      "sha256": "c94810c048888af95496b56878adf93e600fb631d5aa7d319d7e5ce3404b7fb6"
+    },
+    {
+      "path": "run_on_video/model_utils.py",
+      "git_blob_sha1": "24c080b2dcbbecf57fc88d25e3176cc1927330a6",
+      "sha256": "c54c34bad7dc2a7a6633116a86da61ef92979d906e2cfacdba139a5b8e020e51"
+    },
+    {
+      "path": "run_on_video/moment_detr_ckpt/model_best.ckpt",
+      "git_blob_sha1": "a32f31e37f885e24578a97eb0771a306725edef1",
+      "sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf"
+    },
+    {
+      "path": "run_on_video/run.py",
+      "git_blob_sha1": "c7a80df71ab14dfdf64a6f2937ecc175210780dc",
+      "sha256": "5915c3c344b4cd7a3f1f3a0da26b251b02b3357d24bc66b5ac091943aec25e1e"
+    },
+    {
+      "path": "standalone_eval/eval.py",
+      "git_blob_sha1": "786f8262cb36817f20225c1eaba244386028ce9f",
+      "sha256": "679e43d8f83ca08a682dbe2e4e3f4629ddc2e6911981bcd0c0e54cf1c0cfabca"
+    },
+    {
+      "path": "standalone_eval/utils.py",
+      "git_blob_sha1": "ec1a1a39121c5c1618aefbd37d3af81ae7d9220f",
+      "sha256": "7cb2f9733ffb3fe22d0b4044ef7ba82679b85972a3e7e0ac88b3eee44904d637"
+    },
+    {
+      "path": "utils/basic_utils.py",
+      "git_blob_sha1": "62a55d743a3b01d5b54b43412c616418be9e3ee8",
+      "sha256": "ecf08301d11dadcf6e9e81a2719e3408b456b8f9cc022ba0d3d767e287c79e92"
+    },
+    {
+      "path": "utils/model_utils.py",
+      "git_blob_sha1": "06eed4751ad15e78692e64926dfd2741664949ce",
+      "sha256": "af0a7a355e768da123b777425ff81b54b0899987fa2bbc2ccb2834aa1edc8cee"
+    },
+    {
+      "path": "utils/temporal_nms.py",
+      "git_blob_sha1": "2844f5d4c1ac71760cd82c7aaf82c6b2daa9a207",
+      "sha256": "5793a161f99692cd4ede98634da153eb532b9dad4b261facd75b9b9566da7b59"
+    },
+    {
+      "path": "utils/tensor_utils.py",
+      "git_blob_sha1": "5c2c25a83b66092b1ce8731b4d9fae1523438b29",
+      "sha256": "66b4dda8e67ff2bcf36b324566958f5fea88273d2c44549269f01ac52ad342d1"
+    },
+    {
+      "path": "utils/windows_utils.py",
+      "git_blob_sha1": "f3527cdfd7107db5d7eb57afe47f3e8b3bbbc15d",
+      "sha256": "44223a026968951494687c52dd2ac97ec03805d34750436cd375ee17fc0bea69"
+    }
+  ],
+  "clip_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "asset_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/config.py": "90abc744b15f48c4c30da660156774077b3dbe8995f6fdbbae3c1cce68672dad",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/inference.py": "31a99a2af7e6dd0c75b289dee03e53765639cb1deef98788beb4dd3ab176bfe8",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/matcher.py": "966ef0a7fe8060db4c836b08dfef0d09308558bc35642a45daeb81cd411ce7e4",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/misc.py": "dcb02d459d0db988f7bec7f2ef11320274456688ef19725b6e1aab68bd2ad8eb",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/model.py": "44d8d53b4af42f0fcf2f2abdba86eb8029981c02b781510938195c9b128309bf",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/position_encoding.py": "73b08a01db79c44dacd6859514d504b943a76a3d3ac3067a1505ee41034ffa6d",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/postprocessing_moment_detr.py": "6202a2da1f2628175d82bc6322f95f6d733135b44a3eea3eb89d1eac69dda3b5",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/span_utils.py": "82ec89bdaca05cfb6382551597c3c60d2b79733e7e721b69eacb2cd02c6e001c",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/start_end_dataset.py": "072104a95e48f633fccc5b1b507f6a33272c66a66a46b875105a718237a6645a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/text_encoder.py": "d3154e03fddb35397044af07c1e0eadab48757528bbf5a6959f7bf4ae6a66420",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/train.py": "60e8c13babf8cc73350d8a84cf319d67d8cdea6b39fbd9d268e0b721ef84688e",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/moment_detr/transformer.py": "ff5c08e7abfafae8845f925d4aa5fee3304a234810e5d528271fd9fef0a687cb",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/__init__.py": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/clip.py": "479207dfc7562501ff231f98ca90b0e61569e5f7d5b985a0046e0d746ccc542a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/model.py": "e8e189318c30073ee3ed96cff5a606691738d10d529a7bef1b943f62f0030c41",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/data_utils.py": "c94810c048888af95496b56878adf93e600fb631d5aa7d319d7e5ce3404b7fb6",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/model_utils.py": "c54c34bad7dc2a7a6633116a86da61ef92979d906e2cfacdba139a5b8e020e51",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/run.py": "5915c3c344b4cd7a3f1f3a0da26b251b02b3357d24bc66b5ac091943aec25e1e",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/standalone_eval/eval.py": "679e43d8f83ca08a682dbe2e4e3f4629ddc2e6911981bcd0c0e54cf1c0cfabca",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/standalone_eval/utils.py": "7cb2f9733ffb3fe22d0b4044ef7ba82679b85972a3e7e0ac88b3eee44904d637",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/basic_utils.py": "ecf08301d11dadcf6e9e81a2719e3408b456b8f9cc022ba0d3d767e287c79e92",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/model_utils.py": "af0a7a355e768da123b777425ff81b54b0899987fa2bbc2ccb2834aa1edc8cee",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/temporal_nms.py": "5793a161f99692cd4ede98634da153eb532b9dad4b261facd75b9b9566da7b59",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/tensor_utils.py": "66b4dda8e67ff2bcf36b324566958f5fea88273d2c44549269f01ac52ad342d1",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/utils/windows_utils.py": "44223a026968951494687c52dd2ac97ec03805d34750436cd375ee17fc0bea69",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip/bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/moment_detr_ckpt/model_best.ckpt": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.cache/ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+  },
+  "real_model_calls": 0,
+  "annotations_or_outcomes_read": false
+}

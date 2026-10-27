@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "mode": "tiny_synthetic_only",
+  "checks": [
+    "actual CLI executes 104 source-group fits",
+    "eight outer JSON models and reload checks",
+    "known original/cosine/semantic counts",
+    "strongest-control selection and negative advancement gate",
+    "paired bootstrap uses known zero differences",
+    "all fitting/heldout memberships disjoint",
+    "outer heldout labels/features cannot change its model/scaler/alpha",
+    "duplicate sources and overwrite refused",
+    "missing scientific activation refuses"
+  ],
+  "command": ".venv/bin/python -B tests/e2e_reranker_nested.py",
+  "test_sha256": "02fc21d40c69a867ec75f2fe5e5065aad2de381f01308dc9c48c597c93af343e"
+}

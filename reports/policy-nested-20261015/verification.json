@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    "399 unique development sources and 23 repairable cases",
+    "32 converged fits",
+    "all fit/heldout source sets disjoint",
+    "every scaler and prior independently reproduced",
+    "saved coefficients independently reproduce outer logits",
+    "all primary counts and utility independently reproduced",
+    "all matched-budget selections and random expectations independently reproduced",
+    "input hashes unchanged",
+    "cached analysis only; no model fit or official evaluation"
+  ],
+  "artifacts": {
+    "config.json": "d4e9111cb1c4b3b61b33ba76472a0c38ed88513aa5227894b74185726e97929a",
+    "result.json": "1c5e06e515cb2018e63db5ae35e2550ac0c45d05ffab1a5e4f8ddb14a9397aef",
+    "control.json": "90861cc924a27fd19f53dde5c1b98fd63cfc780ffc5278e8a871fbe3c2d1affc",
+    "fits.json": "f42a0c6ea3075372e76aa87ca4ec3b8ca916e09f823e1f789546dcc7d7df6010",
+    "outer-predictions.json": "7bc9453a0693e8239270da95d4e2b361c66887046fb0643d0885adf077068336",
+    "selection.json": "35d9da9cd460eb220f862ef9acfcdc8e37b0c8b91683342d0d8a53e1c3c8cfca",
+    "source-snapshot.json": "f8eed0f03ef8ccf3c2e6912777f76e74a4947a3f8dc5da4b98ac4dbf007a91f2"
+  }
+}

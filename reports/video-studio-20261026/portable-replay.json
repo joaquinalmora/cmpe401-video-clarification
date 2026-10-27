@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "source_files": 7,
+  "recorded_real_model_session": true,
+  "scripted_reply": true,
+  "dependencies": "Python3.12 stdlib only; NumPy/SciPy/Torch absent",
+  "process_checks": 8,
+  "commands": [
+    [
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+      "-B",
+      "-c",
+      "import importlib.util; assert all(importlib.util.find_spec(n) is None for n in ['numpy','scipy','torch'])"
+    ],
+    [
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+      "-B",
+      "scripts/video_studio_session.py",
+      "replay",
+      "--input",
+      "outputs/recorded-session.json",
+      "--output",
+      "outputs/replay-verified.json"
+    ],
+    [
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+      "-B",
+      "tests/e2e_studio_session.py",
+      "--output",
+      "outputs/session-QA-verified"
+    ]
+  ],
+  "archive_sha256": "5fe5f6156eead98f7bf2af41e5b5d57083b82d192f78e5b46b241aef8752c725",
+  "source_bytes_unchanged": true,
+  "no_model_calls_during_replay": true,
+  "prior_attempt": "Preserved missing-preflight-helper attempt at outputs/video-studio-replay-bundle-20261026"
+}

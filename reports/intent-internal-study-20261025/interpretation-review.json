@@ -1,0 +1,12 @@
+{
+  "reviewer": "Astra",
+  "decision": "optimization checkpoint; generalization unassessed",
+  "findings": [
+    "Primary and answer-blind readouts reached their fixed iteration limits without adequate numerical certificates.",
+    "Upper bounds above0.001do not prove actual objective gaps exceed0.001.",
+    "Geometry certified successfully; the clean stop correctly kept holdout scoring closed."
+  ],
+  "next_preparation": "A separately reviewed constrained second-order solver on the same fitting data/features/objective/box; synthetic ill-conditioned tests first.",
+  "no_automatic_iteration_extension": true,
+  "no_additional_execution_this_checkpoint": true
+}

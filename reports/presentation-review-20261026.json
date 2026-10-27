@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "source": "docs/presentation/clarification-20261026.tex",
+  "source_sha256": "2353fa49f7aaeb6115c7c59256dffe8a80dcff73ba281da1b0c0af8cd550e7f0",
+  "pdf": "output/pdf/clarification-presentation-20261026.pdf",
+  "pdf_sha256": "47da98c95ad8b3879ac202ddebfeb4a0957b3dba5a9359a2f5934d3c318f7baf",
+  "slides": 6,
+  "aspect_ratio": "16:9",
+  "page_size_points": [
+    453.543,
+    255.118
+  ],
+  "editable_source": "LaTeX/Beamer; native TeX text/tables",
+  "build_commands": [
+    "pdflatex -interaction=batchmode -halt-on-error -output-directory=outputs/presentation-build-20261026 docs/presentation/clarification-20261026.tex",
+    "pdftoppm -scale-to 1600 -png outputs/presentation-build-20261026/clarification-20261026.pdf outputs/presentation-build-20261026/final"
+  ],
+  "rendered_slides_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_references": false,
+  "visual_verification": "All six review PNGs inspected; final slide5 re-inspected after headroom clarification, other five final PNGs pixel-identical to inspected versions.",
+  "evidence": [
+    "reports/policy-followup-v2/summary.md",
+    "reports/intent-audit-20261023/summary.md",
+    "reports/intent-learning-20261023/summary.md",
+    "reports/intent-candidate-headroom-20261025/summary.md",
+    "reports/intent-span-study-20261025/summary.md",
+    "reports/intent-convex-objective-20261025/summary.md",
+    "reports/intent-newton-20261026/summary.md",
+    "outputs/intent-internal-assessment-main-20261026/scoring/result.json"
+  ],
+  "assessment_result_sha256": "8bf8ce0680f03b444735a13da42f11629bd61d62216f6abc65c3996d1ac92325",
+  "factual_checks": [
+    "Exact internal counts,34hit requirement,16error-source headroom,3vs0swap verified against frozen derived result",
+    "TRAIN capacity and oracle coverage distinguished from predictive benefit",
+    "Internal annotations previously used in aggregate coverage audits; no pristine confirmation claim",
+    "No SOTA or actual-human-benefit claim;120confirmation sources stay untouched"
+  ],
+  "fallback": "Artifact Tool runtime unavailable locally; existing LaTeX/Beamer/PDF tools used without installs or uploads",
+  "target_seconds": 180,
+  "delivery_time_measured": false,
+  "recording_done": false,
+  "author_review_pending": true,
+  "no_models_or_fits_or_scoring_run": true
+}

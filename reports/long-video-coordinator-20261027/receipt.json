@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "checks": [
+    "300-second coarse and uniform plans, immutable inputs and isolated pure replay",
+    "claimed windows map globally once, retain overlap and exact duplicate origins without cross-window score fusion",
+    "one global categorical reply filters fixed candidates, unsure retains shown, and replay reproduces coverage and selection",
+    "failed and cancelled claims stay charged, terminal results remain unavailable, and retries are refused",
+    "boundary process cases refuse privileged fields, foreign identities, illegal transitions, nonfinite/duplicate JSON, tampering and overwrite"
+  ],
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_long_video.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-empty-environment-20261027"
+  ],
+  "source_sha256": {
+    "src/clarify_video/long_video.py": "fb4202c17731652a0bb7434011e80fa4cd892248fdc1528918b959257f6b6769",
+    "scripts/long_video.py": "59705fd8cef91ab4e92826cae92de3ae547fcf4732560335a152f513612351bd",
+    "tests/e2e_long_video.py": "07001d49f3a1f8127fcf67be5e7c5ee3b76929035de2d43cd3387a918d09df2c"
+  },
+  "dependencies_available": {
+    "numpy": false,
+    "scipy": false,
+    "torch": false,
+    "tensorflow": false,
+    "psutil": false,
+    "requests": false
+  },
+  "scope": "Synthetic recorded-window coordinator only; no actual index, extraction or model inference. Whole unsigned legal histories are not authenticated."
+}

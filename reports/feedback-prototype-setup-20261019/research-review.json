@@ -1,0 +1,19 @@
+{
+  "status": "static_review_complete_findings_resolved",
+  "reviewer": "Astra /root/video_next_research, oracle gpt-6-astra xhigh",
+  "scope": "new feedback prototype, controls, synthetic timing and activation/supervision; source-only review",
+  "findings": [
+    {
+      "issue": "metrics normalization dependency absent from source bindings",
+      "resolution": "src/clarify_video/metrics.py bound before preparation",
+      "verification": "metadata-only E2E passed"
+    },
+    {
+      "issue": "NaN center/width may become finite crop boundaries during clamping",
+      "resolution": "raw center/width/score must be finite before clamping",
+      "verification": "regression failed before fix and passed after; NaN/Inf refusal recorded"
+    }
+  ],
+  "remaining_blockers": [],
+  "limitations": "Static review did not load models, feature arrays, tests or experimental outcomes; E2E verification performed separately by main agent."
+}

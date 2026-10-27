@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "scope": "Independent cached arithmetic/provenance review of one generated operational run; no model or quality reproduction",
+  "prepared": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-generated-ready-20261027",
+  "manifest_sha256": "182c3a3f8fc3395d28b1abee1bd35e32143182297cc72a1f970cacf0ba99ebc8",
+  "ending_sha256": "fb42ba0b2b96cc76ef5cdcbeaa27932b004ca328d8ce6e1d3163a6fdcfc67d7a",
+  "final_trace_sha256": "6c172934a5931816a2e719e585937566aebb9646011b1ad12bd455bfeeee6e75",
+  "verified_at": "2026-10-27T17:31:51.085518+00:00",
+  "checks": [
+    "42 current/archive sources, 32 assets, 29 upstream Git blobs, executable and 29 declared worker lock pins",
+    "150 exact recorded-feature cosines, three exact half-open means, 9000/150 decoder grid records, source/frame/index/plan locks",
+    "Independent pinned ASCII BPE: seven content tokens, 77 slots, no truncation; all 11 issued/confirmed forward pairs",
+    "Two cold derivative requests, 20 exact local-to-global candidates, claim/lock/event chains, ordered categorical reply, honest 210-second coverage",
+    "Four clean phase/config/activation joins; 26 recorded identities match reused main liveness proof; exact once-only resource arithmetic"
+  ],
+  "counts": {
+    "owned_sources_current_and_archived": 42,
+    "assets": 32,
+    "upstream_git_blobs": 29,
+    "declared_worker_pins": 29,
+    "decoded_grid_records": 9150,
+    "frame_cosines": 150,
+    "candidates_mapped": 20,
+    "coordinator_events": 5,
+    "phases": 4,
+    "recorded_process_identities": 26
+  },
+  "coarse": {
+    "window_means": [
+      0.2589890584584908,
+      0.25852956815795064,
+      0.2589890584584908
+    ],
+    "window_frame_counts": [
+      75,
+      75,
+      30
+    ],
+    "selected_window_ids": [
+      0,
+      2
+    ],
+    "maximum_cosine_difference": 0.0,
+    "maximum_mean_difference": 0.0,
+    "rule": "Fixed arithmetic mean; deterministic chronological tie break; no alternative aggregation tried"
+  },
+  "tokenization": {
+    "content_tokens": 7,
+    "context_length": 77,
+    "max_valid_length": 32,
+    "truncated": false,
+    "ids_sha256": "6c17f09007b438905e41aa59517af3c8b35d9a753bce24c0b8192daa0884fc31",
+    "method": "Independent stdlib BPE on this fixed ASCII query and pinned merge vocabulary"
+  },
+  "coverage": {
+    "planned_regions": [
+      [
+        0,
+        150
+      ],
+      [
+        240,
+        300
+      ]
+    ],
+    "attempted_regions": [
+      [
+        0,
+        150
+      ],
+      [
+        240,
+        300
+      ]
+    ],
+    "completed_regions": [
+      [
+        0,
+        150
+      ],
+      [
+        240,
+        300
+      ]
+    ],
+    "searched_union": [
+      [
+        0,
+        150
+      ],
+      [
+        240,
+        300
+      ]
+    ],
+    "completed_seconds": 210,
+    "completed_window_seconds": 210,
+    "unsearched_regions": [
+      [
+        150,
+        240
+      ]
+    ]
+  },
+  "selection": {
+    "shown_interval": [
+      8.077631950378418,
+      41.178565979003906
+    ],
+    "reply": "scripted later",
+    "selected_interval": [
+      111.92518615722656,
+      143.73040771484375
+    ],
+    "ranking": "Frozen window rank then local candidate rank; exact duplicate merging; no cross-context raw-score fusion"
+  },
+  "resource_accounting": {
+    "execution_seconds": 23.84159829095006,
+    "diagnostic_stage_seconds": 21.33647995791398,
+    "outer_overhead_seconds": 2.50511833303608,
+    "qa_reserved_seconds": 300,
+    "report_reserved_seconds": 120,
+    "gross_charged_seconds": 443.84159829095006,
+    "cap_seconds": 900,
+    "peak_sampled_worker_tree_rss_bytes": 1388986368,
+    "model_work": {
+      "coarse_encoder": {
+        "image_batches_issued": 10,
+        "image_batches_confirmed": 10,
+        "image_frames_issued": 150,
+        "image_frames_confirmed": 150,
+        "text_issued": 1,
+        "text_confirmed": 1
+      },
+      "localizer_calls_confirmed": 2,
+      "window_video_encoding_requests_confirmed": 2,
+      "window_text_encoding_requests_confirmed": 2,
+      "failed_window_attempts_without_confirmed_result": 0,
+      "scope": "Distinct recorded request/forward units; not additive total model forwards"
+    },
+    "activation_started_at": "2026-10-27T17:27:02.517043+00:00",
+    "hard_stop_at": "2026-10-27T17:41:05+00:00",
+    "estimated_execution_ended_at": "2026-10-27T17:27:26.358641+00:00"
+  },
+  "main_closure_proof": {
+    "path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-current-window-20261027-launch/verification.json",
+    "sha256": "28bffe96e9a1b8e180eac717ce209656dc78ae67cd082be2c35537b2a955dcb4",
+    "owned_processes_ended": 26,
+    "owned_processes_alive": 0,
+    "method": "Reused bound main verification; no fresh process queries or enumeration"
+  },
+  "limitations": [
+    "Real model forward execution is supported by frozen source/progress/results and main supervised receipt; this review did not rerun encoders or reproduce neural tensors.",
+    "Installed distribution versions and process liveness are reused from the bound main verifier; declared pin files and executable bytes were independently rechecked. This audit did not import the ML dependencies.",
+    "RSS is a sampled owned-worker-tree peak, not an unsampled whole-machine maximum.",
+    "Generated-media operational completion is not natural-video localization accuracy, usefulness, SOTA or evidence that mean-cosine beats uniform selection.",
+    "Scripted later is not an actual participant response, and moving an interval is not measured improvement.",
+    "The 420 seconds are protocol accounting reserves, not a claim of exact elapsed QA/report time; phase times are diagnostic and not added twice."
+  ],
+  "next_engineering_recommendation": "Build a cached read-only replay/coverage viewer and usability workflow from these frozen artifacts. Separately design a target-free equal-budget natural-video evaluation protocol before new quality execution; retain the frozen mean rule and this consumed activation.",
+  "additional_real_model_calls": 0,
+  "additional_quality_scoring": 0,
+  "files_modified": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/long-video-independent-review-20261027/verification.json"
+  ],
+  "verification_program_seconds": 0.9146473330911249,
+  "artifact_sha256": {
+    "manifest.json": "182c3a3f8fc3395d28b1abee1bd35e32143182297cc72a1f970cacf0ba99ebc8",
+    "activation-consumed.json": "dfb8bd16c5b704190bf507811495bc34dc26b31837063bf53485fb2bfccfcf57",
+    "ending.json": "fb42ba0b2b96cc76ef5cdcbeaa27932b004ca328d8ce6e1d3163a6fdcfc67d7a",
+    "ledger/state.json": "e22d85eba38cf3585a2552fcb20e8d0d7517bd3d651927fb2a1bb62bf5a07b71",
+    "index-plan-lock.json": "8c95c2008a89b9f5e0bf49dc0b5d155ba790228ad5f32926b32759800553aa9a",
+    "index.json": "1a7f56002610e8999361e736d9a70780ea95147751592d5daea0347a689fd583",
+    "plan.json": "7a4c66ec6069995cf08efe339e41e80395b2f8ccad61fad323cd8f9b5bbda642",
+    "stages/coarse/features.json": "34f9f4c0387100e3ae172ec31916694fb15c2718b9383debcc96d37e7dff4f7e",
+    "stages/coarse/result.json": "6f0133a93edc1b3b5232ce9c56cc21d6feb5b406330097fe0d8e8476fd2a17b7",
+    "stages/coarse/frames/manifest.json": "6784fb8c21482de6480f3c39bc68b328fb3fede8c82e06da3612cfe15336661e",
+    "stages/coarse/encoder-progress/tokenization.json": "29cdc126b813b54af01b66005bcd7c97f1bed65ae68a9995559815c30465f3a2",
+    "stages/media/windows/manifest.json": "a246147c6a15600268a9ff09903c74aa06badacb66edd98bea7b1ee762e24ce5",
+    "retrieval-0-prediction-lock.json": "dba3b3e5a6714107bd85a0ac4058e69c4bcb8eec60df760fd6bee010e27e0ad9",
+    "retrieval-1-prediction-lock.json": "a5ab8a073d1bfd2279f1b0c926ad0e197e5a04229030d703c4e59e594c741995",
+    "initial-prediction-lock.json": "d19cb64743d621600ac694545641dd80957676f5ecf84a42feebbe740e5f9899",
+    "final-trace.json": "6c172934a5931816a2e719e585937566aebb9646011b1ad12bd455bfeeee6e75"
+  }
+}

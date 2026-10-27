@@ -1,0 +1,28 @@
+{
+  "status": "ready_to_launch",
+  "manifest_sha256": "77efeb318365a4a9f8efc4090e59220eb2587ed3dc52093206da01a2ac5a3c50",
+  "source_bindings": 31,
+  "input_bindings": 5,
+  "train_sources": 299,
+  "development_sources": 100,
+  "planned_fits": 6,
+  "epochs": 12,
+  "maximum_updates": 21528,
+  "synthetic_e2e_files": {
+    "model-e2e-final.json": "3d75d46b3ee566760eb62a95fcf6e9606aa305c4afa02e8905bfb9e87c97ed70",
+    "metadata-e2e-final.json": "0ac001959ddc6235cd06e584a2dbc9998043d2356ae744264fa47e1e757bd587"
+  },
+  "historical_checks": {
+    "count": 62,
+    "status": "passed"
+  },
+  "caps": {
+    "seconds": 1800,
+    "cpu_threads": 2,
+    "sampled_memory_bytes": 3000000000,
+    "hard_stop_at": "2026-10-20T15:45:00+00:00"
+  },
+  "metadata_preparation_numerical_imports_blocked": true,
+  "independent_confirmation": false,
+  "real_fitting_started": false
+}

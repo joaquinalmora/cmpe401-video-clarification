@@ -1,0 +1,21 @@
+{
+  "status": "independently_reconstructed",
+  "arm_episodes": 16,
+  "selector_forwards": 16,
+  "optimizer_updates": 0,
+  "encoder_localizer_calls": 0,
+  "source_bindings": 16,
+  "input_bindings": 10,
+  "parent_bindings": 14,
+  "identities_checked": 2,
+  "all_owned_ended": true,
+  "manifest_sha256": "47d13b353a5475aa160b0030e2d7535a94465ba9bb0181f455d351832a012e67",
+  "result_sha256": "f7341f0425dbbc5badc3f637e37e2c9e6915934b510e7fee493cf900c977ab8d",
+  "reconstruction_sha256": "30c03d884cbd38eae1dc3dcc2dc5f68d2c63ce90812bd687024cf832ab021350",
+  "elapsed_seconds": 0.7547741250600666,
+  "limitations": [
+    "Checkpoint file bytes verified; in-memory state identity and exact forwards were checked by the diagnostic worker."
+  ],
+  "development_scored": false,
+  "confirmation_scored": false
+}

@@ -1,0 +1,33 @@
+{
+  "status": "real_metadata_plan_frozen",
+  "manifest": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-plan-20261020/manifest.json",
+  "manifest_sha256": "79a518711befe5d2c119b26e075eb422e0ce7959b6b68e392e3a85a558d781f1",
+  "counts": {
+    "train": {
+      "planned": 200,
+      "metadata_eligible": 145
+    },
+    "development": {
+      "planned": 80,
+      "metadata_eligible": 52
+    },
+    "confirmation": {
+      "planned": 120,
+      "metadata_eligible": 91
+    }
+  },
+  "unique_sources": 400,
+  "reviewed_exclusions": 1281,
+  "source_overlap": 0,
+  "source_coverage_review": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/intent-preparation-20261020/source-coverage-review.json",
+  "upstream_TRAIN_provenance": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/reports/intent-preparation-20261020/TRAIN-provenance.json",
+  "new_media": false,
+  "new_inference": false,
+  "new_fit": false,
+  "confirmation_outcomes_read": false,
+  "limits": [
+    "Annotation eligibility is not informative feedback or localization headroom",
+    "Builder itself does not assert independent exclusion review; external review receipt supplies that evidence",
+    "No automatic video fitting activation"
+  ]
+}

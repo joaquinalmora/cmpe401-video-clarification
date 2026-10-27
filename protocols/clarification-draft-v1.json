@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "set_id": "clarification-draft-v1",
+  "created_on": "2026-09-21",
+  "purpose": "Human validation of assistant-drafted query/choice examples; not an interaction-effectiveness evaluation.",
+  "source_partition": "official_train_only",
+  "source_manifest": "reports/cpu-adaptation-v1/manifest.json",
+  "selection": "12 deliberately selected source videos from the adaptation training partition. Choices manually curated using sampled frames, not generated model predictions.",
+  "protocol": "Record first impression before revealing proposed question and intended target. Rejected/unsure examples remain valid outcomes. No answers prefilled.",
+  "cases": [
+    {
+      "id": "C01",
+      "source_qid": 3023,
+      "vid": "uCTIj7P1cSU_210.0_360.0",
+      "source_video_id": "uCTIj7P1cSU",
+      "duration": 150,
+      "request": "Find the shot of their order.",
+      "question": "Do you mean the toasted sandwich or the drink at the table?",
+      "intent": "The searcher wants the close-up of the toasted sandwich on a plate.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 43,
+          "end": 47.5,
+          "description": "The toasted sandwich"
+        },
+        {
+          "id": "B",
+          "start": 24,
+          "end": 31,
+          "description": "The drink at the table"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "source_qid": 61,
+      "vid": "lsFPbgK1v9I_60.0_210.0",
+      "source_video_id": "lsFPbgK1v9I",
+      "duration": 150,
+      "request": "Find the room she shows.",
+      "question": "Do you mean the bedroom or the room with a piano?",
+      "intent": "The searcher wants to see the bedroom with the large bed.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 22,
+          "end": 30,
+          "description": "The bedroom"
+        },
+        {
+          "id": "B",
+          "start": 98,
+          "end": 106,
+          "description": "The room with a piano"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "source_qid": 1684,
+      "vid": "WF5szli1nCY_360.0_510.0",
+      "source_video_id": "WF5szli1nCY",
+      "duration": 150,
+      "request": "Show me the storage.",
+      "question": "Do you mean the clothes drawer or the wire bathroom shelves?",
+      "intent": "The searcher wants to see the open drawer containing clothes.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 118,
+          "end": 126,
+          "description": "The drawer containing clothes"
+        },
+        {
+          "id": "B",
+          "start": 42,
+          "end": 50,
+          "description": "The wire shelves in the bathroom"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "source_qid": 2074,
+      "vid": "iBAzSRPdXWQ_360.0_510.0",
+      "source_video_id": "iBAzSRPdXWQ",
+      "duration": 150,
+      "request": "Find the souvenirs in the shop.",
+      "question": "Do you mean the bags on display or the small items on the white shelves?",
+      "intent": "The searcher wants to see the small items displayed on the white wall shelves.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 99,
+          "end": 107,
+          "description": "The display of bags"
+        },
+        {
+          "id": "B",
+          "start": 6.5,
+          "end": 10,
+          "description": "The small items on white wall shelves"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "source_qid": 3223,
+      "vid": "_XZn6wIojo0_360.0_510.0",
+      "source_video_id": "_XZn6wIojo0",
+      "duration": 150,
+      "request": "Show me the view over the water.",
+      "question": "Do you mean the darker balcony view or the daylight view of the cliffs?",
+      "intent": "The searcher wants the darker view over the water from the balcony.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 99,
+          "end": 107,
+          "description": "The darker view from the balcony"
+        },
+        {
+          "id": "B",
+          "start": 42,
+          "end": 50,
+          "description": "The daylight view of cliffs and water"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "source_qid": 8550,
+      "vid": "M1kwtgh8qQU_510.0_660.0",
+      "source_video_id": "M1kwtgh8qQU",
+      "duration": 150,
+      "request": "Find her preparing the food.",
+      "question": "Do you mean cutting vegetables or mixing ingredients in the glass bowl?",
+      "intent": "The searcher wants the moment when vegetables are being cut on a board.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 62,
+          "end": 68,
+          "description": "Cutting vegetables on a board"
+        },
+        {
+          "id": "B",
+          "start": 80,
+          "end": 88,
+          "description": "Mixing ingredients in a glass bowl"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "source_qid": 7764,
+      "vid": "ZGNgrGWQl_Y_210.0_360.0",
+      "source_video_id": "ZGNgrGWQl_Y",
+      "duration": 150,
+      "request": "Show me the train.",
+      "question": "Do you mean the full-size carriage or the model train in the display case?",
+      "intent": "The searcher wants the small model train in the glass display case.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 23,
+          "end": 31,
+          "description": "The full-size carriage beside tables"
+        },
+        {
+          "id": "B",
+          "start": 118,
+          "end": 126,
+          "description": "The model train in a display case"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "source_qid": 2249,
+      "vid": "mzmRqz7bDYs_60.0_210.0",
+      "source_video_id": "mzmRqz7bDYs",
+      "duration": 150,
+      "request": "Show me the food.",
+      "question": "Do you mean the food in the display case or the plated meal with rice?",
+      "intent": "The searcher wants to see the plated meal with rice.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 44.5,
+          "end": 47.5,
+          "description": "The food in a display case"
+        },
+        {
+          "id": "B",
+          "start": 120,
+          "end": 123.5,
+          "description": "The plated meal with rice"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "source_qid": 9343,
+      "vid": "ETEd0NdgyCg_60.0_210.0",
+      "source_video_id": "ETEd0NdgyCg",
+      "duration": 150,
+      "request": "Show the wave-height forecast map.",
+      "question": "Do you mean the hurricane-path map or the wave-height forecast map?",
+      "intent": "The searcher wants the map labeled wave height forecast.",
+      "draft_category": "clear",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 82,
+          "end": 90,
+          "description": "The hurricane-path map"
+        },
+        {
+          "id": "B",
+          "start": 119,
+          "end": 127,
+          "description": "The wave-height forecast map"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "source_qid": 7536,
+      "vid": "7iZ9OyD_mcU_510.0_660.0",
+      "source_video_id": "7iZ9OyD_mcU",
+      "duration": 150,
+      "request": "Find the child playing beside a pile of toys.",
+      "question": "Do you mean the adult talking or the child beside the toys?",
+      "intent": "The searcher wants the child beside the pile of toys.",
+      "draft_category": "clear",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 38,
+          "end": 46,
+          "description": "An adult talking to the camera"
+        },
+        {
+          "id": "B",
+          "start": 99,
+          "end": 107,
+          "description": "A child beside a pile of toys"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "source_qid": 7462,
+      "vid": "BzXGpFiLUj4_660.0_810.0",
+      "source_video_id": "BzXGpFiLUj4",
+      "duration": 150,
+      "request": "Show all the moments where a YouTube page is on screen.",
+      "question": "Do you mean the page with a grid of videos or the page with a large video player?",
+      "intent": "The searcher wants every matching moment, including both of these YouTube-page views.",
+      "draft_category": "all_matches",
+      "draft_target": "both",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 23,
+          "end": 28.5,
+          "description": "A YouTube page with a grid of videos"
+        },
+        {
+          "id": "B",
+          "start": 43,
+          "end": 49,
+          "description": "A YouTube page with a large video player"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "source_qid": 2186,
+      "vid": "0RT1jbSLquo_60.0_210.0",
+      "source_video_id": "0RT1jbSLquo",
+      "duration": 150,
+      "request": "Find all the aerial views of the beach.",
+      "question": "Do you mean the beach beside the cliffs or the beach beside buildings and trees?",
+      "intent": "The searcher wants every matching aerial beach view, including both shown here.",
+      "draft_category": "all_matches",
+      "draft_target": "both",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 6,
+          "end": 11.5,
+          "description": "The beach beside tall cliffs"
+        },
+        {
+          "id": "B",
+          "start": 44,
+          "end": 48,
+          "description": "The beach beside buildings and trees"
+        }
+      ]
+    }
+  ]
+}

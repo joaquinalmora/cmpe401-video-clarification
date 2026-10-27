@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "synthetic": false,
+  "model_calls": 0,
+  "fitting_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false,
+  "automatic_retry": false,
+  "control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 0.11946337507106364,
+    "peak_tree_rss_bytes": 27656192,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "aa4b7f39364fe312ae0aebd2ffd9e2493e8f5e47d72072e554bb3c19be48c6a4",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 30.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "result_sha256": "be0cdead096d11d25178d02b12f8d7e70a12fe1fcd3069bd283efa8cb79e3e6f",
+  "charged_seconds": 90.11946337507106,
+  "ledger_sha256": "e0e6985fd89ada75e46d05bfaf23059775c93c6f642225a9d8a12842b992bd73"
+}

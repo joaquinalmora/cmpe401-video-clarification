@@ -1,0 +1,14 @@
+{
+  "status": "complete_and_reported",
+  "finished_at": "2026-10-19T17:36:49.794518+00:00",
+  "original_hard_stop_at": "2026-10-19T17:53:20+00:00",
+  "finished_within_original_window": true,
+  "scientific_complete": true,
+  "advancement_pass": false,
+  "independent_astra_audit": "passed",
+  "frozen_source_input_and_numeric_evidence_hashes_unchanged": true,
+  "owned_processes_previously_verified_ended": true,
+  "new_followup_job": false,
+  "report_sha256": "aec1fd8f6def43b3121c67f250d2ee1b2f5480b0383f3fea781d8bc5fc5f7f84",
+  "audit_sha256": "a2b0e1eb0d09f19bced8eff17511d9e0f964c3a1f72faf7c13096c6156b48842"
+}

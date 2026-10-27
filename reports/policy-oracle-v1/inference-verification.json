@@ -1,0 +1,42 @@
+{
+  "qid": 5951,
+  "source_video_id": "C76aTAw2LVM",
+  "command": "decide-policy",
+  "input_fields": [
+    "candidates",
+    "duration",
+    "checkpoint_sha256"
+  ],
+  "reference_intervals_supplied": false,
+  "matches_recorded_decision": true,
+  "probability_tolerance": 1e-12,
+  "decision": {
+    "ask": false,
+    "probability": 0.8352476874274344,
+    "threshold": 1.01,
+    "score_interpretation": "Class-weighted oracle-opportunity score; not calibrated human usefulness.",
+    "question": null,
+    "choices": [
+      {
+        "id": "A",
+        "start": 143.92730712890625,
+        "end": 150
+      },
+      {
+        "id": "B",
+        "start": 110.1515884399414,
+        "end": 121.96369934082031
+      },
+      {
+        "id": "C",
+        "start": 128.29917907714844,
+        "end": 137.04273986816406
+      }
+    ],
+    "direct_result": {
+      "start": 143.92730712890625,
+      "end": 150
+    }
+  },
+  "scope": "Reload/inference compatibility check on an existing development case, not a new evaluation."
+}

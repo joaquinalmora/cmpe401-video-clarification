@@ -1,0 +1,5 @@
+# Closed October 19 experiment
+
+The prepared experiment ran and failed its advancement gate. Its launch/pilot instructions are consumed; no restart or further fit is implied. [Completed results and limits](../reports/reranker-nested-20261019/summary.md).
+
+For current research work, use [the roadmap](roadmap.md) and [course handoff](../../HANDOFF.md). Frozen protocols and original receipts remain unchanged.

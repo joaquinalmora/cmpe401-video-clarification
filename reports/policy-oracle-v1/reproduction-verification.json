@@ -1,0 +1,10 @@
+{
+  "status": "exact_reproduction",
+  "command": "python scripts/reproduce_policy.py",
+  "model_sha256": "c42ce8cab4a42e8216e4d1b489aac5860f726d1dfa38ab53ea484ee806a6ceea",
+  "probability_check": "All recorded train and development queries; absolute tolerance 1e-12",
+  "retuned": false,
+  "video_downloads": false,
+  "original_results_modified": false,
+  "scope": "Verified in recorded local runtime; different numerical runtimes may require inspection of a hash mismatch."
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "epoch": 0,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.75,
+      "recall_at_3_iou_0_5_completed": 0.875,
+      "mean_top1_iou_completed": 0.6994603358127138,
+      "recall_at_1_iou_0_5_all_planned": 0.75,
+      "recall_at_3_iou_0_5_all_planned": 0.875
+    }
+  },
+  {
+    "epoch": 1,
+    "mean_training_loss": 1.4776148044038564,
+    "max_preclip_gradient_norm": 83.60600280761719,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.875,
+      "recall_at_3_iou_0_5_completed": 0.875,
+      "mean_top1_iou_completed": 0.723157021309126,
+      "recall_at_1_iou_0_5_all_planned": 0.875,
+      "recall_at_3_iou_0_5_all_planned": 0.875
+    }
+  },
+  {
+    "epoch": 2,
+    "mean_training_loss": 1.570265026181005,
+    "max_preclip_gradient_norm": 83.92665100097656,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.875,
+      "recall_at_3_iou_0_5_completed": 1.0,
+      "mean_top1_iou_completed": 0.7422279916260722,
+      "recall_at_1_iou_0_5_all_planned": 0.875,
+      "recall_at_3_iou_0_5_all_planned": 1.0
+    }
+  },
+  {
+    "epoch": 3,
+    "mean_training_loss": 1.5305123515427113,
+    "max_preclip_gradient_norm": 149.56903076171875,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 0.875,
+      "recall_at_3_iou_0_5_completed": 1.0,
+      "mean_top1_iou_completed": 0.768189096957652,
+      "recall_at_1_iou_0_5_all_planned": 0.875,
+      "recall_at_3_iou_0_5_all_planned": 1.0
+    }
+  },
+  {
+    "epoch": 4,
+    "mean_training_loss": 1.4405941031873226,
+    "max_preclip_gradient_norm": 73.75421142578125,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 1.0,
+      "recall_at_3_iou_0_5_completed": 1.0,
+      "mean_top1_iou_completed": 0.7824022292109317,
+      "recall_at_1_iou_0_5_all_planned": 1.0,
+      "recall_at_3_iou_0_5_all_planned": 1.0
+    }
+  },
+  {
+    "epoch": 5,
+    "mean_training_loss": 1.5786676302086562,
+    "max_preclip_gradient_norm": 92.61248016357422,
+    "dev": {
+      "planned_queries": 8,
+      "completed_queries": 8,
+      "coverage": 1.0,
+      "recall_at_1_iou_0_5_completed": 1.0,
+      "recall_at_3_iou_0_5_completed": 1.0,
+      "mean_top1_iou_completed": 0.7847836703521259,
+      "recall_at_1_iou_0_5_all_planned": 1.0,
+      "recall_at_3_iou_0_5_all_planned": 1.0
+    }
+  }
+]

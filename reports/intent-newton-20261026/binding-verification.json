@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "counts": {
+    "source_sha256": 32,
+    "input_sha256": 147,
+    "parent_provenance_sha256": 228
+  },
+  "all_frozen_bindings_intact": true,
+  "holdout_labels_not_parsed": true
+}

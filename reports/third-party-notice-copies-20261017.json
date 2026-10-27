@@ -1,0 +1,12 @@
+[
+  {
+    "source": "vendor/moment_detr/LICENSE",
+    "copy": "third_party_notices/Moment-DETR-LICENSE.txt",
+    "sha256": "7e46ea42ece13fd153d63c72bef744b1ec0a378dcf008b075b8a989e640825eb"
+  },
+  {
+    "source": "vendor/moment_detr/data/LICENSE",
+    "copy": "third_party_notices/QVHighlights-annotation-LICENSE.txt",
+    "sha256": "9e502ba75fd0fd30cea5497b438a4bc12f07f02bc932a7a6041fd6a18b8f46a0"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "scope": "Portableweight-freereciperecord; nohumananswers; oldevaluationclosed",
+  "candidate_pilot": {
+    "count": 128,
+    "seed": 417,
+    "network_payload_cap": 2000000000,
+    "per_clip_cap": 45000000,
+    "min_free_disk_bytes": 5000000000,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 418,
+    "min_completion": 0.9,
+    "min_gain": 0.03,
+    "max_iou7_loss": 0.01,
+    "max_incremental_ratio": 0.1
+  },
+  "candidate_replication": {
+    "count": 128,
+    "seed": 420,
+    "network_payload_cap": 2000000000,
+    "per_clip_cap": 45000000,
+    "min_free_disk_bytes": 5000000000,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 421,
+    "min_completion": 0.9,
+    "min_gain": 0.03,
+    "max_iou7_loss": 0.01,
+    "max_incremental_ratio": 0.1
+  },
+  "sampling": "128distinctofficialTRAINsourcegroupsperrun;priorplanned/failed/review/officialvalidationexcluded;replicaexcludespilot128",
+  "model_sha256": "ad5facec03008800536466c7d33f9232c3db2b71a1bd445073957bd6f4d0edbf",
+  "CLIP_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "shared_methods_sha256": {
+    "src/clarify_video/clip_fallback.py": "fbee0681110332a6d87f3528c2ff7805b37aa3c277fc17596a5560a209305801",
+    "src/clarify_video/inference.py": "3cba15d181613772f9eb69f10ad6a89420292eef33c7fd2e43065821037814ed",
+    "src/clarify_video/interaction.py": "00a1a1146aa0e236fd20425e4bde1f01458cae9a5ecf16000e830f7efe6a5740"
+  },
+  "manifest_sha256": {
+    "pilot": "9a316c53ac7668898e001a05b5f7148197a09a5b7d1b536f7f3775a4be8757b9",
+    "replication": "146eaaa7c69088c124b52fc8c2142403999e5e5082cebd0146dc0fbf1bdb71a7"
+  },
+  "selection": "projectlastvalid/EOTcachedtokenwithCLIPtextprojection;fixed-durationfeature-binwindowbank;fractionaloverlapmean;excludeIoU>=.7withA/B;originalCwinsties;A/B/directunchanged",
+  "closed_outcome": "positivepilot,negativefixed-methodreplication;stopvariant;originalcandidatesretained",
+  "metrics": "policy/candidateofferedNMScoverage;localizerrawrankedtop3distinct"
+}

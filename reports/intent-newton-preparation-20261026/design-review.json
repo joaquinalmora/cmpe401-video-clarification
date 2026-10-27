@@ -1,0 +1,32 @@
+{
+  "reviewer": "Astra",
+  "date": "2026-10-26",
+  "decision": "prepare separately bounded numerical-only continuation",
+  "scope": "same 70-source/140-episode fitting problem; no holdout predictions or scoring",
+  "fixed": [
+    "original equal-episode uniform-positive objective",
+    "same compact features, source split and positive sets",
+    "original coefficient box \u00b11000",
+    "unchanged outward Decimal certificate \u22640.001"
+  ],
+  "treatment": [
+    "hash-bound previous fitting endpoints as unique warm starts",
+    "centered exact Hessian divided by full episode count",
+    "spectral floor affects local quadratic model only",
+    "deterministic primal active-set bounded quadratic steps",
+    "Armijo with one projected-gradient fallback per outer iteration"
+  ],
+  "limits": {
+    "outer_iterations": 200,
+    "objective_evaluations": 10000,
+    "optimization_seconds_per_arm": 240,
+    "whole_fit_seconds_per_arm": 360,
+    "total_charged_seconds": 1200,
+    "worker_seconds": 780,
+    "cpu_threads": 2,
+    "sampled_rss_bytes": 3000000000
+  },
+  "geometry": "reuse coefficients and reconstruct original certificate; no refit",
+  "authority": "October26 go-ahead supports fresh finite continuation; never reuse consumed activation",
+  "progression": "report numerical endpoint only; any scoring is a separately reviewed stage"
+}

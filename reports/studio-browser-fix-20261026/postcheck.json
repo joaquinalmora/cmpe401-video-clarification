@@ -1,0 +1,65 @@
+{
+  "status": "passed_reconstructed_trace_and_closure",
+  "original_acceptance_status": "failed_preserved",
+  "browser_checks": {
+    "status": "passed",
+    "checks": [
+      "actual server assets and generated MP4 metadata load in a fresh browser",
+      "Play moment seeks to the shown interval and pauses at its endpoint",
+      "one real API reply recovers, downloads its trace and plays the new interval",
+      "390px and320px workbench layouts fit without horizontal overflow",
+      "query markup stays literal and unresolved filtering has no invented selected interval"
+    ],
+    "synthetic_only": true,
+    "real_model_calls": 0,
+    "transport": "TCP and fresh Chromium browser",
+    "media_playback_verified": true,
+    "participant_storage_access": false
+  },
+  "source_server_trace": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-browser-terminal-check-20261026/task/prepared/sessions/2406a206ce824da79c622edcbe0c8607/trace-002.json",
+  "source_trace_sha256": "7ff729f54ca22d09c09c36fededa7ab1e86d8f4cc73f486489f4e302dabebf24",
+  "download_semantically_equal": true,
+  "numeric_type_changes": 35,
+  "replay": {
+    "status": "verified",
+    "state": {
+      "status": "complete",
+      "query": "A light flashes in the center of the screen.",
+      "duration": 12.0,
+      "backend": "synthetic",
+      "shown": [
+        4.0,
+        6.0
+      ],
+      "selected": {
+        "start": 8.0,
+        "end": 10.0,
+        "score": 0.9
+      },
+      "reply": "later",
+      "region": [
+        6.0,
+        12.0
+      ],
+      "recovery_attempts": 1,
+      "retrieval_calls": 2,
+      "reason": "recovery_selected_compatible"
+    },
+    "events": 3
+  },
+  "closure": {
+    "status": "verified",
+    "mode": "synthetic",
+    "controls": 3,
+    "trace_versions": 5,
+    "owned_processes_ended": 7,
+    "charged_seconds": 300.5086037502624,
+    "sealed_receipts": 4,
+    "cap_seconds": 600,
+    "quality_scoring": false,
+    "participant_storage_access": false
+  },
+  "original_browser_download_unchanged": true,
+  "no_model_calls": true,
+  "correction_scope": "Postcheck reconstruction from immutable server trace; not a new successful browser download"
+}

@@ -1,0 +1,28 @@
+{
+  "reviewer": "Astra",
+  "decision": "stop frozen representation/readout family; close internal24source assessment toretuning",
+  "independently_reconstructed": {
+    "cached_interval_evaluations": 768,
+    "source_bindings": 36,
+    "prediction_input_bindings": 55,
+    "scoring_input_bindings": 2,
+    "bootstrap_resamples_per_precision": 10000
+  },
+  "verified": [
+    "allgates/harms/intervals",
+    "bothprecisions",
+    "model/predictionlock",
+    "lock-before-exposure timestamps",
+    "permanentfamilyclaim",
+    "cleanledgerending"
+  ],
+  "no_model_inference_or_optimization": true,
+  "supported_conclusion": "Adequately certified fitting of this frozen representation did not produce useful internal-holdout performance",
+  "limitations": [
+    "24TRAINsources previously used in aggregatecoverage audits",
+    "140episode fitting argmaxaccuracy unmeasured: do notclaimoverfitting ortraining-holdoutaccuracygap",
+    "upstreamcheckpoint exposure remainspossible",
+    "no actualhumanbenefit orSOTAclaim"
+  ],
+  "next_work": "reports, paper, presentation, export; no further computation needed to close result"
+}

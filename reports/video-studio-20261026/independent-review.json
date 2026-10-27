@@ -1,0 +1,89 @@
+{
+  "status": "operational_evidence_verified",
+  "review_date": "2026-10-26",
+  "scope": "Independent cached provenance, replay, arithmetic and known-process identity review. No model execution, optimization, quality scoring, participant access or research-cohort access.",
+  "run": "outputs/video-studio-operational-main-20261026",
+  "pipeline_receipt_sha256": "358ef6fdf0d668325626080368e9c58b6af810e96081fd4179ed4ad4a7e9d9bf",
+  "bindings": {
+    "current_source_and_asset_hashes_verified": 61,
+    "readiness_receipt_hashes_verified": 8,
+    "sealed_receipts_verified": 2,
+    "distinct_sealed_session_artifacts_verified": 24,
+    "manifest_and_source_freeze": "passed",
+    "immutable_activation_and_session_claim": "passed",
+    "operation_claim_request_config_bindings": "passed",
+    "configured_generated_media_hash": "passed",
+    "ledger_plan_hash_and_arithmetic": "passed",
+    "historical_cohorts_opened": false
+  },
+  "cached_feature_checks": {
+    "cold_cache_entries": 2,
+    "feature_and_manifest_hashes": "passed",
+    "canonical_recipe_keys": "passed",
+    "float32_dtype_dimensions_and_all_values_finite": "passed",
+    "initial_video_shape": [6, 512],
+    "initial_text_shape": [12, 512],
+    "recovery_video_shape": [4, 512],
+    "recovery_text_shape": [12, 512]
+  },
+  "session_reconstruction": {
+    "media_duration_seconds": 12,
+    "query": "A light flashes in the center of the screen.",
+    "strategy": "always_search",
+    "scripted_reply": "overlap",
+    "initial_region": [0, 12],
+    "shown": [8.216782569885254, 10.569149017333984],
+    "independently_reconstructed_two_second_crop_support": [4, 12],
+    "recorded_measured_crop_duration_seconds": 8,
+    "crop_file_hash_and_ffmpeg_start_duration_arguments": "passed",
+    "selected": {
+      "start": 8.659095287322998,
+      "end": 10.56238317489624,
+      "score": 0.9939994812011719
+    },
+    "selection_reconstructed_from_compatible_original_and_recovery_candidates": true,
+    "hash_chain_events_verified": 3,
+    "downloaded_trace_matches_sealed_final_trace_and_replay": true,
+    "recovery_attempts": 1,
+    "retrieval_calls": 2,
+    "mapping_limit": "Frozen source applies one ROI offset and clips endpoints to support; cached commands, ROI and global endpoints are consistent. Raw head tensors are not retained, so independent tensor-to-global remapping is not claimed."
+  },
+  "resources": {
+    "complete_clean_unforced_controls": 2,
+    "initial_worker_wall_seconds": 7.0765733330044895,
+    "recovery_worker_wall_seconds": 5.759161790832877,
+    "combined_worker_wall_seconds": 12.835735123837367,
+    "charged_seconds": 312.83573512383737,
+    "cap_seconds": 600,
+    "sampled_peak_owned_tree_rss_bytes": 1307754496,
+    "torch_intra_threads_reported": 2,
+    "torch_inter_threads_reported": 2,
+    "thread_configuration_precedes_model_construction_in_frozen_source": true,
+    "decoder_crop_filter_thread_arguments": 1,
+    "localizer_forward_calls": 2,
+    "video_encoding_requests": 2,
+    "text_encoding_requests": 2,
+    "known_pid_creation_time_identities_checked": 9,
+    "identity_count_note": "Eight recorded worker/controller identities plus the studio-server owner.",
+    "same_creation_time_live_identities": 0,
+    "broad_process_inventory_used": false,
+    "independent_cached_verification_seconds": 0.27758908295072615
+  },
+  "readiness_evidence": {
+    "required_regressions_recorded": 62,
+    "grouped_process_checks_recorded": 33,
+    "receipts_hash_verified_not_tests_rerun": true,
+    "browser_tcp_acceptance_verified": false
+  },
+  "interpretation": "A generated-media, real-model operational path completed: initial retrieval, one scripted answer, bounded physical crop retrieval, compatible selection and deterministic replay. This is a working systems milestone, not an accuracy or user-benefit result.",
+  "limitations": [
+    "One procedurally generated clip, one fixed query and one scripted reply; no natural-video generalization or human feedback evidence.",
+    "Always-search was chosen prospectively to exercise recovery. This run does not validate automatic recovery routing or a cost-aware asking policy.",
+    "Model scores are not calibrated probabilities and the changed timestamp is not evidence of improved quality.",
+    "Both cache paths were cold and each worker initialized models separately; these times are not warm-session latency or a broad benchmark.",
+    "The physical crop runtime is distinct from historical cached-feature crop controls.",
+    "Real TCP/browser playback, layout and interaction acceptance remain unverified; socketpair protocol checks do not substitute for them.",
+    "This milestone alone does not satisfy the full portfolio acceptance bar or establish algorithmic novelty."
+  ],
+  "recommendation": "Close and report this verified operational stage. Preserve the frozen source and consumed activation. The next concrete acceptance task is the prepared isolated-browser/TCP workflow, followed by separately scoped representative demonstration and fair quality/cost evidence; no new fit or repeated smoke is justified by these receipts alone."
+}

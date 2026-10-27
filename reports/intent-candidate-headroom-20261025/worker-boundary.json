@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "case": "actual worker refuses unselected binding before opening it",
+  "returncode": 1,
+  "model_calls": 0,
+  "development_scored": false,
+  "confirmation_scored": false
+}

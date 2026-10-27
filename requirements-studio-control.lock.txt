@@ -1,0 +1,3 @@
+# Optional standalone studio controller; model workers retain requirements.lock.txt.
+# Installed controller version verified locally; fresh installation is not yet verified.
+psutil==7.2.2

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "Closed synthetic run exports a self-contained labelled view without mutating frozen evidence",
+    "Embedded original media and trace preserve exact bytes; extracted trace and copied feature/decision bundle replay",
+    "Incomplete runs and existing output directories refuse publication/replacement"
+  ],
+  "browser_verified": false,
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "source_sha256": {
+    "scripts/export_long_video_view.py": "8f24357b5daa04eabfa54db97ef1aac398c728560ac730f33a308d72fbbcc98c",
+    "tests/e2e_long_video_view_export.py": "07d49a91402a0b50a0e9d00175d82841fef2581dae4201e2b9b166341ff22506",
+    "web/long-video/app.mjs": "86b2248a6aacd7b93fbb20f6700381190b49270103df014d3ad6edb6dc8831c6",
+    "web/long-video/index.html": "1591820dd5b9ec9c23c58bf716630d712bffc91aa7e83ef7521db29eaa102b89",
+    "web/long-video/style.css": "43496d11969a966abad154a165ff13e5a15f938d923ec075438a916e1ad0559a"
+  }
+}

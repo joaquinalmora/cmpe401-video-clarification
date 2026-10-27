@@ -1,0 +1,34 @@
+{
+  "scope": "studio-routing-portable-replay-v1",
+  "files": {
+    "README.txt": "1238c61baa2791027177298744d570d481ead4ce3865446c84a1f9436baab1d2",
+    "records.json": "7b5136e0f8245d48e4d558d90f25b6c308abeb8c9094af9186e526f0948815d1",
+    "replay.py": "070364af84744b2f3edcaf55aed80336e500da38046d1787f33bf88cdd124e99",
+    "replay_engine/__init__.py": "af995c7441f0c7ef827646dadf8157a282ff2ec5328f974c1708b50aab904f69",
+    "replay_engine/feedback_protocol.py": "8a50f5b17da3e8469c468b1d38b3c5d99babcf66adab07c3d6c572765b4f2217",
+    "replay_engine/metrics.py": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1",
+    "replay_engine/studio_routing.py": "f4413ad280ad8a0afdeedbff15b4d3dc544d45723ecf7c8f181ac5fff9092d58",
+    "replay_engine/studio_session.py": "7f1c3df721c32d3108b4ff154cbc2a84beec9adb2b73b40a810ac8063fa25587"
+  },
+  "engine_source_sha256": {
+    "studio_session.py": "7f1c3df721c32d3108b4ff154cbc2a84beec9adb2b73b40a810ac8063fa25587",
+    "studio_routing.py": "f4413ad280ad8a0afdeedbff15b4d3dc544d45723ecf7c8f181ac5fff9092d58",
+    "feedback_protocol.py": "8a50f5b17da3e8469c468b1d38b3c5d99babcf66adab07c3d6c572765b4f2217",
+    "metrics.py": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1"
+  },
+  "input_sha256": {
+    "manifest.json": "f9f3c4658f7052a83217299185a833ce81cc287b10baf26bf62561ddd987d422",
+    "ending.json": "da4765a3ac0a3e925897b978d8d265c197cb709aefff6b20d32291a2691cd996",
+    "scoring/records.json": "1e8097dc5faea343f312f968a00bdb2ad2d5cf303d9b9af4167c5eaa97250bc3",
+    "inputs/identities.json": "f0b4fb8dd993fc52c60f693d3b15fa50cef896be532ef3723b4facbd73634a61",
+    "inputs/source-index.json": "3f6877b032e804dc577116a82e52e5709e4a2adc8f03dc2a51eab7939fc8099f",
+    "ledger/state.json": "7434a721161710aeaaafb8019e4086bcffa7781add49d4a139981e0bc35975fe"
+  },
+  "exporter_sha256": "8c5df1751dfad0d36822b1e68cf25d1fd3f92c21d08da88872c6a7b1c817519f",
+  "simulated_replies": true,
+  "synthetic_fixture": false,
+  "reused_train": true,
+  "annotation_targets_included": false,
+  "quality_numbers_included": false,
+  "encoder_reproduction": false
+}

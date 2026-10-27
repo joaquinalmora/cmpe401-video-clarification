@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "detached acceptance descendants close after timeout",
+    "detached acceptance descendants close after failure"
+  ],
+  "synthetic_only": true,
+  "real_browser_launches": 0,
+  "real_model_calls": 0
+}

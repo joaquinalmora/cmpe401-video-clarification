@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clarify-video"
+version = "0.1.0"
+description = "CMPE 401: temporal video localization and clarification experiments"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch==2.14.0", "torchvision==0.29.0", "numpy==2.5.3", "scipy==1.18.1", "requests==2.34.2", "ffmpeg-python==0.2.0", "ftfy==6.3.1", "regex==2026.9.10", "tqdm==4.70.1", "pillow==12.3.0", "pandas==3.0.6"]
+
+[project.scripts]
+clarify-video = "clarify_video.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

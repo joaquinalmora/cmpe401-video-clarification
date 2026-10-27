@@ -1,0 +1,13 @@
+Loading CLIP models
+/Users/joaquinalmora/Desktop/ubc/cmpe_401/video-clarification/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+evaluation: 10/100; failures=0; cumulative payload=1826.3 MB
+evaluation: 20/100; failures=0; cumulative payload=1954.9 MB
+evaluation: 30/100; failures=0; cumulative payload=2054.7 MB
+evaluation: 40/100; failures=0; cumulative payload=2154.4 MB
+evaluation: 50/100; failures=0; cumulative payload=2262.4 MB
+evaluation: 60/100; failures=0; cumulative payload=2372.0 MB
+evaluation: 70/100; failures=0; cumulative payload=2474.7 MB
+evaluation: 80/100; failures=0; cumulative payload=2576.7 MB
+evaluation: 90/100; failures=0; cumulative payload=2679.0 MB
+evaluation: 100/100; failures=0; cumulative payload=2792.1 MB

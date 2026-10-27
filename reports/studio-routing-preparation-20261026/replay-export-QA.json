@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "check_count": 4,
+  "checks": [
+    "all560recorded policy traces replay in genuine empty stdlib environment from isolated extracted bundle",
+    "wrong identity rejected independently of payload-byte seal",
+    "legal per-intent trace rewrites cannot change the once-per-source shared initial prediction",
+    "changed records/incomplete family/overwrite/Confidential refuse without export"
+  ],
+  "synthetic_only": true,
+  "inference_calls": 0,
+  "source_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/export_studio_routing_replay.py": "8c5df1751dfad0d36822b1e68cf25d1fd3f92c21d08da88872c6a7b1c817519f",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/studio_routing_replay_driver.py": "070364af84744b2f3edcaf55aed80336e500da38046d1787f33bf88cdd124e99",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_routing_replay.py": "f47014a8c299fb6673d8997ebbab334bac661a06402aab5b9ba036a50b34b564"
+  }
+}

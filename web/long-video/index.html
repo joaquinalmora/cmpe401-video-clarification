@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Inspect a recorded coarse-to-fine video search: source playback, processed windows, scripted refinement and exact replay evidence.">
+  <title>Moment | Recorded long-video search</title>
+  <style>__VIEW_CSS__</style>
+</head>
+<body data-state="loading">
+  <a class="skip-link" href="#video">Skip to video</a>
+  <header class="topbar container">
+    <div class="wordmark"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><path d="M8 3H3v5M18 3h5v5M23 18v5h-5M8 23H3v-5"/><path d="m10 8 8 5-8 5Z"/></svg>Moment</div>
+    <span class="mode-label">Recorded generated video</span>
+  </header>
+  <main class="container">
+    <div class="page-heading"><div><h1>A five-minute search, replayed</h1><p>Inspect the saved windows, refinement and execution evidence.</p></div><a class="button" id="download-trace" hidden download="long-video-replay.json">Download replay</a></div>
+    <p class="load-status" id="load-status" role="status">Opening the embedded run record…</p>
+    <p class="error-note" id="error-note" role="alert" hidden></p>
+    <noscript><p class="notice">This page contains a recorded generated-video run and a scripted reply. Enable JavaScript to inspect its evidence mode, embedded data and source playback. Quality is unmeasured.</p></noscript>
+    <div class="workbench" id="workbench" hidden>
+      <section class="media-panel" aria-labelledby="source-heading">
+        <div class="section-heading"><h2 id="source-heading">Source playback</h2><span class="muted numeric" id="source-duration"></span></div>
+        <div class="player-wrap"><video id="video" controls playsinline preload="metadata" aria-label="Recorded generated source video"></video></div>
+        <div class="source-caption"><span id="source-title"></span><span id="playback-status" role="status">Choose an interval to play.</span></div>
+        <div class="playback-actions">
+          <button class="button" id="play-shown" type="button" disabled><span>Play shown</span><span class="numeric" id="shown-range"></span></button>
+          <button class="button primary" id="play-selected" type="button" disabled><span>Play revised</span><span class="numeric" id="selected-range"></span></button>
+        </div>
+        <figure class="timeline" aria-labelledby="timeline-caption">
+          <figcaption id="timeline-caption">Detailed search coverage</figcaption>
+          <div class="timeline-row"><span>Localized</span><div class="track coverage-track" id="coverage-track"></div></div>
+          <div class="timeline-row"><span>Shown</span><div class="track" id="shown-track"></div></div>
+          <div class="timeline-row"><span>Revised</span><div class="track" id="selected-track"></div></div>
+          <div class="timeline-scale"><span>0:00</span><span id="timeline-mid"></span><span id="timeline-end"></span></div>
+          <p id="coverage-caption" class="muted"></p>
+          <p class="muted">The coarse scan covers the full source. Unfilled regions were not localized. Processing a window does not establish event absence or a correct match.</p>
+        </figure>
+      </section>
+      <aside class="record-panel" aria-labelledby="record-heading">
+        <h2 id="record-heading">Recorded search</h2>
+        <blockquote id="query"></blockquote>
+        <ol class="search-history">
+          <li><h3>Coarse scan</h3><p id="scan-description"></p></li>
+          <li><h3>Localize selected windows</h3><p id="localize-description"></p></li>
+          <li><h3>Scripted reply</h3><p class="reply" id="reply"></p><p id="reply-description"></p></li>
+        </ol>
+        <div class="evidence-note"><h3 id="inference-label">Inference evidence</h3><p id="inference-description">This replay uses a generated source and a scripted reply. No new inference runs here.</p><h3>Quality unmeasured</h3><p>This operational check does not measure localization accuracy, human benefit or performance on natural video.</p></div>
+      </aside>
+    </div>
+    <section class="evidence-section" id="window-section" aria-labelledby="windows-heading" hidden>
+      <div class="section-heading"><h2 id="windows-heading">Window selection and provenance</h2><span class="muted">Global source times</span></div>
+      <p class="section-note">Selection uses mean coarse cosine similarity, with chronological tie breaking. These scores are not calibrated probabilities.</p>
+      <table class="data-table window-table"><thead><tr><th scope="col">Window</th><th scope="col">Interval</th><th scope="col">Mean cosine</th><th scope="col">Request</th><th scope="col">Worker time</th></tr></thead><tbody id="window-rows"></tbody></table>
+      <details id="candidates"><summary id="candidates-summary">Inspect all recorded candidates</summary><p class="section-note">Candidate ranks are zero-based within each window. Localizer scores are separate from coarse cosine similarity.</p><table class="data-table candidate-table"><thead><tr><th scope="col">Candidate</th><th scope="col">Global interval</th><th scope="col">Origin / rank / localizer score</th></tr></thead><tbody id="candidate-rows"></tbody></table></details>
+    </section>
+    <section class="evidence-section" id="cost-section" aria-labelledby="cost-heading" hidden>
+      <h2 id="cost-heading">Execution and resource accounting</h2>
+      <dl class="cost-summary" id="cost-summary"></dl>
+      <details><summary>Inspect work counters and budget</summary><dl class="counter-list" id="counter-list"></dl><p class="section-note">Charged time includes fixed QA and reporting reserves. Sampled peak RSS is a worker-process measurement. Coarse forwards, localizer calls and encoding requests are distinct units; they are not a total model-forward count.</p></details>
+    </section>
+    <footer><p>Read-only replay. Source video and run evidence are embedded in this file.</p><p>Playback and inspection stay in this page.</p></footer>
+  </main>
+  <script id="run-data" type="application/json">__RUN_DATA__</script>
+  <script type="module">__VIEW_JS__</script>
+</body>
+</html>

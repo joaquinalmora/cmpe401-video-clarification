@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "set_id": "clarification-retry-v2",
+  "created_on": "2026-09-21",
+  "purpose": "Explained practice followed by a targeted repeat review; not training labels or independent effectiveness evaluation.",
+  "source_partition": "official_train_only",
+  "source_manifest": "reports/cpu-adaptation-v1/manifest.json",
+  "selection": "Two practice and six review examples from eight distinct adaptation-training sources. Reuses previously exposed clips; no new held-out data.",
+  "protocol": "Practice first with feedback after saving. Search goal visible before first impression; target and question revealed only after first save. Practice excluded from review counts and records. Preserve v1 unchanged.",
+  "cases": [
+    {
+      "id": "P01",
+      "source_qid": 7764,
+      "vid": "ZGNgrGWQl_Y_210.0_360.0",
+      "source_video_id": "ZGNgrGWQl_Y",
+      "duration": 150,
+      "request": "Show me the train.",
+      "question": "Do you mean the full-size carriage or the model train in the display case?",
+      "intent": "The searcher wants the small model train in the glass display case.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 23,
+          "end": 31,
+          "description": "The full-size carriage beside tables"
+        },
+        {
+          "id": "B",
+          "start": 118,
+          "end": 126,
+          "description": "The model train in a display case"
+        }
+      ],
+      "role": "practice",
+      "search_goal": "one",
+      "previous_case_id": "C07",
+      "practice_explanation": "Both clips can fit \u201cthe train.\u201d Because this searcher wants one particular moment, asking full-size or model can distinguish two possibilities. After the target says model train, only B should fit if the clips support that description. A visible distinction and a useful question are separate judgments. If the request instead asked for ALL train scenes, returning both could be appropriate."
+    },
+    {
+      "id": "P02",
+      "source_qid": 9343,
+      "vid": "ETEd0NdgyCg_60.0_210.0",
+      "source_video_id": "ETEd0NdgyCg",
+      "duration": 150,
+      "request": "Show the wave-height forecast map.",
+      "question": "Do you mean the hurricane-path map or the wave-height forecast map?",
+      "intent": "The searcher wants the map labeled wave height forecast.",
+      "draft_category": "clear",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 82,
+          "end": 90,
+          "description": "The hurricane-path map"
+        },
+        {
+          "id": "B",
+          "start": 119,
+          "end": 127,
+          "description": "The wave-height forecast map"
+        }
+      ],
+      "role": "practice",
+      "search_goal": "one",
+      "previous_case_id": "C09",
+      "practice_explanation": "The original request already specifies the wave-height map. If B shows that map, return B directly. The hurricane-path versus wave-height distinction can be visible, yet asking which one adds no useful information. The revealed target still points to B. Do not assume every example needs a question."
+    },
+    {
+      "id": "R01",
+      "source_qid": 8550,
+      "vid": "M1kwtgh8qQU_510.0_660.0",
+      "source_video_id": "M1kwtgh8qQU",
+      "duration": 150,
+      "request": "Find the food-preparation moment I am thinking of.",
+      "question": "Do you mean cutting vegetables or mixing ingredients in the glass bowl?",
+      "intent": "The searcher wants the cutting step on the board, before the ingredients are mixed in the bowl.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 62,
+          "end": 68,
+          "description": "Cutting vegetables on a board"
+        },
+        {
+          "id": "B",
+          "start": 85,
+          "end": 88,
+          "description": "Mixing ingredients in a glass bowl"
+        }
+      ],
+      "role": "review",
+      "search_goal": "one",
+      "previous_case_id": "C06"
+    },
+    {
+      "id": "R02",
+      "source_qid": 2186,
+      "vid": "0RT1jbSLquo_60.0_210.0",
+      "source_video_id": "0RT1jbSLquo",
+      "duration": 150,
+      "request": "Find all the aerial views of the beach.",
+      "question": "Do you mean the beach beside the cliffs or the beach beside buildings and trees?",
+      "intent": "The searcher wants every matching aerial beach view, including both shown here.",
+      "draft_category": "all_matches",
+      "draft_target": "both",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 6,
+          "end": 11.5,
+          "description": "The beach beside tall cliffs"
+        },
+        {
+          "id": "B",
+          "start": 44,
+          "end": 48,
+          "description": "The beach beside buildings and trees"
+        }
+      ],
+      "role": "review",
+      "search_goal": "all",
+      "previous_case_id": "C12"
+    },
+    {
+      "id": "R03",
+      "source_qid": 2074,
+      "vid": "iBAzSRPdXWQ_360.0_510.0",
+      "source_video_id": "iBAzSRPdXWQ",
+      "duration": 150,
+      "request": "Find the shop display I am thinking of.",
+      "question": "Do you mean the hanging woven bags or the small items on the white wall shelves?",
+      "intent": "The searcher wants to see the small items displayed on the white wall shelves.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 99,
+          "end": 107,
+          "description": "The hanging woven bags"
+        },
+        {
+          "id": "B",
+          "start": 7,
+          "end": 9.5,
+          "description": "The small items on white wall shelves"
+        }
+      ],
+      "role": "review",
+      "search_goal": "one",
+      "previous_case_id": "C04",
+      "revision_reason": "Prior reviewer rejected grounding. Reworded around visible display types and tightened shelf preview; still unverified."
+    },
+    {
+      "id": "R04",
+      "source_qid": 2249,
+      "vid": "mzmRqz7bDYs_60.0_210.0",
+      "source_video_id": "mzmRqz7bDYs",
+      "duration": 150,
+      "request": "Find the shot of food I am thinking of.",
+      "question": "Do you mean the food in the display case or the plated meal with rice?",
+      "intent": "The searcher wants to see the plated meal with rice.",
+      "draft_category": "ambiguous",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 45,
+          "end": 47,
+          "description": "The food in a display case"
+        },
+        {
+          "id": "B",
+          "start": 121,
+          "end": 123,
+          "description": "The plated meal with rice"
+        }
+      ],
+      "role": "review",
+      "search_goal": "one",
+      "previous_case_id": "C08"
+    },
+    {
+      "id": "R05",
+      "source_qid": 7536,
+      "vid": "7iZ9OyD_mcU_510.0_660.0",
+      "source_video_id": "7iZ9OyD_mcU",
+      "duration": 150,
+      "request": "Find the child playing beside a pile of toys.",
+      "question": "Do you mean the adult talking or the child beside the toys?",
+      "intent": "The searcher wants the child beside the pile of toys.",
+      "draft_category": "clear",
+      "draft_target": "B",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 38,
+          "end": 46,
+          "description": "An adult talking to the camera"
+        },
+        {
+          "id": "B",
+          "start": 99,
+          "end": 107,
+          "description": "A child beside a pile of toys"
+        }
+      ],
+      "role": "review",
+      "search_goal": "one",
+      "previous_case_id": "C10"
+    },
+    {
+      "id": "R06",
+      "source_qid": 3223,
+      "vid": "_XZn6wIojo0_360.0_510.0",
+      "source_video_id": "_XZn6wIojo0",
+      "duration": 150,
+      "request": "Find the view over the water I am thinking of.",
+      "question": "Do you mean the darker balcony view or the daylight view of the cliffs?",
+      "intent": "The searcher wants the darker view over the water from the balcony.",
+      "draft_category": "ambiguous",
+      "draft_target": "A",
+      "label_source": "assistant_draft",
+      "human_verified": false,
+      "choices": [
+        {
+          "id": "A",
+          "start": 99,
+          "end": 107,
+          "description": "The darker view from the balcony"
+        },
+        {
+          "id": "B",
+          "start": 42,
+          "end": 50,
+          "description": "The daylight view of cliffs and water"
+        }
+      ],
+      "role": "review",
+      "search_goal": "one",
+      "previous_case_id": "C05"
+    }
+  ]
+}

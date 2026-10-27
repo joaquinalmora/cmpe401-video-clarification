@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "timeout stops and reaps its recorded helper/descendant identities",
+    "failure stops and reaps its recorded helper/descendant identities"
+  ],
+  "browser_launched": false,
+  "new_model_calls": 0
+}

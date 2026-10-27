@@ -1,0 +1,25 @@
+{
+  "status": "complete_audited_no_followup_running",
+  "created_at": "2026-10-20T04:58:47.625306+00:00",
+  "manifest_sha256": "77efeb318365a4a9f8efc4090e59220eb2587ed3dc52093206da01a2ac5a3c50",
+  "all_31_source_5_input_bindings_unchanged": true,
+  "receipts": {
+    "reports/feedback-study-20261019/interpretation.md": "d1cf3b80311afdb603d2b546bfa56501a0f8fa458c0c4bba321cf8b67690d218",
+    "reports/feedback-study-20261019/independent-review.json": "9ebe09800d3aba8165179e0d8743cae57044be898c675372222146faa9263e2f",
+    "reports/feedback-study-20261019/prelaunch-verification.json": "fc53fe3c4c133050e0e8b4d0a1e81708f3f62cc1c66b91335553ab6bf0450a9f",
+    "reports/feedback-study-20261019/summary.md": "13df0c457b70920283f00ec271d751de9665a24b362b36ead8cbc5b9596d5a60",
+    "reports/feedback-study-20261019/prelaunch-research-review.json": "0fc3a16cac14e205f1f77946c0032b973bf9446b896d0bc3690779fe74f8b8d8",
+    "reports/feedback-study-20261019/feedback-information-audit.json": "359888cf40495468dafb60019735b17f4e3db622e7c1f1fac5bd4a9529f66809",
+    "reports/feedback-study-20261019/metadata-e2e-final.json": "0ac001959ddc6235cd06e584a2dbc9998043d2356ae744264fa47e1e757bd587",
+    "reports/feedback-study-20261019/model-e2e.json": "3d75d46b3ee566760eb62a95fcf6e9606aa305c4afa02e8905bfb9e87c97ed70",
+    "reports/feedback-study-20261019/model-e2e-final.json": "3d75d46b3ee566760eb62a95fcf6e9606aa305c4afa02e8905bfb9e87c97ed70",
+    "reports/feedback-study-20261019/verification.json": "359d07ee4b98b385bce62ed50349af618edb0133b98428dc2c145c3199c3fb60",
+    "reports/feedback-study-20261019/metadata-e2e.json": "0ac001959ddc6235cd06e584a2dbc9998043d2356ae744264fa47e1e757bd587"
+  },
+  "owned_identities_ended": true,
+  "additional_training_scheduled": false,
+  "next_study_started": false,
+  "user_action_required": false,
+  "latest_protocol_limit": "92%attainable ceiling vs93.333%gate; gate unchanged; feedback90%also below raw ordinary90.333%",
+  "preservation": "Historic numeric receipts/models/final closures/weather and human materials unchanged"
+}

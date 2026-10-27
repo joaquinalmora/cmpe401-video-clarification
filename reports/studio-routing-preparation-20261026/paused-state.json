@@ -1,0 +1,17 @@
+{
+  "status": "paused_by_user",
+  "production_canonicalization_started": false,
+  "production_routing_benchmark_started": false,
+  "canonicalizer_implemented": false,
+  "background_work": false,
+  "files": {
+    "scripts/run_studio_routing_benchmark.py": "1e987049192da59062049b84fb2c24d17b9a5d78e0f1aafa88246663d6eb963a",
+    "tests/e2e_studio_routing_batch.py": "bc46610e8830f23bca41e384093a856d6dd3f30eedddc8f529f377363524df2d",
+    "tests/e2e_studio_media.py": "1fe486d4a00efc5cd01b38dfefe1d4876baf42aee38f0637a7929f1fc9c550c4",
+    "src/clarify_video/studio_fit_media.py": "58107b4b2c8fb277c52a4c94a9c7b72a8da58a9025eba6efb6cedf002f76b15f",
+    "src/clarify_video/studio_routing.py": "f4413ad280ad8a0afdeedbff15b4d3dc544d45723ecf7c8f181ac5fff9092d58",
+    "docs/paper/bounded-feedback-recovery-20261026.tex": "64b7772ea2799183e23e478d36554703848682c1447b7c06a00b96659b068d76"
+  },
+  "prior_batch_green_source_sha256": "8807cfe65bf65edfb395079c3878194914e70b22ad74149b4c0384778e3288b4",
+  "current_full_source_acceptance": false
+}

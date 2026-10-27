@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "check_count": 5,
+  "checks": [
+    "known matched-channel and temporal-overlap values",
+    "wrong reply assumptions and wrong priors can reverse usefulness",
+    "compatible and conflicting uncovered targets remain distinct",
+    "synthetic truth stays separate from exact target-free method inputs",
+    "repeatable JSON/CSV artifacts and overwrite refusal"
+  ],
+  "synthetic_only": true,
+  "real_data_access": false,
+  "real_model_calls": 0,
+  "empirical_performance_claim": false,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/intent-optional-reproduction-20261026/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/simulate_question_value.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-simulator-final-stdlib-QA-20261026/simulation"
+  ]
+}

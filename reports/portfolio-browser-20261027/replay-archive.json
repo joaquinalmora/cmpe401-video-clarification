@@ -1,0 +1,66 @@
+{
+  "status": "verified",
+  "files": 14,
+  "archive_sha256": "d73db8065bc18be595a647153f71c756150f15761bc7ffbea7f9bb07bd13ee6a",
+  "archive_bytes": 64517,
+  "html_identical_to_browser_test": true,
+  "contents": {
+    "README.txt": {
+      "bytes": 1389,
+      "sha256": "067900c67cf9161457c38e553ee8bcb73ad40cdc2279fe1b7e3d0a88d85f1cd0"
+    },
+    "browser-acceptance.json": {
+      "bytes": 3532,
+      "sha256": "3bad97d21c033efaec5df0779e93d3ef831fcaf1236da5e4c4ec86fbd49092aa"
+    },
+    "index.html": {
+      "bytes": 72689,
+      "sha256": "30951ebc32d0d5d1b6e72412951fe79d4ae4c5982642eb80446e542e366e66b9"
+    },
+    "replay/README.txt": {
+      "bytes": 400,
+      "sha256": "ff50f82fffaf6dd705044b8da43036be697e27677b7c14445227f9a6707f6348"
+    },
+    "replay/features.json": {
+      "bytes": 2103059,
+      "sha256": "34f9f4c0387100e3ae172ec31916694fb15c2718b9383debcc96d37e7dff4f7e"
+    },
+    "replay/index.json": {
+      "bytes": 4769,
+      "sha256": "1a7f56002610e8999361e736d9a70780ea95147751592d5daea0347a689fd583"
+    },
+    "replay/manifest.json": {
+      "bytes": 1230,
+      "sha256": "7bbd9ee2e30a3a0a206915f6041f728af5c617296323213fd182a67848660995"
+    },
+    "replay/replay.py": {
+      "bytes": 3063,
+      "sha256": "290c1fde2a8490c0aa2a669455271593d054be3846be0373f0e438f346e3459f"
+    },
+    "replay/replay_engine/__init__.py": {
+      "bytes": 74,
+      "sha256": "a07a4e941901ccdc692d5d247bd0ae4287cc594e1e9465be808e38c22dce89cd"
+    },
+    "replay/replay_engine/feedback_protocol.py": {
+      "bytes": 2562,
+      "sha256": "8a50f5b17da3e8469c468b1d38b3c5d99babcf66adab07c3d6c572765b4f2217"
+    },
+    "replay/replay_engine/long_video.py": {
+      "bytes": 12170,
+      "sha256": "fb4202c17731652a0bb7434011e80fa4cd892248fdc1528918b959257f6b6769"
+    },
+    "replay/replay_engine/long_video_index.py": {
+      "bytes": 3649,
+      "sha256": "ee5709a0e24eafcf1389d4323eafc422c8953ba950e998877bcb73f6f2bb3245"
+    },
+    "replay/replay_engine/metrics.py": {
+      "bytes": 2110,
+      "sha256": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1"
+    },
+    "replay/trace.json": {
+      "bytes": 12744,
+      "sha256": "6c172934a5931816a2e719e585937566aebb9646011b1ad12bd455bfeeee6e75"
+    }
+  },
+  "new_model_calls": 0
+}

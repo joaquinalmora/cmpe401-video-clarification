@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "review_date": "2026-10-26",
+  "scope": "Independent cached standard-library arithmetic and read-only source/report review; no planner imports, model execution, fitting, new operating-point selection or parent outcome access.",
+  "run": "outputs/question-value-train-audit-main-20261026",
+  "ending_sha256": "4433e4561de32104c9621c9e85dd8bb2f5508fdb606e33b921d7a5e18124c237",
+  "bindings": {
+    "new_question_source_files": 5,
+    "normalized_input_files": 3,
+    "phase_artifacts": 14,
+    "additional_verified": ["manifest/source-freeze", "plans", "planner result", "plan lock", "scoring result", "episode CSV", "aggregate CSV", "ledger state"],
+    "parent_provenance_files_independently_opened": false
+  },
+  "arithmetic": {
+    "source_indices_for_mathematical_spot_checks": [0, 1, 17, 35, 52, 69],
+    "locked_plans_checked": 162,
+    "locked_reply_posteriors_and_actions_checked": 648,
+    "episode_policy_rows_mathematically_checked": 11664,
+    "episode_policy_rows_aggregated": 136080,
+    "aggregate_rows_reconstructed": 972,
+    "pair_mean_and_any_negative_intent_source_counts_verified": true,
+    "four_main_arithmetic_and_binding_commands_elapsed_seconds": 1.2566515007056296,
+    "comparison_tolerance": 1e-11
+  },
+  "cohort": {
+    "sources": 70,
+    "episodes": 140,
+    "original_rank_one_hits": 42,
+    "no_question_temporal_decoder_hits": 47,
+    "covered_episodes": 98,
+    "uncovered_episodes": 42,
+    "earlier_overlap_source_pairs": 34,
+    "later_overlap_source_pairs": 28,
+    "earlier_later_source_pairs": 8,
+    "source_membership_and_target_free_method_fields_verified": true
+  },
+  "full_grid_description": {
+    "temporal_actual_increment_signs_over_243_cells": {"positive": 35, "zero": 142, "negative": 66},
+    "channel_matched_temporal_actual_increment_signs_over_27_cells": {"positive": 10, "zero": 15, "negative": 2},
+    "grid_counts_are_not_probability_or_deployment_frequency": true,
+    "grid_contains_redundant_channels_when_unsure_probability_is_one": true,
+    "setting_selected": false
+  },
+  "prespecified_middle_setting": {
+    "assumed_rho": 0.5,
+    "assumed_unsure": 0.25,
+    "cost": 0.05,
+    "asked_sources": 63,
+    "predicted_increment": 0.07020284467468209,
+    "matched_actual_increment": 0.044285714285714296,
+    "matched_negative_pair_mean_sources": 27,
+    "matched_any_negative_intent_sources": 63,
+    "actual_rho_zero_same_unsure_increment": -0.059285714285714275,
+    "actual_unsure_one_same_rho_increment": -0.045000000000000005
+  },
+  "temporal_versus_identity_trigger": {
+    "source_configuration_decisions": 1890,
+    "different_decisions": 17,
+    "sources_with_a_difference": 6,
+    "temporal_only_asks": 0,
+    "identity_only_asks": 17,
+    "temporal_minus_identity_actual_utility_signs_over_243_cells": {"positive": 65, "zero": 174, "negative": 4},
+    "interpretation": "The geometric distinction is mathematically meaningful but changes few decisions in this fixed real proposal cohort. Do not promote these results as a large empirical advantage over identity-triggered asking."
+  },
+  "resources": {
+    "clean_unforced_phase_receipts_verified": true,
+    "idle_consumed_ledger_verified": true,
+    "label_refusal_receipts_verified": true,
+    "charged_seconds": 181.7907685819082,
+    "cap_seconds": 300,
+    "process_liveness_independently_rechecked": false
+  },
+  "limitations": [
+    "Reused, deliberately informative fitting cohort; not held-out validation or ordinary retrieval traffic.",
+    "Channel matched does not imply correct target prior or candidate support; scores remain uncalibrated weights.",
+    "All simulated reply probabilities and question costs are assumptions, not observations of people.",
+    "The fixed action set cannot recover the 42 uncovered targets; compatible replies can silently miss.",
+    "Binary IoU utility can accept broad outputs that do not satisfy exact occurrence semantics.",
+    "Zero-evidence refusal and its zero-hit utility are declared conventions, not validated interaction behavior.",
+    "No superiority to crop re-localization, human-benefit, generalization or SOTA claim follows."
+  ],
+  "recommendation": "Close and report this complete descriptive sensitivity audit. Add the small temporal-versus-identity decision difference to the public interpretation. Do not choose a winning grid cell, recalibrate on these outcomes or reopen closed cohorts. A materially different later study needs a specific new information or interaction hypothesis and a separately justified evaluation design; no further empirical run is required to support the present claims."
+}

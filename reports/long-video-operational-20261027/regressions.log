@@ -1,0 +1,86 @@
+test_checkpoint_from_different_feature_architecture_is_rejected (test_checkpoint.AdaptedCheckpointTests.test_checkpoint_from_different_feature_architecture_is_rejected) ... ok
+test_valid_local_checkpoint_returns_state_without_optimizer (test_checkpoint.AdaptedCheckpointTests.test_valid_local_checkpoint_returns_state_without_optimizer) ... ok
+test_drafts_cannot_claim_human_verification (test_clarification.ClarificationDraftTests.test_drafts_cannot_claim_human_verification) ... ok
+test_invalid_or_overlapping_preview_intervals_fail (test_clarification.ClarificationDraftTests.test_invalid_or_overlapping_preview_intervals_fail) ... ok
+test_practice_requires_explanation_and_valid_goal (test_clarification.ClarificationDraftTests.test_practice_requires_explanation_and_valid_goal) ... ok
+test_practice_stays_first_and_retry_output_is_separate (test_clarification.ClarificationDraftTests.test_practice_stays_first_and_retry_output_is_separate) ... ok
+test_public_payload_omits_expected_labels_and_versions_content (test_clarification.ClarificationDraftTests.test_public_payload_omits_expected_labels_and_versions_content) ... ok
+test_rejects_sources_outside_training_pool (test_clarification.ClarificationDraftTests.test_rejects_sources_outside_training_pool) ... ok
+test_source_identity_and_duplicate_cases_are_rejected (test_clarification.ClarificationDraftTests.test_source_identity_and_duplicate_cases_are_rejected) ... ok
+test_source_id_can_contain_underscores (test_core.SamplingTests.test_source_id_can_contain_underscores) ... ok
+test_stable_sample_keeps_source_videos_separate (test_core.SamplingTests.test_stable_sample_keeps_source_videos_separate) ... ok
+test_unavailable_sample_size_fails_explicitly (test_core.SamplingTests.test_unavailable_sample_size_fails_explicitly) ... ok
+test_clips_bounds_and_filters_invalid_predictions (test_core.TemporalMetricsTests.test_clips_bounds_and_filters_invalid_predictions) ... ok
+test_invalid_reference_is_rejected (test_core.TemporalMetricsTests.test_invalid_reference_is_rejected) ... ok
+test_multi_target_and_incomplete_coverage (test_core.TemporalMetricsTests.test_multi_target_and_incomplete_coverage) ... ok
+test_no_completed_results_is_not_zero_measured_accuracy (test_core.TemporalMetricsTests.test_no_completed_results_is_not_zero_measured_accuracy) ... ok
+test_overlap_and_disjoint (test_core.TemporalMetricsTests.test_overlap_and_disjoint) ... ok
+test_cached_checkpoint_requires_matching_digest (test_download.DownloadTests.test_cached_checkpoint_requires_matching_digest) ... ok
+test_stream_cannot_exceed_cap_even_without_length_header (test_download.DownloadTests.test_stream_cannot_exceed_cap_even_without_length_header) ... ok
+test_verified_cache_needs_no_network (test_download.DownloadTests.test_verified_cache_needs_no_network) ... ok
+test_keyboard_interrupt_keeps_recovery_marker (test_durable_collection.DurableCollectionTests.test_keyboard_interrupt_keeps_recovery_marker) ... ok
+test_killed_case_is_never_retried (test_durable_collection.DurableCollectionTests.test_killed_case_is_never_retried) ... ok
+test_outcome_and_marker_are_never_saved_together (test_durable_collection.DurableCollectionTests.test_outcome_and_marker_are_never_saved_together) ... ok
+test_pause_resume_and_terminal_budget (test_durable_collection.DurableCollectionTests.test_pause_resume_and_terminal_budget) ... ok
+test_terminal_caps_write_unattempted (test_durable_collection.DurableCollectionTests.test_terminal_caps_write_unattempted) ... ok
+test_diagnostic_distinguishes_rank_from_candidate_failure (test_experiments.ExperimentTests.test_diagnostic_distinguishes_rank_from_candidate_failure) ... ok
+test_duplicate_query_ids_fail_closed (test_experiments.ExperimentTests.test_duplicate_query_ids_fail_closed) ... ok
+test_later_match_is_not_mislabeled_as_top3_coverage (test_experiments.ExperimentTests.test_later_match_is_not_mislabeled_as_top3_coverage) ... ok
+test_split_does_not_silently_shrink_or_allow_empty_partitions (test_experiments.ExperimentTests.test_split_does_not_silently_shrink_or_allow_empty_partitions) ... ok
+test_split_excludes_entire_validation_sources_and_is_stable (test_experiments.ExperimentTests.test_split_excludes_entire_validation_sources_and_is_stable) ... ok
+test_audit_rejects_changed_evidence_and_insufficient_support (test_followup.FollowupWorkflowTests.test_audit_rejects_changed_evidence_and_insufficient_support) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_budget_pause_and_unsupported_development_stop_before_evaluation (test_followup.FollowupWorkflowTests.test_budget_pause_and_unsupported_development_stop_before_evaluation) ... Paused within fixed cumulative limits; completed cases/failures retained.
+ok
+test_freeze_archive_restores_exactly_without_committing_weights (test_followup.FollowupWorkflowTests.test_freeze_archive_restores_exactly_without_committing_weights) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_frozen_development_and_manifest_cannot_change (test_followup.FollowupWorkflowTests.test_frozen_development_and_manifest_cannot_change) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_frozen_threshold_tampering_is_rejected_before_evaluation (test_followup.FollowupWorkflowTests.test_frozen_threshold_tampering_is_rejected_before_evaluation) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_missing_cumulative_budget_cannot_restart_between_stages (test_followup.FollowupWorkflowTests.test_missing_cumulative_budget_cannot_restart_between_stages) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_resume_preserves_budget_and_never_retries_recorded_failure (test_followup.FollowupWorkflowTests.test_resume_preserves_budget_and_never_retries_recorded_failure) ... Paused within fixed cumulative limits; completed cases/failures retained.
+dev: 10/20; failures=1; cumulative payload=0.0 MB
+dev: 20/20; failures=1; cumulative payload=0.0 MB
+ok
+test_support_gate_rejects_completed_but_unsupported_development (test_followup.FollowupWorkflowTests.test_support_gate_rejects_completed_but_unsupported_development) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+ok
+test_workflow_freezes_before_evaluation_and_reproduces (test_followup.FollowupWorkflowTests.test_workflow_freezes_before_evaluation_and_reproduces) ... dev: 10/20; failures=0; cumulative payload=0.0 MB
+dev: 20/20; failures=0; cumulative payload=0.0 MB
+evaluation: 10/10; failures=0; cumulative payload=0.0 MB
+ok
+test_export_accepts_actual_answers_but_rejects_qa_by_default (test_human_study.HumanStudyTests.test_export_accepts_actual_answers_but_rejects_qa_by_default) ... ok
+test_export_rejects_wrong_revision_unknown_choices_and_invalid_timing (test_human_study.HumanStudyTests.test_export_rejects_wrong_revision_unknown_choices_and_invalid_timing) ... ok
+test_missing_earlier_case_cannot_be_skipped (test_human_study.HumanStudyTests.test_missing_earlier_case_cannot_be_skipped) ... ok
+test_previews_cover_early_middle_late_and_short_intervals (test_human_study.HumanStudyTests.test_previews_cover_early_middle_late_and_short_intervals) ... ok
+test_public_payload_hides_answers_scores_arms_and_unoffered_candidates (test_human_study.HumanStudyTests.test_public_payload_hides_answers_scores_arms_and_unoffered_candidates) ... ok
+test_selection_is_fresh_balanced_and_deterministic (test_human_study.HumanStudyTests.test_selection_is_fresh_balanced_and_deterministic) ... ok
+test_choices_preserve_top_result_and_remove_near_duplicates (test_interaction.InteractionTests.test_choices_preserve_top_result_and_remove_near_duplicates) ... ok
+test_excludes_whole_prior_and_validation_sources (test_interaction.InteractionTests.test_excludes_whole_prior_and_validation_sources) ... ok
+test_none_and_unsure_are_not_successes_or_oracle_substitutions (test_interaction.InteractionTests.test_none_and_unsure_are_not_successes_or_oracle_substitutions) ... ok
+test_policy_uses_scores_not_target_or_future_answer (test_interaction.InteractionTests.test_policy_uses_scores_not_target_or_future_answer) ... ok
+test_public_payload_never_reveals_annotation_windows_or_scores (test_interaction.InteractionTests.test_public_payload_never_reveals_annotation_windows_or_scores) ... ok
+test_export_counts_and_identity_cannot_silently_misrepresent_a_run (test_interaction_analysis.InteractionAnalysisTests.test_export_counts_and_identity_cannot_silently_misrepresent_a_run) ... ok
+test_closed_open_and_suffix_ranges (test_media_range.MediaRangeTests.test_closed_open_and_suffix_ranges) ... ok
+test_unsatisfiable_and_multiple_ranges_are_rejected (test_media_range.MediaRangeTests.test_unsatisfiable_and_multiple_ranges_are_rejected) ... ok
+test_audit_rejects_reference_and_candidate_tampering (test_policy.PolicyTests.test_audit_rejects_reference_and_candidate_tampering) ... ok
+test_download_budget_counts_payload_and_does_not_write_over_cap (test_policy.PolicyTests.test_download_budget_counts_payload_and_does_not_write_over_cap) ... ok
+test_features_use_only_candidates_and_duration (test_policy.PolicyTests.test_features_use_only_candidates_and_duration) ... ok
+test_inference_rejects_incompatible_checkpoint_and_schema (test_policy.PolicyTests.test_inference_rejects_incompatible_checkpoint_and_schema) ... ok
+test_logistic_fit_uses_training_scaler_and_reloads (test_policy.PolicyTests.test_logistic_fit_uses_training_scaler_and_reloads) ... ok
+test_opportunity_labels_are_not_ambiguity_labels (test_policy.PolicyTests.test_opportunity_labels_are_not_ambiguity_labels) ... ok
+test_raw_timeout_is_normalized_and_conservatively_charged (test_policy.PolicyTests.test_raw_timeout_is_normalized_and_conservatively_charged) ... ok
+test_simulator_preserves_missing_candidates_and_question_cost (test_policy.PolicyTests.test_simulator_preserves_missing_candidates_and_question_cost) ... ok
+test_source_disjoint_split_excludes_previous_and_all_validation (test_policy.PolicyTests.test_source_disjoint_split_excludes_previous_and_all_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 0.668s
+
+OK

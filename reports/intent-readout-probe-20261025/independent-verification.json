@@ -1,0 +1,27 @@
+{
+  "status": "witness_independently_verified_with_protocol_deviation",
+  "constraints_checked": 20646,
+  "minimum_margin_float64": 0.9999999999996021,
+  "minimum_margin_float32": 0.9999237060546875,
+  "l1_norm": 2193.2878883372937,
+  "maximum_absolute_coefficient": 467.3266472132897,
+  "hits": 8,
+  "source_pairs": 4,
+  "all_owned_ended": true,
+  "identities_checked": 2,
+  "source_bindings": 23,
+  "input_bindings": 8,
+  "parent_bindings": 15,
+  "result_sha256": "07b377526df0a0007642a8ebc311f6bb1244b8f7c0af319615abb440fa46c6d3",
+  "manifest_sha256": "0f670122f53994a1cc09952c69f5ba7910d06e22b2f14917e3cf9d261972ba33",
+  "reconstruction_sha256": "0a300b33b4905394fd83b3b1f8edf652b48d698fa38d51bf4cb3a58b203b147e",
+  "selector_forwards": 0,
+  "solver_calls": 0,
+  "elapsed_seconds": 0.08932716702111065,
+  "protocol_deviation": "SciPy bridge rejected parallel=off and retained default parallel mode; threads=2 was accepted. Original warnings/receipts are preserved.",
+  "limits": [
+    "This verifies a TRAIN capacity witness, not generalization or the failed original gate.",
+    "L1 optimality is solver-reported; every feasible inequality was independently checked.",
+    "Hidden inference/state identity was checked by the original worker; no new model forward occurred."
+  ]
+}

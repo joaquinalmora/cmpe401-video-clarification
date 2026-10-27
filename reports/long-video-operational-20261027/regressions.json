@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "command": ".venv/bin/python -B run.py test",
+  "exit_code": 0,
+  "tests": 62,
+  "reported_seconds": 0.668,
+  "bytecode_disabled": true,
+  "numerical_threads": 2,
+  "log_sha256": "7ac38259c4092989a1d9ce6b54e9e3efc7be29d23440b2f79aafb1bd10ecd7bf",
+  "new_source_sha256": {
+    "scripts/export_long_video_view.py": "8f24357b5daa04eabfa54db97ef1aac398c728560ac730f33a308d72fbbcc98c",
+    "scripts/long_video_replay_driver.py": "290c1fde2a8490c0aa2a669455271593d054be3846be0373f0e438f346e3459f",
+    "scripts/verify_portfolio_browser.py": "ac345b99aa3a8b0cd4343e4242baca07167f5452339a386392bec0667ca4065d",
+    "tests/e2e_long_video_view_export.py": "07d49a91402a0b50a0e9d00175d82841fef2581dae4201e2b9b166341ff22506",
+    "tests/e2e_portfolio_browser_supervision.py": "7114a38ba578e38fdc1220c7b6c28bb4e8460828286fc39f2ae1c5e6d06d4f63",
+    "web/long-video/app.mjs": "86b2248a6aacd7b93fbb20f6700381190b49270103df014d3ad6edb6dc8831c6",
+    "web/long-video/index.html": "1591820dd5b9ec9c23c58bf716630d712bffc91aa7e83ef7521db29eaa102b89",
+    "web/long-video/style.css": "43496d11969a966abad154a165ff13e5a15f938d923ec075438a916e1ad0559a"
+  }
+}

@@ -1,0 +1,5 @@
+policy,episodes,sources,hits,success_rate,mean_iou,complete_pairs,complete_pair_rate,logical_retrieval_calls,failed_initial_episodes,recovery_failed_episodes,failure_episodes,unresolved_episodes,fallback_episodes,compatible_but_wrong_selected_episodes,harms_vs_filter,rescues_vs_filter,harmed_sources_vs_filter,rescued_sources_vs_filter,lower_pair_hits_sources_vs_filter,higher_pair_hits_sources_vs_filter
+original,140,70,43,0.30714285714285716,0.27177057095497964,0,0.0,140,0,0,0,0,0,0,40,0,38,0,38,0
+filter,140,70,83,0.5928571428571429,0.508247001147947,22,0.3142857142857143,140,0,0,0,1,0,56,0,0,0,0,0,0
+recover_if_empty,140,70,83,0.5928571428571429,0.5104604744679543,22,0.3142857142857143,141,0,0,0,0,0,57,0,0,0,0,0,0
+always_search,140,70,79,0.5642857142857143,0.488058477347767,21,0.3,280,0,0,0,0,0,61,9,5,9,5,8,4

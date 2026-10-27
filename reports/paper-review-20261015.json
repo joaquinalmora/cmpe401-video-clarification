@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "paper_pdf": "output/pdf/selective-clarification-review.pdf",
+  "pdf_sha256": "6dfc7d485d3e80296b08d8d380af0c41404f51f308ee5d38412c27ba6a80d42e",
+  "source": "docs/paper/selective-clarification.tex",
+  "source_sha256": "daeb8d995058a9d6806edd550eae1b9851b5c67ed07ec9c4f7889d082caafe8f",
+  "pages": 5,
+  "format": "letter,11pt,doublecolumn,standardarticlelayout",
+  "required_sections_verified": true,
+  "all_five_pages_visually_reviewed": true,
+  "no_clipping_or_overlap_seen": true,
+  "no_overfull_or_undefined_reference_warnings": true,
+  "build": "pdflatex twice; pdftoppm110dpi; pdftotextreadingorder",
+  "research_review": "Astra; corrected negative-label/unrepairable distinction, raw-rankedtop3 vs retainedchoices, nestedL-BFGS-B/OOFthresholdsearch and actualthreadaccounting",
+  "authorship": "reviewdraftplaceholder; humanfinalauthorshipreviewrequired",
+  "no_human_benefit_or_learned_superiority_claim": true,
+  "evidence_sha256": {
+    "docs/academic-report.md": "60bd22a3493ab4db11e31baeffc7e918ed75495e95e1d87811589b27766cc654",
+    "reports/policy-followup-v2/summary.md": "cbeb7c1dbec9e34f02db0152af6735e8882d08992e63012389629b031fa3b378",
+    "reports/localizer-comparison-v1/summary.md": "42fa97a0877667bef30aa35a0dab6686bfc1cd4a86d178bd8773c202ffe48e0b",
+    "reports/policy-nested-20261015/summary.md": "a460718c9b0037906bd912bb89136c21ece59481cb4f1d7aac62ae8d752e0dde",
+    "reports/clip-fallback-20261015/summary.md": "a779e8478ef66e0a11101abf952fa6adca777bba66a9f38d2e8e5736b2db4d56",
+    "reports/clip-fallback-replication-20261015/summary.md": "07b1c3cd7052fd531136a9969dd24880b1839a60601718527da41b9f3e2782cf"
+  },
+  "research_corrections_reconciled": true
+}

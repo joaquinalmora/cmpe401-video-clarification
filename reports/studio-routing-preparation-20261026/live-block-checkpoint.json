@@ -1,0 +1,22 @@
+{
+  "status": "break_checkpoint_not_live_ready",
+  "canonical_preparer_implemented": false,
+  "live_prepare_explicitly_disabled": true,
+  "production_inputs_accessed": false,
+  "real_model_calls": 0,
+  "source_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/scripts/run_studio_routing_benchmark.py": "1e987049192da59062049b84fb2c24d17b9a5d78e0f1aafa88246663d6eb963a",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_studio_routing_batch.py": "bc46610e8830f23bca41e384093a856d6dd3f30eedddc8f529f377363524df2d"
+  },
+  "current_verification": "outputs/studio-routing-canonical-block-QA-20261026/receipt.json",
+  "historical_baseline": "outputs/studio-routing-batch-complete-QA-20261026/receipt.json",
+  "historical_baseline_checks": 12,
+  "full_batch_repeated_after_guard": false,
+  "remaining": [
+    "Implement and verify canonical preparer (dependency currently RED only).",
+    "Finalize actual canonical manifest schema and closed-stage verifier.",
+    "Integrate exact70 historical/original/derivative identity, classes, bytes, plan, ending, ledger and source/input bindings.",
+    "Add canonicalizer source-bound readiness and separate privileged tail diagnostics without exclusions.",
+    "Run canonical integration rejection tests and source-bound affected/full batch QA plus required checks before any live activation."
+  ]
+}

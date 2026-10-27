@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": [
+    "feasible classified with exact same-instance native options before/after model and run",
+    "anchor classified with exact same-instance native options before/after model and run",
+    "identical classified with exact same-instance native options before/after model and run",
+    "timeout classified with exact same-instance native options before/after model and run"
+  ],
+  "check_count": 4,
+  "synthetic_only": true,
+  "real_data_access": false,
+  "model_calls": 0,
+  "ignored_option_warnings": 0,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_native_readout_solver.py",
+    "--output",
+    "FRESH_OUTPUT"
+  ]
+}

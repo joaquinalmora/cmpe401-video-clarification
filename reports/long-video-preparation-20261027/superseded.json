@@ -1,0 +1,5 @@
+{
+  "status": "superseded_unactivated",
+  "reason": "Focused reported-count alias regression fixed before any real execution",
+  "replacement": "reports/long-video-ready-20261027"
+}

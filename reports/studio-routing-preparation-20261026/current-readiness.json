@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "current source-bound six-receipt readiness, no activation",
+  "readiness_path": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-routing-readiness-resumed-20261026/readiness.json",
+  "readiness_sha256": "8bb2e77e198a6b74211cb6fd590832a7fc05966a5d830cf4e36f00e2771adc7c",
+  "source_bindings": 45,
+  "receipt_bindings": 6,
+  "validated_input_bindings": 7,
+  "real_model_calls": 0,
+  "production_batch_prepared": false
+}

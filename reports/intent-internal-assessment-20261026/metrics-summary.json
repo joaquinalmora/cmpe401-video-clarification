@@ -1,0 +1,190 @@
+{
+  "progression": "stopped",
+  "sources": 24,
+  "episodes": 48,
+  "precision_agreement": true,
+  "fit_response_counts": {
+    "earlier": 42,
+    "overlap": 62,
+    "later": 36
+  },
+  "holdout_response_counts": {
+    "earlier": 17,
+    "overlap": 23,
+    "later": 8
+  },
+  "precisions": {
+    "float64": {
+      "strongest_comparator": "crop",
+      "required_hits": 34,
+      "error_sources": 16,
+      "conditions": {
+        "all_categories": true,
+        "remaining_headroom": true,
+        "remaining_error_reduction": false,
+        "no_mean_iou_decline": false,
+        "answer_swap_advantage": true
+      },
+      "passed": false,
+      "bootstrap": {
+        "seed": 811,
+        "resamples": 10000,
+        "scope": "descriptive source-paired bootstrap; selected comparator fixed",
+        "success_difference_interval": [
+          -0.7083333333333334,
+          -0.4166666666666667
+        ],
+        "mean_iou_difference_interval": [
+          -0.5384777551922626,
+          -0.34375166645119315
+        ]
+      },
+      "harm": {
+        "original_correct_harmed": 18,
+        "comparator_correct_harmed": 29
+      },
+      "category_results": {
+        "earlier": {
+          "episodes": 17,
+          "hits": 0
+        },
+        "overlap": {
+          "episodes": 23,
+          "hits": 1
+        },
+        "later": {
+          "episodes": 8,
+          "hits": 2
+        }
+      },
+      "metrics": {
+        "primary": {
+          "hits": 3,
+          "mean_iou": 0.07365649074545384,
+          "complete_pairs": 0
+        },
+        "original": {
+          "hits": 18,
+          "mean_iou": 0.32076217513269734,
+          "complete_pairs": 0
+        },
+        "filter": {
+          "hits": 28,
+          "mean_iou": 0.5177891186850955,
+          "complete_pairs": 6
+        },
+        "crop": {
+          "hits": 30,
+          "mean_iou": 0.5147374071827578,
+          "complete_pairs": 8
+        },
+        "clip": {
+          "hits": 12,
+          "mean_iou": 0.272931147148681,
+          "complete_pairs": 3
+        },
+        "answer_blind": {
+          "hits": 0,
+          "mean_iou": 0.021728095175727966,
+          "complete_pairs": 0
+        },
+        "geometry": {
+          "hits": 24,
+          "mean_iou": 0.42750162039913175,
+          "complete_pairs": 3
+        }
+      },
+      "swapped": {
+        "hits": 0,
+        "mean_iou": 0.005208333333333333,
+        "complete_pairs": 0
+      }
+    },
+    "float32": {
+      "strongest_comparator": "crop",
+      "required_hits": 34,
+      "error_sources": 16,
+      "conditions": {
+        "all_categories": true,
+        "remaining_headroom": true,
+        "remaining_error_reduction": false,
+        "no_mean_iou_decline": false,
+        "answer_swap_advantage": true
+      },
+      "passed": false,
+      "bootstrap": {
+        "seed": 811,
+        "resamples": 10000,
+        "scope": "descriptive source-paired bootstrap; selected comparator fixed",
+        "success_difference_interval": [
+          -0.7083333333333334,
+          -0.4166666666666667
+        ],
+        "mean_iou_difference_interval": [
+          -0.5384777551922626,
+          -0.34375166645119315
+        ]
+      },
+      "harm": {
+        "original_correct_harmed": 18,
+        "comparator_correct_harmed": 29
+      },
+      "category_results": {
+        "earlier": {
+          "episodes": 17,
+          "hits": 0
+        },
+        "overlap": {
+          "episodes": 23,
+          "hits": 1
+        },
+        "later": {
+          "episodes": 8,
+          "hits": 2
+        }
+      },
+      "metrics": {
+        "primary": {
+          "hits": 3,
+          "mean_iou": 0.07365649074545384,
+          "complete_pairs": 0
+        },
+        "original": {
+          "hits": 18,
+          "mean_iou": 0.32076217513269734,
+          "complete_pairs": 0
+        },
+        "filter": {
+          "hits": 28,
+          "mean_iou": 0.5177891186850955,
+          "complete_pairs": 6
+        },
+        "crop": {
+          "hits": 30,
+          "mean_iou": 0.5147374071827578,
+          "complete_pairs": 8
+        },
+        "clip": {
+          "hits": 12,
+          "mean_iou": 0.272931147148681,
+          "complete_pairs": 3
+        },
+        "answer_blind": {
+          "hits": 0,
+          "mean_iou": 0.021728095175727966,
+          "complete_pairs": 0
+        },
+        "geometry": {
+          "hits": 24,
+          "mean_iou": 0.42750162039913175,
+          "complete_pairs": 3
+        }
+      },
+      "swapped": {
+        "hits": 0,
+        "mean_iou": 0.005208333333333333,
+        "complete_pairs": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Search a local video, refine the suggested moment with one reply, and inspect the session trace.">
+  <title>Moment | Video search studio</title>
+  <link rel="stylesheet" href="/studio.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#query">Skip to search</a>
+  <header class="topbar container">
+    <div class="wordmark">
+      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><path d="M8 3H3v5M18 3h5v5M23 18v5h-5M8 23H3v-5"/><path d="m10 8 8 5-8 5Z"/></svg>
+      <span>Moment</span>
+    </div>
+    <span class="mode-tag" id="mode-tag" role="status">Connecting locally</span>
+  </header>
+
+  <main class="container workspace">
+    <div class="workspace-heading">
+      <div><h1>Find the moment you mean</h1><p class="intro">Search this video, then refine with one reply.</p></div>
+      <p class="mode-note" id="mode-note">Connecting to the configured local video.</p>
+    </div>
+
+    <div class="error-region" id="error-region" role="alert" hidden>
+      <p id="error-message"></p>
+      <button class="button button-quiet" id="retry-config" type="button" hidden>Reconnect</button>
+      <button class="button button-quiet" id="retry-poll" type="button" hidden>Check search</button>
+    </div>
+
+    <div class="workbench">
+      <section class="media-panel" aria-labelledby="result-heading">
+        <div class="panel-heading"><h2 id="result-heading">Video preview</h2><span class="status-label" id="status-label" role="status" aria-live="polite">Ready to search</span></div>
+        <div class="player-wrap">
+          <video id="video" controls playsinline preload="metadata" aria-label="Configured local video"></video>
+        </div>
+        <p class="media-note" id="media-note" aria-live="polite"></p>
+        <div class="playback-row">
+          <div class="range-block"><span class="field-caption" id="range-heading">Selected interval</span><strong class="range-value" id="selected-range">No result yet</strong></div>
+          <button class="button button-quiet" id="play-moment" type="button" disabled>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="m5 3 8 5-8 5Z"/></svg><span id="play-label">Play moment</span>
+          </button>
+        </div>
+        <figure class="time-rail" aria-labelledby="rail-caption">
+          <svg id="interval-rail" viewBox="0 0 1000 64" preserveAspectRatio="none" role="img" aria-label="Shown and selected intervals across the video">
+            <rect class="rail-track" x="0" y="8" width="1000" height="12" rx="4"/>
+            <rect class="rail-track" x="0" y="34" width="1000" height="12" rx="4"/>
+            <rect class="rail-shown" id="shown-bar" x="0" y="8" width="0" height="12" rx="4"/>
+            <rect class="rail-selected" id="selected-bar" x="0" y="34" width="0" height="12" rx="4"/>
+            <line class="rail-playhead" id="playhead" x1="0" x2="0" y1="3" y2="52"/>
+          </svg>
+          <figcaption id="rail-caption"><span>Shown <span class="legend-swatch shown-swatch" aria-hidden="true"></span></span><span>Selected <span class="legend-swatch selected-swatch" aria-hidden="true"></span></span><span class="video-length" id="video-length">Video duration</span></figcaption>
+        </figure>
+        <div class="media-caption"><span id="video-name">Configured local video</span><span id="current-query"></span></div>
+      </section>
+
+      <aside class="search-panel" aria-label="Search and clarification">
+        <form id="search-form">
+          <label class="input-label" for="query">Describe a moment</label>
+          <textarea id="query" name="query" rows="3" maxlength="500" required aria-describedby="query-help" placeholder="Someone opens the door" disabled></textarea>
+          <p class="field-help" id="query-help">Use a short description of what happens.</p>
+          <details class="settings">
+            <summary>Search behavior</summary>
+            <label class="input-label" for="strategy">After your reply</label>
+            <select id="strategy" name="strategy" disabled><option value="recover_if_empty">Recover when needed</option></select>
+            <p class="field-help" id="strategy-help">Search again if no existing moment matches your reply.</p>
+          </details>
+          <div class="search-actions">
+            <button class="button button-primary" id="search-button" type="submit" disabled><span id="search-label">Search video</span></button>
+            <button class="button button-quiet" id="cancel-button" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+
+        <section class="clarification" aria-labelledby="clarification-heading">
+          <div class="clarification-heading"><h2 id="clarification-heading">Refine the result</h2><span class="reply-count" id="reply-count">One reply</span></div>
+          <p class="feedback-description" id="feedback-description" aria-live="polite">Search to find the first moment.</p>
+          <fieldset class="reply-options" id="reply-options" disabled>
+            <legend class="visually-hidden">Where is the moment you intended, relative to the shown result?</legend>
+            <button class="button reply-button" data-reply="earlier" type="button">Earlier</button>
+            <button class="button reply-button" data-reply="later" type="button">Later</button>
+            <button class="button reply-button" data-reply="overlap" type="button">Overlaps this</button>
+            <button class="button reply-button" data-reply="unsure" type="button">Not sure</button>
+          </fieldset>
+          <button class="finish-button" id="finish-button" type="button" hidden>Keep the initial result</button>
+        </section>
+
+        <details class="session-details" id="session-details">
+          <summary>Session details</summary>
+          <dl class="measurements">
+            <div><dt>Retrieval requests</dt><dd id="request-count">Not started</dd></div>
+            <div><dt>Completed workers</dt><dd id="worker-count">Not started</dd></div>
+            <div><dt>Elapsed work</dt><dd id="elapsed-time">Not measured</dd></div>
+            <div><dt>Peak sampled memory</dt><dd id="peak-memory">Not measured</dd></div>
+          </dl>
+          <p class="detail-note" id="budget-note">A session allows at most one recovery search.</p>
+          <ol class="event-list" id="event-list" aria-label="Recorded session events"></ol>
+          <a class="trace-link" id="trace-link" download hidden>Download replay trace</a>
+        </details>
+      </aside>
+    </div>
+    <noscript><p class="noscript-note">Enable JavaScript to search and refine this local video. No query has been sent.</p></noscript>
+    <footer class="workspace-footer"><p>Results are suggestions. Check the video to judge the match.</p><p>Playback and search stay in this local studio.</p></footer>
+  </main>
+</body>
+</html>

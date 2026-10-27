@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-20261027/controller/bin/python",
+    "-I",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-green-20261027/source/video-clarification/tests/e2e_video_studio.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-green-20261027/source/video-clarification/outputs/first-use",
+    "--transport",
+    "stdio"
+  ],
+  "environment": {
+    "packages": {
+      "psutil": "7.2.2",
+      "requests": "2.34.2",
+      "certifi": "2026.10.19",
+      "charset-normalizer": "3.5.1",
+      "idna": "3.20",
+      "urllib3": "2.8.0"
+    },
+    "scientific_available": {
+      "numpy": false,
+      "scipy": false,
+      "torch": false,
+      "tensorflow": false
+    }
+  },
+  "copied_source_files": 315,
+  "copied_sources_unchanged": true,
+  "model_environment_present": false,
+  "model_assets_present": false,
+  "participant_storage_access": false,
+  "real_model_calls": 0,
+  "transport": "stdio; browser/TCP acceptance is separate",
+  "flow_returncode": 0,
+  "flow": {
+    "status": "passed",
+    "checks": [
+      "generated video search, one reply, bounded recovery and deterministic downloaded-trace replay",
+      "untrusted Host cannot address local studio",
+      "one workspace cannot have concurrent studio servers",
+      "internal stage entrypoint cannot bypass canonical session/call ownership",
+      "same-origin exact bounded JSON API refuses traversal, duplicate fields and privileged injection",
+      "configured video supports exact byte ranges/HEAD and assets expose only allowed files",
+      "sealed worker artifacts, replay versions, immutable ledger and ended identities verify"
+    ],
+    "synthetic_only": true,
+    "real_model_calls": 0,
+    "participant_storage_access": false,
+    "transport": "stdio",
+    "command": [
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-20261027/controller/bin/python",
+      "-B",
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-green-20261027/source/video-clarification/scripts/video_studio.py",
+      "prepare",
+      "--output",
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-green-20261027/source/video-clarification/outputs/first-use/prepared",
+      "--mode",
+      "synthetic"
+    ],
+    "final_state": {
+      "status": "complete",
+      "query": "Find the second flash",
+      "duration": 12.0,
+      "backend": "synthetic",
+      "shown": {
+        "start": 4.0,
+        "end": 6.0,
+        "score": 0.8
+      },
+      "selected": {
+        "start": 8.0,
+        "end": 10.0,
+        "score": 0.9
+      },
+      "reply": "later",
+      "region": [
+        6.0,
+        12.0
+      ],
+      "recovery_attempts": 1,
+      "retrieval_calls": 2,
+      "reason": "recovery_selected_compatible",
+      "id": "e8af7ecb0d1f4b9e86eb6ea3f0c76015",
+      "strategy": "recover_if_empty",
+      "metrics": {
+        "wall_seconds": 0.3519644169136882,
+        "peak_rss_bytes": 27508736,
+        "completed_workers": 2
+      },
+      "video_url": "/media/video",
+      "trace_url": "/api/session/e8af7ecb0d1f4b9e86eb6ea3f0c76015/trace",
+      "events": [
+        {
+          "seq": 0,
+          "type": "initial_prediction"
+        },
+        {
+          "seq": 1,
+          "type": "reply"
+        },
+        {
+          "seq": 2,
+          "type": "recovery_prediction"
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "mode": "synthetic",
+      "controls": 2,
+      "trace_versions": 3,
+      "owned_processes_ended": 4,
+      "charged_seconds": 300.3519644169137,
+      "sealed_receipts": 2,
+      "cap_seconds": 600,
+      "quality_scoring": false,
+      "participant_storage_access": false
+    }
+  },
+  "source_hash_inventory": {
+    "path": "outputs/studio-first-use-green-20261027/receipt.json",
+    "sha256": "55e1f6ae88fccbb24fbda283a2fd93cd9ff344dc099adf56272cf1f70ecb7d17",
+    "files": 315
+  },
+  "fresh_install": {
+    "source_snapshot": "/Users/joaquinalmora/code/ubc/cmpe401/outputs/cmpe401-studio-routing-complete-20261027/source",
+    "copied_project_files": 660,
+    "copied_source_hashes_verified": true,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--offline",
+      "--cache-dir",
+      "/Users/joaquinalmora/code/ubc/cmpe401/outputs/fresh-source-reproduction-20261023/runtime/uv-cache",
+      "--python",
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-20261027/controller/bin/python",
+      "-r",
+      "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-20261027/source/video-clarification/requirements-studio-standalone.lock.txt"
+    ],
+    "install_exit_code": 0,
+    "seconds": 0.3533614999614656,
+    "network": false,
+    "copied_distributions": false,
+    "controller_python": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/studio-first-use-20261027/controller/bin/python",
+    "sibling_source_present": false,
+    "real_model_calls": 0
+  },
+  "browser_tcp_acceptance": "Blocked: bind127.0.0.1 raises PermissionError errno1 in current sandbox; not rerun or counted as passed.",
+  "lifecycle_checks": {
+    "status": "passed",
+    "checks": [
+      "cancellation closes the owned worker and accounts its issued request",
+      "abrupt studio parent death stops descendants without orphaning the model stage",
+      "twenty synthetic sessions consume persistent quota across server restart",
+      "a byte change to completed worker evidence refuses verification"
+    ],
+    "synthetic_only": true,
+    "real_model_calls": 0,
+    "transport": "actual HTTP handler over socketpair/stdio, not TCP/browser",
+    "participant_storage_access": false
+  },
+  "required_regressions": {
+    "passed": 62,
+    "command": ".venv/bin/python -B run.py test",
+    "bytecode_disabled": true,
+    "numerical_threads": 2
+  },
+  "current_source_sha256": {
+    "src/clarify_video/studio_runtime.py": "4afc3d69556ccb1aefb62dde22e72a783de4b66be9590d33192828e43f8bc4ce",
+    "tests/e2e_studio_first_use.py": "5a937ad0e05ade90949c43f4d10f55584000ba940dba0c50593caa89866e673a"
+  }
+}

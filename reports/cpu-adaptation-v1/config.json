@@ -1,0 +1,19 @@
+{
+  "name": "cpu-adaptation-v1",
+  "train_count": 16,
+  "dev_count": 8,
+  "epochs": 5,
+  "seed": 401,
+  "learning_rate": 1e-05,
+  "batch_size": 1,
+  "weight_decay": 0.0001,
+  "gradient_clip": 0.1,
+  "source_revision": "b7e553ac3b0c898ee6b85e03ee507c064eab89ca",
+  "device": "cpu",
+  "threads": 4,
+  "encoder": "Frozen CLIP ViT-B/32; same normalized demo features as baseline",
+  "loss": "Upstream span L1, generalized IoU, classification, saliency, and configured auxiliary losses",
+  "selection": "Dev Recall@1 IoU .5, then mean top1 IoU, then earliest epoch; includes epoch 0",
+  "train_annotation_sha256": "fd28404187468f57cf99242be2963127dc9b4aef26c7de3cb9469569801f2625",
+  "val_annotation_sha256": "f668a1eaea156ec5315e14718999cea043a8cf948d3cafbd8e8d655318c3cd02"
+}

@@ -1,0 +1,4 @@
+# Additive readout-probe dependencies; install after requirements.lock.txt.
+# The current environment already contains these versions; no installation was performed.
+numpy==2.5.3
+scipy==1.18.1

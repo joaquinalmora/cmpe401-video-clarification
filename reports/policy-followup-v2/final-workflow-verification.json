@@ -1,0 +1,19 @@
+{
+  "command": ".venv/bin/python run.py test",
+  "exit_code": 0,
+  "tests_run": 51,
+  "test_log_sha256": "6fe4b71b46d09f6e062fc9c2e82a959d1d82717dba91b4784e4bd42a1e50eb29",
+  "workflow_test_sha256": "f72c029f611177c504c0348e35b9668526ebd40b2375eefeeec5c4068acbe7bf",
+  "implementation_hashes": {
+    "followup.py": "994349d0b9a5ad13c708719aa1731632d4af9c8a66b6506430e52096f275cc8e",
+    "policy.py": "5770a4d0d1c5519016b830ba4be1168dfea1c66e527a63504639ce64e16004d7",
+    "data.py": "d8c06e78f94865b464149cf306dac486a2ebcc5e0a1985fb21b87705f869d5e5",
+    "interaction.py": "00a1a1146aa0e236fd20425e4bde1f01458cae9a5ecf16000e830f7efe6a5740",
+    "inference.py": "3cba15d181613772f9eb69f10ad6a89420292eef33c7fd2e43065821037814ed",
+    "metrics.py": "5ceec3da37028a19dc912d0e0472f930e6ec8d8b4f862c456c8265809b5187e1"
+  },
+  "archive_helper_sha256": "8e577fa1004aa105d3fa289d136be09c8b6850f70e740576189ee68ba738957f",
+  "new_check": "Ignored freeze and model removed in a temporary fixture, recreated with identical SHA-256; changed original coefficients rejected without overwriting existing artifacts.",
+  "current_run": "250/250 queries completed without interruption or failure; exact reproduction and reference-free standalone inference verified.",
+  "known_limits": "See implementation-review.md. Force-kill recovery and partial finalization at terminal budget stops are not verified."
+}

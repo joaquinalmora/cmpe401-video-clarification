@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "verified_at": "2026-10-19T17:34:26.789557+00:00",
+  "original_hard_stop_at": "2026-10-19T17:53:20+00:00",
+  "ended_before_original_deadline": true,
+  "scientific_worker_seconds": 4.701545750023797,
+  "charged_seconds_including_setup": 9.701545750023797,
+  "peak_sampled_process_tree_rss_bytes": 564133888,
+  "cpu_threads": 2,
+  "sources_completed": 399,
+  "fits_completed": 104,
+  "outer_models": 8,
+  "deployment_refit": false,
+  "official_finals_scored": false,
+  "source_bindings_verified": 22,
+  "owned_identity_liveness": {
+    "supervisor": false,
+    "worker": false,
+    "sleep_guard": false
+  },
+  "heavy_and_training_locks_available": true,
+  "old_phase2_state_unchanged": true,
+  "old_STOP_retained": true,
+  "pilot_manifest_and_ending_unchanged": true,
+  "human_weather_and_historical_results_not_modified": true,
+  "metrics": {
+    "original": {
+      "sources": 399,
+      "hits": 357,
+      "recall_iou_05": 0.8947368421052632,
+      "mean_first_iou": 0.7803776781591616,
+      "hits_iou_07": 300,
+      "offered_coverage_hits": 380
+    },
+    "cosine": {
+      "sources": 399,
+      "hits": 218,
+      "recall_iou_05": 0.5463659147869674,
+      "mean_first_iou": 0.5282855300297156,
+      "hits_iou_07": 171,
+      "offered_coverage_hits": 355
+    },
+    "geometry": {
+      "sources": 399,
+      "hits": 344,
+      "recall_iou_05": 0.8621553884711779,
+      "mean_first_iou": 0.7594863243283062,
+      "hits_iou_07": 292,
+      "offered_coverage_hits": 380
+    },
+    "semantic": {
+      "sources": 399,
+      "hits": 346,
+      "recall_iou_05": 0.8671679197994987,
+      "mean_first_iou": 0.7674354368503679,
+      "hits_iou_07": 296,
+      "offered_coverage_hits": 383
+    }
+  },
+  "strongest_control": "original",
+  "advancement_pass": false,
+  "paired": {
+    "comparator": "original",
+    "gained": 7,
+    "lost": 18,
+    "unchanged": 374,
+    "net_hits": -11,
+    "hit_difference": -0.02756892230576441,
+    "mean_iou_difference": -0.01294224130879365,
+    "hit_difference_interval": [
+      -0.05263157894736842,
+      -0.002506265664160401
+    ],
+    "mean_iou_difference_interval": [
+      -0.028161697404037817,
+      0.001494118967438834
+    ],
+    "bootstrap_seed": 447,
+    "resamples": 10000,
+    "interval_kind": "paired source percentile 95%; selected comparator fixed; exploratory conditional on reused development and overlapping fitting sets"
+  },
+  "engineering_checks": {
+    "synthetic_nested_e2e": "passed",
+    "existing_tests": 62,
+    "prelaunch_astra_review": "no blocking findings",
+    "all_fitting_and_heldout_source_memberships_disjoint": true
+  },
+  "evidence_sha256": {
+    "outputs/reranker-nested-20261019/manifest.json": "1fcdd7821ceb9dfe85b856d4d74999d3879967a2ad8fd1b5f7a4d4426674b5ba",
+    "outputs/reranker-nested-20261019/activation.json": "1950f03f76414011fdb8b0feafa1c231d062432ed8d6ffc06cb2ed954138ed95",
+    "outputs/reranker-nested-20261019/activation-consumed.json": "d7dd7d1ad4549436bd1295219fd67523a19c168db1930ba21a20e7a59f7dca3b",
+    "outputs/reranker-nested-20261019/scientific-ending.json": "a93f56fca4a411d9e69c0c1cdb8d24b6ffd97c36918acb76e34154d12113a328",
+    "outputs/reranker-nested-20261019/ledger/plan.json": "4d977a752bf185c01390e5234eb24df402c439fcd8aa775e471a6ec3d0ce3a4b",
+    "outputs/reranker-nested-20261019/ledger/state.json": "07c11256205b7c9fbe5d25fc04e48a0c6d924f3a50c45be9bdb169c61a6945bf",
+    "outputs/reranker-nested-20261019/experiment/config.json": "69e6de723b13ded40a4e4df4e61e5b971f65c21d9f944612e6b47bcaead7dfde",
+    "outputs/reranker-nested-20261019/experiment/launch.json": "a335a1e7313d4cfd61e705f289f4aac530f213f4b97c93894bcd10cd5077ad14",
+    "outputs/reranker-nested-20261019/experiment/control.json": "3cc363bfe21426bc8d48d59a3a2981c81be2e4c35503ced955fa20ed1740b680",
+    "outputs/reranker-nested-20261019/experiment/result.json": "9f5aae62c3c47960b6aca99b863f5d4e4c470a8ba5c707a86a275c992ed6eed6",
+    "outputs/reranker-nested-20261019/experiment/predictions.json": "8594a01a278d78236c9d26eb00256fec729f0902e6a75dc33b2730f14f81ef88",
+    "outputs/reranker-nested-20261019/experiment/selection.json": "083d0674e8cc4e8567944ff39204abd8b803cc9e8e6aaf33f150d7afd6fac321",
+    "outputs/reranker-nested-20261019/experiment/fit-trace.json": "d7d818541e040596b86fc043045ed03513f538a749ab11a390619b841d0334ed",
+    "outputs/reranker-nested-20261019/experiment/folds.json": "a50a95af21b0669ac314fde57ff0b7f465272082b7749a49f97ad6057806881c",
+    "outputs/reranker-nested-20261019/experiment/development-features.npz": "6ec67fa85e5c82fffe5dae27d1a3a4a38d2549b04577002a8e6f829312f8484d",
+    "outputs/reranker-nested-20261019/experiment/development-identities.json": "84e3d85f9106004a4c711abf47a97f442d2dfeed23930c295b59fe414971c499",
+    "outputs/reranker-nested-20261019/experiment/runtime.json": "52629675f342b4d34e7de4bf74e5230f0cc706135b6bb84125ac6c39723ecffb",
+    "outputs/reranker-nested-20261019/experiment/models/outer0-semantic.json": "3c4bfbdd84eb9a8c46b59e5d27467e049a5b1277d5e4d3b04976fd54158baf4e",
+    "outputs/reranker-nested-20261019/experiment/models/outer3-semantic.json": "6e3fc9cf958610991360797ecf0bb33f0785684da8b6393b5aa2b2946047b5bf",
+    "outputs/reranker-nested-20261019/experiment/models/outer1-geometry.json": "8c2e865c08cc6f87be9fe2fcffcd40449d186b868b519faf48020014354555b9",
+    "outputs/reranker-nested-20261019/experiment/models/outer2-geometry.json": "fd7989b44b5fd32e4cc7e3f097ebe600a222b05711121aec5a493090385ecf95",
+    "outputs/reranker-nested-20261019/experiment/models/outer3-geometry.json": "e28f62fb3730413c8c968001c103cd19fa496f33d92a8f18b820019b6b1fc11c",
+    "outputs/reranker-nested-20261019/experiment/models/outer0-geometry.json": "8f2188f8c18f007dc42a0ce502135bf5b66063af7b4da5e339ecbbce9141643c",
+    "outputs/reranker-nested-20261019/experiment/models/outer2-semantic.json": "941b46aa8002d8ce29e28f8f27ecff8d50b4ac0d1d665c797ab96d896e0b473b",
+    "outputs/reranker-nested-20261019/experiment/models/outer1-semantic.json": "59a2516adb9e4890ed643983cfadace7b509044e6a3e8d205a68411f45cec514"
+  }
+}

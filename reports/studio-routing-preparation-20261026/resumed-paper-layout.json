@@ -1,0 +1,29 @@
+{
+  "status": "layout_reviewed_pending_results",
+  "pages": 6,
+  "double_column": true,
+  "source_sha256": "06323876d6e2f4a290b1297ae6e6d0379e1ecfa090a4314b06dca2f52e6e5625",
+  "pdf_sha256": "e1523ebdffb401bfc29148c7fc44043a0f6ad8cc23211f75dac3a5af884a2fa9",
+  "all_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "resolved_references": true,
+  "pending_benchmark_block": true,
+  "final_submission_candidate": false,
+  "warnings": [
+    "balance package reports a 1.07076pt overfull final-page vertical box; no visible clipping observed"
+  ],
+  "render_sha256": {
+    "page-final-1.png": "bebd5948776a31e72cb5b75bd9e29068558fedf050feca14ba82a7faa694ac9d",
+    "page-final-2.png": "7e58c22e7aeacadfc49ecde5057a93908b7d98ac147c61a796a1fb843f1c00a4",
+    "page-final-3.png": "3958045551cb085d6f75869b46c44af8622d500318c3912b2edf8c04c66fd08c",
+    "page-final-4.png": "aaf8bbf61cc99f3f14a20ca10bbfa80e2b094c418721ca958f833d413df83891",
+    "page-final-5.png": "edc27c8da99b9091633b2744e977187d8753bed2a26935f129c0395fad4b4511",
+    "page-final-6.png": "60eb128cd15ad7119c971c61a544c6b948259d87a536e642f06e3df39d35e639"
+  }
+}

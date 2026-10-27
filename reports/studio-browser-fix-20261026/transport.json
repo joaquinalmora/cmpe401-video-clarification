@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "JavaScript parsed/reserialized trace reproduces typed-number hash failure",
+    "raw Fetch response text preserves bytes and passes the actual replay CLI"
+  ],
+  "scope": "Offline Fetch transport reproduction; no new browser capture",
+  "synthetic_only": true,
+  "real_model_calls": 0
+}

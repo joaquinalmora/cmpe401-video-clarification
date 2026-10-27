@@ -1,0 +1,323 @@
+{
+  "status": "complete",
+  "capacity": {
+    "fully_resolved_pairs": 1,
+    "source_count": 4,
+    "interpretation": "partial_answer_conditioned_capacity",
+    "scope": "training examples only; no advancement"
+  },
+  "updates": 3200,
+  "training_integrity": {
+    "paired_initialization_exact": true,
+    "matched_order": true,
+    "base_unchanged": true,
+    "anchor_answer_invariant": true,
+    "swap_consistent": true,
+    "reload_exact": true,
+    "features_only_answer_bits": true,
+    "target_kwargs_refused": true,
+    "matched_trainable_parameters": true,
+    "base_eval_and_gradient_free": true
+  },
+  "arms": {
+    "anchor": {
+      "final_metrics": {
+        "clean": {
+          "hits": 4,
+          "episodes": 8,
+          "mean_iou": 0.49552269912241703,
+          "fully_resolved_pairs": 0,
+          "source_results": {
+            "ga8XMB5J-7o": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "I0DX-dCN9DM": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "FbIuv7yPoFc": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "c2zLFrMLktI": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            }
+          },
+          "per_episode": {
+            "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": {
+              "iou": 0.9972673504195955,
+              "hit": true
+            },
+            "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": {
+              "iou": 0.9977773030598959,
+              "hit": true
+            },
+            "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": {
+              "iou": 0.9769566132886284,
+              "hit": true
+            },
+            "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": {
+              "iou": 0.9921803262112165,
+              "hit": true
+            },
+            "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": {
+              "iou": 0.0,
+              "hit": false
+            }
+          }
+        },
+        "swapped": {
+          "hits": 4,
+          "episodes": 8,
+          "mean_iou": 0.49552269912241703,
+          "fully_resolved_pairs": 0,
+          "source_results": {
+            "ga8XMB5J-7o": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "I0DX-dCN9DM": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "FbIuv7yPoFc": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            },
+            "c2zLFrMLktI": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.0,
+              "end_difference": 0.0
+            }
+          },
+          "per_episode": {
+            "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": {
+              "iou": 0.9972673504195955,
+              "hit": true
+            },
+            "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": {
+              "iou": 0.9977773030598959,
+              "hit": true
+            },
+            "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": {
+              "iou": 0.9769566132886284,
+              "hit": true
+            },
+            "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": {
+              "iou": 0.9921803262112165,
+              "hit": true
+            },
+            "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": {
+              "iou": 0.0,
+              "hit": false
+            }
+          }
+        }
+      },
+      "max_gradient_norm": {
+        "adapter": 11.181390255689621,
+        "head": 90.70916387811303,
+        "answer_input_columns": 0.0
+      },
+      "answer_input_column_absolute_change": 0.0,
+      "initial_loss": 1.1424494832754135,
+      "final_loss": 0.19770607724785805
+    },
+    "feedback": {
+      "final_metrics": {
+        "clean": {
+          "hits": 5,
+          "episodes": 8,
+          "mean_iou": 0.6063359233020772,
+          "fully_resolved_pairs": 1,
+          "source_results": {
+            "ga8XMB5J-7o": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": -0.14402344822883606,
+              "end_difference": -0.0910797119140625
+            },
+            "I0DX-dCN9DM": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.01082611083984375,
+              "end_difference": -0.01336669921875
+            },
+            "FbIuv7yPoFc": {
+              "hits": 2,
+              "resolved": true,
+              "start_difference": 36.0462760925293,
+              "end_difference": 35.333839416503906
+            },
+            "c2zLFrMLktI": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": -0.01319122314453125,
+              "end_difference": 0.0117645263671875
+            }
+          },
+          "per_episode": {
+            "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": {
+              "iou": 0.9930407319750104,
+              "hit": true
+            },
+            "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": {
+              "iou": 0.9444398315009757,
+              "hit": true
+            },
+            "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": {
+              "iou": 0.9790482838948568,
+              "hit": true
+            },
+            "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": {
+              "iou": 0.947382663954222,
+              "hit": true
+            },
+            "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": {
+              "iou": 0.9867758750915527,
+              "hit": true
+            },
+            "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": {
+              "iou": 0.0,
+              "hit": false
+            }
+          }
+        },
+        "swapped": {
+          "hits": 3,
+          "episodes": 8,
+          "mean_iou": 0.36570400786238516,
+          "fully_resolved_pairs": 0,
+          "source_results": {
+            "ga8XMB5J-7o": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.14402344822883606,
+              "end_difference": 0.0910797119140625
+            },
+            "I0DX-dCN9DM": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": -0.01082611083984375,
+              "end_difference": 0.01336669921875
+            },
+            "FbIuv7yPoFc": {
+              "hits": 0,
+              "resolved": false,
+              "start_difference": -36.0462760925293,
+              "end_difference": -35.333839416503906
+            },
+            "c2zLFrMLktI": {
+              "hits": 1,
+              "resolved": false,
+              "start_difference": 0.01319122314453125,
+              "end_difference": -0.0117645263671875
+            }
+          },
+          "per_episode": {
+            "79bd59ea54b9c0bd196c1aa4693a4890504e76d7e2f6e4a8a218b437cec0b3d8": {
+              "iou": 0.9937970710652215,
+              "hit": true
+            },
+            "1666e2f39e91d5efdee7bebb9d6d97649e9a43de5edd0b352d5fa8910039e03b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40c24d321be7651d07fb979572a802c10c82613206bdcd9f19a26c351174d7c9": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "40b212736f735096d6455c1fa5cda5d379d840a748feb5c658cd7ed780221958": {
+              "iou": 0.9445392052941461,
+              "hit": true
+            },
+            "749671b66a3c38d8616653273ac445589d3d9dad2cd025831341a5574f760118": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "6f23bef0b4bea00e44fdcd22178aeca6cfeaa20dae545486ab4ece04b9711a3b": {
+              "iou": 0.0,
+              "hit": false
+            },
+            "53620cb15bf636175f3b4c40ff2bfa82a61e830d7df131a2504ad8f1048a604f": {
+              "iou": 0.9872957865397135,
+              "hit": true
+            },
+            "d31b9b61c53dd4c7bc08bc77d6e6698ba9ed5db0b293d1b2d6fcc05d233cd979": {
+              "iou": 0.0,
+              "hit": false
+            }
+          }
+        }
+      },
+      "max_gradient_norm": {
+        "adapter": 11.764246389269829,
+        "head": 91.95346391201019,
+        "answer_input_columns": 0.261046826839447
+      },
+      "answer_input_column_absolute_change": 6.794846057891846,
+      "initial_loss": 1.1424620375037193,
+      "final_loss": 0.23337990045547485
+    }
+  },
+  "charged_seconds": 234.5132157499902,
+  "worker_seconds": 24.513215749990195,
+  "peak_sampled_tree_rss_bytes": 391872512,
+  "source_bindings": 67,
+  "input_bindings": 11,
+  "artifact_bindings": 27,
+  "checked_process_identities": 3,
+  "matching_live_identities": [],
+  "activation_replay_refused": true,
+  "development_scored": false,
+  "confirmation_scored": false
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Selected-source relocation QA, not a complete publication package or fresh dependency installation",
+  "status": "complete",
+  "selected_source_file_count": 105,
+  "selected_source_bytes": 1236674,
+  "checks": [
+    {
+      "name": "video-cli",
+      "returncode": 0,
+      "wall_seconds": 0.11840462498366833,
+      "log": "video-cli.log"
+    },
+    {
+      "name": "video-cache-report-cli",
+      "returncode": 0,
+      "wall_seconds": 0.5049582498613745,
+      "log": "video-cache-report-cli.log"
+    }
+  ],
+  "source_inventory_sha256": "036881cb00070fcd00be80beefd25b8ef2a83be81c8a54b2fb1032344ea2ec9a",
+  "full_source_inventory": "../../outputs/reproduction-audit-20261016/receipt.json",
+  "fresh_dependency_install_tested": false,
+  "full_training_tested": false,
+  "models_loaded": 0,
+  "official_final_scoring": false,
+  "real_human_materials_copied": false
+}

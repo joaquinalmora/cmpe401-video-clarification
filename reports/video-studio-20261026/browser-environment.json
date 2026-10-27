@@ -1,0 +1,20 @@
+{
+  "status": "blocked_by_environment",
+  "tcp": {
+    "status": "refused",
+    "error": "PermissionError: [Errno1] Operation not permitted",
+    "attempt": "outputs/video-studio-tcp-attempt-20261026/server.log"
+  },
+  "fresh_browser": {
+    "status": "launch_failed",
+    "render_log": "web/studio/.hallmark/lint-render-20261026.txt"
+  },
+  "cua": {
+    "iab": "Browser is not available",
+    "browser_inventory": []
+  },
+  "actual_browser_acceptance_passed": false,
+  "successful_screenshots": 0,
+  "prepared_terminal_command": "PYTHONDONTWRITEBYTECODE=1 ../time-series-benchmark/.venv/bin/python -B scripts/verify_studio_browser.py --output outputs/studio-browser-terminal-check-20261026",
+  "alternate_node_runtime_loopback": "EPERM"
+}

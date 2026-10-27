@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "mode": "generated_clip_decode_only_no_weights_or_network",
+  "same_upstream_frame_values": true,
+  "shape": [
+    3,
+    3,
+    224,
+    224
+  ],
+  "tensor_sha256": "49724e9bc362fec6ffaf29655ff34668e871dad175e3b61be95105bd0b37f586",
+  "wall_seconds": 1.952930249972269,
+  "command": ".venv/bin/python -B tests/e2e_intent_decode.py"
+}

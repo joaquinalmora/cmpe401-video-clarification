@@ -1,0 +1,72 @@
+{
+  "status": "complete",
+  "synthetic": false,
+  "labels_released": true,
+  "model_calls": 0,
+  "fits": 0,
+  "planning_control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 0.3928007909562439,
+    "peak_tree_rss_bytes": 36700160,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "14cc5249ca8cd966a46ad9d98cd31181b6d5a00b0aca5ef19a974c33f89953ef",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 60.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "scoring_control": {
+    "status": "complete",
+    "returncode": 0,
+    "termination_reason": null,
+    "error": null,
+    "wall_seconds": 1.3979677909519523,
+    "peak_tree_rss_bytes": 53641216,
+    "cleanup": {
+      "clean": true,
+      "forced": false,
+      "remaining_pids": [],
+      "inspection_errors": []
+    },
+    "config_sha256": "25228a9e87e94761c8a430a5bebaf04f1084390172ae424ffb96c595f915c40e",
+    "qa": false,
+    "backend": "darwin_parent_scoped_libproc",
+    "limits": {
+      "window_seconds": 60.0,
+      "memory_bytes": 3000000000,
+      "cpu_threads": 2
+    }
+  },
+  "plan_lock_sha256": "2328a4674d8d3f8eb1f5352f5de383ee2a88fecc902ee4e03df962fada2c43dc",
+  "scoring_sha256": "9d05bb55ea8b497f7f878c8545455f97d859b8d7c01b03ebdce8ee6c8e02f491",
+  "phase_artifact_sha256": {
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/activation-consumed.json": "89abe27c84f96ce6176125c873789dfda1e81779ced5c8fba76886877fa653ff",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/ledger/plan.json": "08e745800d340300b3beb7c59bd5cee4be9075f34c144732836efc5c5e9fa474",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/config.json": "14cc5249ca8cd966a46ad9d98cd31181b6d5a00b0aca5ef19a974c33f89953ef",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/launch.json": "0bd3b067a90c6f19ab661b85c515aff6eabaad2612e0e4dde7754a6ea0da6125",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/owned-processes.json": "b9befc849e772e8da3318194d4a182512d53194b07237940249119f2fa1e2de8",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/control.json": "930ccc0428fc74750e082af67d0d6498522d0417d448336d1c4657114c4b5395",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/result.json": "d0e61e17852ecdb5312c350c0303c5616b91c6638e6a3c743deee176013328af",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/planning/worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/config.json": "25228a9e87e94761c8a430a5bebaf04f1084390172ae424ffb96c595f915c40e",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/launch.json": "183bf14a71b15aebc4d2e6adea040b0d1e8b920f115e6c86a7b5decf9a09240d",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/owned-processes.json": "21c1190d91cf64113bece22f967d072c6fac983617b0d597f23be7d68ec7cd16",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/control.json": "5e058d8e55ffbd6c67415e57e74f8c1fe94a010f1f64a3efca86b772ce049da7",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/result.json": "9d05bb55ea8b497f7f878c8545455f97d859b8d7c01b03ebdce8ee6c8e02f491",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/question-value-train-audit-main-20261026/scoring/worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "charged_seconds": 181.7907685819082,
+  "ledger_sha256": "185c05a9fa3806d7649af682c65c01aae57d45f115b731f651c6aa26bb4e1f6e",
+  "execution_controller_seconds": 1.9222777080722153
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "Global cosine normalization and half-open window means produce the independent .8/-.2/-1 fixture",
+    "Feature-scored index feeds the actual bounded coordinator; reversed global query reverses relevance",
+    "Token/global confusion, missing dimensions, zero norms, shifted grid and privileged fields are refused"
+  ],
+  "synthetic_fixture": true,
+  "real_model_calls": 0,
+  "real_encoder_calls": 0,
+  "source_sha256": {
+    "scripts/score_long_video_index.py": "9662edefe9b4dac8ec30af7f3d65a8150f9ce6d495d4b9955257b858d07f6b9f",
+    "src/clarify_video/long_video_index.py": "ee5709a0e24eafcf1389d4323eafc422c8953ba950e998877bcb73f6f2bb3245",
+    "tests/e2e_long_video_index.py": "c3e24c7ea0b1ec1ae100e1f878b31f23c80c9072a9e3183cc8e83642e5f2003f"
+  }
+}

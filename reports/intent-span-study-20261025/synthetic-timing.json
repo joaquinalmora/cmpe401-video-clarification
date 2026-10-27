@@ -1,0 +1,15 @@
+{
+  "synthetic_only": true,
+  "bank_size": 2850,
+  "input_dimension": 1550,
+  "parameters": 49764,
+  "paired_updates": 8,
+  "feature_setup_seconds": 0.03287154110148549,
+  "update_seconds": 0.04335191706195474,
+  "linear_1600_update_estimate_seconds": 8.670383412390947,
+  "process_peak_rss_bytes": 325189632,
+  "cpu_threads": 2,
+  "real_data_access": false,
+  "pretrained_models_loaded": false,
+  "scope": "QA estimate only; production remains bounded by390seconds"
+}

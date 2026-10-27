@@ -1,0 +1,22 @@
+{
+  "status": "copied_verbatim",
+  "notices": [
+    {
+      "package": "numpy",
+      "version": "2.5.3",
+      "source": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/lib/python3.12/site-packages/numpy-2.5.3.dist-info/licenses/LICENSE.txt",
+      "destination": "third_party_notices/NUMPY-2.5.3-LICENSE.txt",
+      "sha256": "649a589ab31076e79e9ce62ba24eae9959598124176640dbc95f87bd10f34fcf",
+      "bytes": 46826
+    },
+    {
+      "package": "scipy",
+      "version": "1.18.1",
+      "source": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/lib/python3.12/site-packages/scipy-1.18.1.dist-info/LICENSE.txt",
+      "destination": "third_party_notices/SCIPY-1.18.1-LICENSE.txt",
+      "sha256": "09a1b9e19573045b0784a181cc4bef677039d4f2111631c747bf72b7f19017d4",
+      "bytes": 46848
+    }
+  ],
+  "scope": "installed distribution notices; no dependency binaries or project-wide license assigned"
+}

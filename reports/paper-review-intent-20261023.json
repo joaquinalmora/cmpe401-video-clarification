@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "source": "docs/paper/selective-clarification-20261023-intent.tex",
+  "source_sha256": "fcb72cac5e6677610850185996d7eda4af4beea413f0a1f1270b0ae1aa3a5d2c",
+  "pdf": "output/pdf/selective-clarification-review-20261023-intent.pdf",
+  "pdf_sha256": "ceb2b27c860eceadfaee5525efc71e6864ab71218fa548f98669d792f91f0366",
+  "pages": 6,
+  "double_column": true,
+  "font_points": 10,
+  "rendered_pages_visually_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "overfull_boxes": false,
+  "undefined_citations": false,
+  "change": "Completed real intent audit and matched learning reconciled; all four advancement conditions failed; no confirmation or human-benefit claim.",
+  "historical_versions_preserved": true,
+  "repeated_model_processing_for_paper": false
+}

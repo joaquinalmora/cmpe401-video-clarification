@@ -1,0 +1,18 @@
+{
+  "status": "review_findings_resolved_before_freeze",
+  "reviewer": "Astra /root/video_next_research, oracle gpt-6-astra xhigh",
+  "scope": "new cached study engine/control/worker/supervisor/test/protocol sources only",
+  "findings": [
+    {
+      "issue": "floating per-source thirds could misclassify exact hit ties and 3pp threshold",
+      "resolution": "aggregate integer hit totals; strongest comparator uses rational fractions; gate uses integer cross multiplication"
+    },
+    {
+      "issue": "ordinary filtered comparator description ambiguous",
+      "resolution": "documentation explicitly names ordinary adaptation followed by same feedback filter"
+    }
+  ],
+  "other_launch_blockers": [],
+  "source_only": true,
+  "real_outcomes_reviewed": false
+}
