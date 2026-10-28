@@ -1,6 +1,6 @@
 # M4 execution harness: design for review, October 27, 2026
 
-Status: **reviewed (approve with changes); revisions below are binding; nothing implemented or executed.** It connects the [access-independent study path](nlq-study-path.md) to the existing model stages, so that on access day the work is freeze → scout → run → score. It does not change the [reviewed proposal](long-video-natural-study-proposal-20261027.md), the coordinator, or any of the 42 sources bound by the generated operational stage. Existing stage functions are imported, never edited.
+Status: **reviewed (approve with changes); revisions below are binding. Implemented and synthetic-verified October 27** ([report](../reports/nlq-harness-20261027/summary.md)); no real model or Ego4D data used. It connects the [access-independent study path](nlq-study-path.md) to the existing model stages, so that on access day the work is freeze → scout → run → score. It does not change the [reviewed proposal](long-video-natural-study-proposal-20261027.md), the coordinator, or any of the 42 sources bound by the generated operational stage. Existing stage functions are imported, never edited.
 
 ## Problem
 
@@ -109,4 +109,4 @@ The review approved the design with changes. These revisions override the sectio
 9. **Reuse boundary.** `run_long_video.py` is not reused (it hard-codes the generated source). The harness reuses `scoped_supervision.run_stage`, the compute mutex, the 3 GB sampled cap and the 2-thread limits; ffmpeg runs with `-threads 1`.
 10. **Smoke run and disk.** The real-model smoke run uses a new workspace and a newly generated long, high-resolution source; it never touches the consumed generated-video family. A disk-reserve check is sized to the eligible clips; full-resolution clips may total tens of GB.
 
-**Decision needed from the user before any scout:** the maximum laptop time for the main run.
+**User decision (October 27): the main-run maximum is 4 hours** of laptop time, fixed before any scout. If the scout projects beyond it, the study closes at feasibility; the cohort is not shrunk and the cap is not raised.

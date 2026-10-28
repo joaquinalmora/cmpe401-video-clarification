@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "checks": [
+    "scout: exact 540p CFR30 prefixes from long/high-res/nonzero-start clips, short clip mapped, plan record before windows",
+    "costs: per-stage physical record, shared preparation once, logical per policy with failed work, max-based projection",
+    "workers cannot open the scorer input; a started stage that fails is failed, not unattempted; activation single-use",
+    "a failed pre-stage environment probe stops the run without recording model failures",
+    "a supervisor refusal before launch ends the run cleanly; nothing that never started is recorded as failed",
+    "gross cap leaves remaining sources unattempted",
+    "full synthetic run: batch plan equals per-source records; harness outputs lock and score through the study path"
+  ],
+  "synthetic_stage_backends": true,
+  "real_model_calls": 0,
+  "ego4d_data_used": false,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_nlq_harness.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/nlq-harness-QA-20261027",
+    "--tokenizer-dir",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip"
+  ]
+}
