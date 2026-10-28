@@ -21,8 +21,9 @@ WINDOWS = [[0, 150], [120, 270], [240, 300]]
 POLICIES = {'coarse2': ('coarse', 2), 'uniform2': ('uniform', 2), 'exhaustive3': ('uniform', 3)}
 THRESHOLDS = {'iou_0_3': .3, 'iou_0_5': .5, 'iou_0_7': .7}
 BOOTSTRAP_SEED, BOOTSTRAP_RESAMPLES = 40120261027, 10000
-DISPOSITIONS = ['missing_clip', 'missing_query', 'empty_query', 'query_too_long', 'clip_too_short',
-                'invalid_annotation', 'inconsistent_mapping', 'target_outside_prefix', 'eligible']
+DISPOSITIONS = ['missing_clip', 'missing_query', 'empty_query', 'query_too_long', 'query_over_token_limit',
+                'clip_too_short', 'invalid_annotation', 'inconsistent_mapping', 'target_outside_prefix', 'eligible']
+TOKEN_LIMIT = 30  # CLIP BPE content tokens accepted by long_video_model's frozen text recipe
 MEDIA_FAILURES = ['acquisition', 'decode', 'decoded_duration_short']
 
 
@@ -57,7 +58,7 @@ def _groups(release):
     return groups
 
 
-def _screen(source_id, clips):
+def _screen(source_id, clips, count_tokens):
     row = dict(source_id=source_id, clip_uid=None, query_id=None, disposition=None)
     if not clips:
         return row | dict(disposition='missing_clip'), None
@@ -74,6 +75,8 @@ def _screen(source_id, clips):
         return row | dict(disposition='empty_query'), None
     if len(text) > 500:  # long_video coordinator query limit
         return row | dict(disposition='query_too_long'), None
+    if count_tokens(text) > TOKEN_LIMIT:  # no truncation and no replacement query
+        return row | dict(disposition='query_over_token_limit'), None
     bounds = [clip[k] for k in ['clip_start_sec', 'clip_end_sec', 'video_start_sec', 'video_end_sec']]
     target = [q.get(k) for k in ['clip_start_sec', 'clip_end_sec', 'video_start_sec', 'video_end_sec']]
     if not all(map(_finite, bounds)):
@@ -100,13 +103,13 @@ FIELDS = dict(
     query=['clip_start_sec', 'clip_end_sec', 'video_start_sec', 'video_end_sec', 'query', 'template'])
 
 
-def schema_report(release, annotation_sha256):
+def schema_report(release, annotation_sha256, count_tokens):
     """Aggregate pre-freeze structure check; emits counts only, never identities, text or targets."""
     present = {level: dict.fromkeys(fields, 0) for level, fields in FIELDS.items()}
     counts = dict(videos=0, clips=0, annotations=0, queries=0, clip_start_nonzero=0, clips_at_least_prefix=0,
                   clip_mapping_residual_over_tolerance=0, query_mapping_residual_over_tolerance=0,
                   blank_or_missing_query_text=0, nonfinite_query_timestamps=0,
-                  duplicate_annotation_uids_within_clip=0, videos_missing_split=0)
+                  duplicate_annotation_uids_within_clip=0, videos_missing_split=0, queries_over_token_limit=0)
     splits = {}
 
     def seen(level, value):
@@ -137,6 +140,8 @@ def schema_report(release, annotation_sha256):
                     seen('query', q)
                     text = q.get('query')
                     counts['blank_or_missing_query_text'] += not isinstance(text, str) or not text.strip()
+                    if isinstance(text, str) and text.strip():
+                        counts['queries_over_token_limit'] += count_tokens(text) > TOKEN_LIMIT
                     times = [q.get(k) for k in ['clip_start_sec', 'clip_end_sec', 'video_start_sec', 'video_end_sec']]
                     if not all(map(_finite, times)) or not all(map(_finite, bounds)):
                         counts['nonfinite_query_timestamps'] += 1
@@ -144,10 +149,10 @@ def schema_report(release, annotation_sha256):
                         counts['query_mapping_residual_over_tolerance'] += 1
     return dict(scope=SCOPE + '/schema-report', annotation_sha256=annotation_sha256,
                 release_version=release.get('version'), top_level_keys=sorted(release), splits=splits,
-                mapping_tolerance_seconds=MAPPING_TOLERANCE, field_presence=present, **counts)
+                mapping_tolerance_seconds=MAPPING_TOLERANCE, token_limit=TOKEN_LIMIT, field_presence=present, **counts)
 
 
-def prepare(release, annotation_sha256, release_label, excluded):
+def prepare(release, annotation_sha256, release_label, excluded, count_tokens, tokenizer_identity):
     """Freeze 100 sources by identity hash, screen them and split method/scorer inputs."""
     if not isinstance(release_label, str) or not release_label.strip():
         raise ValueError('Pinned release label required')
@@ -157,10 +162,11 @@ def prepare(release, annotation_sha256, release_label, excluded):
     freeze = dict(scope=SCOPE, release_label=release_label, release_version=release.get('version'),
                   annotation_sha256=annotation_sha256, exclusions_sha256=sha(excluded),
                   exclusions=len(excluded), exclusions_matched=len(set(excluded) & set(groups)),
-                  universe_sources=len(groups), permissible_sources=len(permissible))
+                  universe_sources=len(groups), permissible_sources=len(permissible),
+                  tokenizer=tokenizer_identity | dict(token_limit=TOKEN_LIMIT))
     if len(permissible) < POOL_SOURCES:
         return dict(freeze=freeze | dict(status='closed_unsupported_universe'))
-    screened = [_screen(source, groups[source]) for source in permissible[:POOL_SOURCES]]
+    screened = [_screen(source, groups[source], count_tokens) for source in permissible[:POOL_SOURCES]]
     rows = [row for row, _ in screened]
     counts = {d: sum(r['disposition'] == d for r in rows) for d in DISPOSITIONS}
     screening = dict(scope=SCOPE, rows=rows)

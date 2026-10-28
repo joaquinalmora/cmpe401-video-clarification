@@ -2,7 +2,7 @@
   "status": "passed",
   "checks": [
     "aggregate schema report checks coordinate/mapping assumptions without identities, query text or targets",
-    "100 identity-hashed sources, clip/query choices, exclusions and all 8 dispositions match an independent reimplementation",
+    "100 identity-hashed sources, clip/query choices, exclusions and all 9 dispositions (incl. 30-token limit) match an independent reimplementation",
     "method manifest carries only identities, query and fixed [0,300] prefix; targets stay in scorer input",
     "choices are invariant to file order, annotation order, query text and target edits",
     "99 permissible sources and 29 eligible rows close without redraw, keeping the screening table",
@@ -15,7 +15,7 @@
   "real_model_calls": 0,
   "ego4d_data_used": false,
   "command": [
-    "/opt/homebrew/opt/python@3.12/bin/python3.12",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
     "-B",
     "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_nlq_study.py",
     "--output",

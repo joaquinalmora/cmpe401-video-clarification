@@ -25,7 +25,7 @@ These follow the proposal's intent but are not stated in it word for word:
 
 - **Query identity:** `annotation_uid + '/' + index` within that annotation's `language_queries`.
 - **Coordinates:** a clip must start at clip time 0 and agree with its canonical-video mapping within one frame (1/30 s), at clip and query level; otherwise `inconsistent_mapping`. Run `schema-report` on the actual release first. If it shows these assumptions do not hold for the release as a whole, revise the rule from aggregate structure before `prepare`, never after seeing per-source dispositions or outcomes.
-- **Query text:** missing or blank is `empty_query`; over 500 characters (the coordinator limit) is `query_too_long`. Nonfinite clip bounds are `invalid_annotation`. Every video must carry `split: val`.
+- **Query text:** missing or blank is `empty_query`; over 500 characters (the coordinator limit) is `query_too_long`; over 30 CLIP BPE content tokens is `query_over_token_limit`, with no truncation or replacement. That rule was frozen October 27 after the [harness design review](nlq-execution-harness-design-20261027.md). `schema-report` and `prepare` take `--tokenizer-dir` (vendored Moment-DETR `run_on_video/clip` at `b7e553ac`), load the tokenizer by file path without PyTorch, and bind its source and vocabulary hashes plus the `ftfy`/`regex` versions. Run them with the model environment's interpreter. Nonfinite clip bounds are `invalid_annotation`. Every video must carry `split: val`.
 - **Duration and media:** the cohort freezes before download, so screening uses annotated clip duration. Media failures at `plan` have a fixed stage (`acquisition`, `decode`, `decoded_duration_short`) and count as misses for every policy in the planned eligible denominator.
 - **Coarse failure:** coarse-two fails (a miss) while uniform-two and exhaustive-three proceed; an unattempted coarse stage leaves coarse-two unattempted.
 - **Window outcomes:** any failed selected window fails that policy; otherwise any unattempted selected window leaves it unattempted. This does not depend on window order.
@@ -52,7 +52,7 @@ From the independent review; none blocks waiting for access:
 ## Verification
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3.12 -B tests/e2e_nlq_study.py --output outputs/nlq-study-QA-NEW
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/e2e_nlq_study.py --output outputs/nlq-study-QA-NEW --tokenizer-dir vendor/moment_detr/run_on_video/clip
 ```
 
 Nine process groups, including the review's regression cases (unattempted coarse stage, order-independent window failure, extra plan fields, forged freeze, failure-inclusive cost), on a public-schema synthetic fixture: [receipt](../reports/nlq-study-preparation-20261027/summary.md). The fixture is not Ego4D data and says nothing about eligibility rates, cost or localization quality.

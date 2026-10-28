@@ -5,6 +5,8 @@ Each stage verifies the hashes recorded by its predecessor before reading on.
 """
 import argparse
 import hashlib
+import importlib.metadata
+import importlib.util
 import json
 from pathlib import Path
 import sys
@@ -57,6 +59,20 @@ def save(directory, name, value):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def tokenizer(directory):
+    """The vendored CLIP BPE tokenizer, loaded by file path so PyTorch is never imported."""
+    directory = readable(directory)
+    source, vocab = directory / 'simple_tokenizer.py', directory / 'bpe_simple_vocab_16e6.txt.gz'
+    spec = importlib.util.spec_from_file_location('cmpe401_clip_simple_tokenizer', source)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    encoder = module.SimpleTokenizer(bpe_path=str(vocab))
+    identity = dict(simple_tokenizer_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                    bpe_vocab_sha256=hashlib.sha256(vocab.read_bytes()).hexdigest(),
+                    packages={name: importlib.metadata.version(name) for name in ['ftfy', 'regex']})
+    return (lambda text: len(encoder.encode(text))), identity
+
+
 def frozen(prepared):
     freeze, digest = load(prepared / 'freeze.json')
     if freeze['status'] != 'eligible_cohort_frozen':
@@ -70,9 +86,11 @@ def main():
     commands = parser.add_subparsers(dest='command', required=True)
     command = commands.add_parser('schema-report')
     command.add_argument('--annotations', type=Path, required=True)
+    command.add_argument('--tokenizer-dir', type=Path, required=True)
     command.add_argument('--output', type=Path, required=True)
     command = commands.add_parser('prepare')
     command.add_argument('--annotations', type=Path, required=True)
+    command.add_argument('--tokenizer-dir', type=Path, required=True)
     command.add_argument('--release', required=True)
     command.add_argument('--exclusions', type=Path, required=True)
     command.add_argument('--output', type=Path, required=True)
@@ -109,7 +127,8 @@ def main():
         return
     if args.command == 'schema-report':
         release, digest = load(args.annotations)
-        result = nlq_study.schema_report(release, digest)
+        count_tokens, _ = tokenizer(args.tokenizer_dir)
+        result = nlq_study.schema_report(release, digest, count_tokens)
         output = fresh(args.output)
         save(output, 'schema-report.json', result)
         print(json.dumps(dict(status='written', output=str(output), real_model_calls=0)))
@@ -117,7 +136,8 @@ def main():
     if args.command == 'prepare':
         release, digest = load(args.annotations)
         excluded, _ = load(args.exclusions)
-        result = nlq_study.prepare(release, digest, args.release, excluded)
+        count_tokens, identity = tokenizer(args.tokenizer_dir)
+        result = nlq_study.prepare(release, digest, args.release, excluded, count_tokens, identity)
         output = fresh(args.output)
         freeze = result['freeze']
         for key, name in [('screening', 'screening.json'), ('manifest', 'method-manifest.json'),

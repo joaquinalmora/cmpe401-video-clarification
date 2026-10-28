@@ -19,5 +19,15 @@ jobs:
         run: python -B run.py test
       - name: long-video coordinator E2E
         run: python -B tests/e2e_long_video.py --output "$PWD/outputs/ci-long-video"
+      - name: fetch the pinned CLIP tokenizer (Moment-DETR b7e553ac, MIT) and check its hashes
+        run: |
+          mkdir -p "$RUNNER_TEMP/clip"
+          base=https://raw.githubusercontent.com/jayleicn/moment_detr/b7e553ac3b0c898ee6b85e03ee507c064eab89ca/run_on_video/clip
+          curl -sfL "$base/simple_tokenizer.py" -o "$RUNNER_TEMP/clip/simple_tokenizer.py"
+          curl -sfL "$base/bpe_simple_vocab_16e6.txt.gz" -o "$RUNNER_TEMP/clip/bpe_simple_vocab_16e6.txt.gz"
+          cd "$RUNNER_TEMP/clip" && sha256sum -c - <<'SUMS'
+          d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad  simple_tokenizer.py
+          924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a  bpe_simple_vocab_16e6.txt.gz
+          SUMS
       - name: M4 NLQ study-path E2E (synthetic public-schema fixture)
-        run: python -B tests/e2e_nlq_study.py --output "$PWD/outputs/ci-nlq-study"
+        run: python -B tests/e2e_nlq_study.py --output "$PWD/outputs/ci-nlq-study" --tokenizer-dir "$RUNNER_TEMP/clip"

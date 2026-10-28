@@ -16,7 +16,11 @@ model, media or credential is an input. Failure cases written before the code:
 - outputs are overwritten, inputs mutated, or the download plan contains
   secrets or executes anything;
 - the pre-freeze schema report leaks identities, query text or targets, or
-  hides clip-coordinate/mapping assumptions that would close every source.
+  hides clip-coordinate/mapping assumptions that would close every source;
+- a query over the CLIP 30-token limit is screened eligible, truncated or
+  replaced, or the tokenizer identity is not bound in the freeze.
+Run with the model environment's interpreter (ftfy, regex) and pass the vendored
+CLIP tokenizer directory as the first argument's companion --tokenizer-dir.
 """
 import argparse
 import copy
@@ -30,6 +34,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CLI = ROOT / 'scripts/nlq_study.py'
+LONG = 'where did i put the ' + 'very ' * 40 + 'small cup?'  # over 30 CLIP BPE tokens, under 500 characters
 NS = 'CMPE401-M4-v1/'
 
 
@@ -61,6 +66,8 @@ def fixture(count, excluded, eligible_limit=None):
         i = rank.get(video, 200)
         kind = ['missing_clip', 'missing_query', 'empty_query', 'clip_too_short', 'invalid_annotation',
                 'inconsistent_mapping', 'target_outside_prefix', 'target_outside_prefix'][i] if i < 8 else 'eligible'
+        if i == 14:
+            kind = 'query_over_token_limit'
         if eligible_limit is not None and i >= 8 + eligible_limit and i < 100:
             kind = 'target_outside_prefix'
         if kind == 'missing_clip':
@@ -92,6 +99,8 @@ def fixture(count, excluded, eligible_limit=None):
             target[q] = query(10, 20) | dict(video_start_sec=1005.0)
         elif kind == 'target_outside_prefix':
             target[q] = query(295, 305) if i == 6 else query(301, 320)
+        elif kind == 'query_over_token_limit':
+            target[q] = query(10, 20, text=LONG)
         else:
             start = 10 + i if i % 2 == 0 else 150 + i  # wholly inside window 0 or window 1 only
             target[q] = query(start, start + 20, text='where was the cup %d?' % i)
@@ -101,7 +110,7 @@ def fixture(count, excluded, eligible_limit=None):
     return release, frozen, expected
 
 
-def run(output):
+def run(output, tokenizer):
     output.mkdir(parents=True, exist_ok=False)
     checks = []
 
@@ -127,7 +136,7 @@ def run(output):
     release, frozen, expected = fixture(130, excluded)
     annotations, exclusions = write('nlq_val.json', release), write('exclusions.json', excluded)
     before = digest(annotations)
-    invoke('schema', 'schema-report', '--annotations', annotations, '--output', output / 'schema')
+    invoke('schema', 'schema-report', '--annotations', annotations, '--tokenizer-dir', tokenizer, '--output', output / 'schema')
     report = load(output / 'schema/schema-report.json')
     assert report['videos'] == 130 and report['clips'] == 129 + 2 * 6 and report['clip_start_nonzero'] == 0
     assert report['queries'] == 4 * report['clips'] - 4 and report['blank_or_missing_query_text'] == 1
@@ -135,10 +144,11 @@ def run(output):
     assert report['annotation_sha256'] == before and report['top_level_keys'] == sorted(release)
     raw = (output / 'schema/schema-report.json').read_text()
     assert 'synthetic-video' not in raw and 'cup' not in raw and 'annotation_uid' in raw
+    assert report['queries_over_token_limit'] == 1 and report['token_limit'] == 30
     checks.append('aggregate schema report checks coordinate/mapping assumptions without identities, query text or targets')
     prep = output / 'prepared'
     invoke('prepare', 'prepare', '--annotations', annotations, '--release', 'v2-synthetic',
-           '--exclusions', exclusions, '--output', prep)
+           '--exclusions', exclusions, '--tokenizer-dir', tokenizer, '--output', prep)
     assert digest(annotations) == before
     freeze, screening = load(prep / 'freeze.json'), load(prep / 'screening.json')
     manifest, scorer = load(prep / 'method-manifest.json'), load(prep / 'scorer-input.json')
@@ -148,10 +158,15 @@ def run(output):
         kind, clip_uid, query_id = expected[row['source_id']]
         assert (row['disposition'], row['clip_uid'], row['query_id']) == (kind, clip_uid, query_id), row
     counts = freeze['disposition_counts']
-    assert counts['eligible'] == 92 and counts['target_outside_prefix'] == 2 and sum(counts.values()) == 100
+    assert counts['eligible'] == 91 and counts['query_over_token_limit'] == 1 and counts['target_outside_prefix'] == 2
+    assert sum(counts.values()) == 100 and LONG not in json.dumps(manifest)
+    vendor = Path(tokenizer)
+    assert freeze['tokenizer']['simple_tokenizer_sha256'] == digest(vendor / 'simple_tokenizer.py')
+    assert freeze['tokenizer']['bpe_vocab_sha256'] == digest(vendor / 'bpe_simple_vocab_16e6.txt.gz')
+    assert freeze['tokenizer']['token_limit'] == 30 and set(freeze['tokenizer']['packages']) == {'ftfy', 'regex'}
     assert freeze['method_manifest_sha256'] == digest(prep / 'method-manifest.json')
     assert freeze['scorer_input_sha256'] == digest(prep / 'scorer-input.json')
-    checks.append('100 identity-hashed sources, clip/query choices, exclusions and all 8 dispositions match an independent reimplementation')
+    checks.append('100 identity-hashed sources, clip/query choices, exclusions and all 9 dispositions (incl. 30-token limit) match an independent reimplementation')
 
     text = json.dumps(manifest)
     assert all(set(r) == {'source_id', 'clip_uid', 'query_id', 'query', 'prefix'} for r in manifest['rows'])
@@ -171,7 +186,7 @@ def run(output):
                     q.update(query=q['query'][::-1] if q['query'].strip() else q['query'],
                              clip_start_sec=q['clip_start_sec'] + 1, video_start_sec=q['video_start_sec'] + 1)
     invoke('prepare-shuffled', 'prepare', '--annotations', write('shuffled.json', shuffled), '--release', 'v2-synthetic',
-           '--exclusions', exclusions, '--output', output / 'shuffled')
+           '--exclusions', exclusions, '--tokenizer-dir', tokenizer, '--output', output / 'shuffled')
     again = load(output / 'shuffled/screening.json')
     assert [(r['source_id'], r['clip_uid'], r['query_id']) for r in again['rows']] == \
            [(r['source_id'], r['clip_uid'], r['query_id']) for r in screening['rows']]
@@ -180,13 +195,13 @@ def run(output):
     size = next(n for n in range(99, 130) if n - sum(int(v[-3:]) < n for v in excluded) == 99)
     small, _, _ = fixture(size, excluded)
     invoke('prepare-unsupported', 'prepare', '--annotations', write('small.json', small), '--release', 'v2-synthetic',
-           '--exclusions', exclusions, '--output', output / 'unsupported')
+           '--exclusions', exclusions, '--tokenizer-dir', tokenizer, '--output', output / 'unsupported')
     closed = load(output / 'unsupported/freeze.json')
     assert closed['status'] == 'closed_unsupported_universe' and closed['permissible_sources'] == 99
     assert not (output / 'unsupported/method-manifest.json').exists() and not (output / 'unsupported/scorer-input.json').exists()
-    thin, _, _ = fixture(130, excluded, eligible_limit=29)
+    thin, _, _ = fixture(130, excluded, eligible_limit=30)  # rank 14 is over the token limit: 29 eligible
     invoke('prepare-thin', 'prepare', '--annotations', write('thin.json', thin), '--release', 'v2-synthetic',
-           '--exclusions', exclusions, '--output', output / 'thin')
+           '--exclusions', exclusions, '--tokenizer-dir', tokenizer, '--output', output / 'thin')
     closed = load(output / 'thin/freeze.json')
     assert closed['status'] == 'closed_insufficient_eligible' and closed['disposition_counts']['eligible'] == 29
     assert (output / 'thin/screening.json').exists() and not (output / 'thin/method-manifest.json').exists()
@@ -308,7 +323,7 @@ def run(output):
     commands = load(output / 'download-plan/commands.json')
     uid_file = output / 'download-plan/clip-uids.txt'
     uids = uid_file.read_text().split()
-    assert commands['executed'] is False and uids == [r['clip_uid'] for r in manifest['rows']] and len(uids) == 92
+    assert commands['executed'] is False and uids == [r['clip_uid'] for r in manifest['rows']] and len(uids) == 91
     annotations_cmd, clips_cmd = commands['commands']
     assert annotations_cmd[annotations_cmd.index('--datasets') + 1] == 'annotations'
     assert annotations_cmd[annotations_cmd.index('--benchmarks') + 1] == 'EM', 'NLQ ships under the EM benchmark'
@@ -327,4 +342,7 @@ def run(output):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
-    print(json.dumps(run(parser.parse_args().output.resolve()), indent=2))
+    parser.add_argument('--tokenizer-dir', type=Path, required=True,
+                        help='vendored CLIP tokenizer directory (Moment-DETR run_on_video/clip at b7e553ac)')
+    args = parser.parse_args()
+    print(json.dumps(run(args.output.resolve(), args.tokenizer_dir.resolve()), indent=2))
