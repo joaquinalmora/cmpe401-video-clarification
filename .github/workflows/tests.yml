@@ -1,0 +1,23 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  regressions:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # CPU-only PyTorch builds of the locked versions; no model weights, media or annotations are needed.
+      - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple -r requirements.lock.txt
+      - name: required regressions
+        run: python -B run.py test
+      - name: long-video coordinator E2E
+        run: python -B tests/e2e_long_video.py --output "$PWD/outputs/ci-long-video"
+      - name: M4 NLQ study-path E2E (synthetic public-schema fixture)
+        run: python -B tests/e2e_nlq_study.py --output "$PWD/outputs/ci-nlq-study"
