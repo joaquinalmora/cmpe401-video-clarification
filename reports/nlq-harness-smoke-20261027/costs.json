@@ -1,0 +1,81 @@
+{
+  "physical": {
+    "stages": [
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "prefix",
+        "status": "complete",
+        "wall_seconds": 58.64573612500044,
+        "peak_rss_bytes": 785580032
+      },
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "coarse",
+        "status": "complete",
+        "wall_seconds": 11.164233874999809,
+        "peak_rss_bytes": 1483341824
+      },
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "media",
+        "status": "complete",
+        "wall_seconds": 81.18106383400027,
+        "peak_rss_bytes": 167182336
+      },
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "retrieve-0",
+        "status": "complete",
+        "wall_seconds": 6.921447084000647,
+        "peak_rss_bytes": 1668202496
+      },
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "retrieve-1",
+        "status": "complete",
+        "wall_seconds": 6.4757245410000905,
+        "peak_rss_bytes": 1667399680
+      },
+      {
+        "source_id": "synthetic-video-090",
+        "stage": "retrieve-2",
+        "status": "complete",
+        "wall_seconds": 4.291863334000482,
+        "peak_rss_bytes": 1568227328
+      }
+    ],
+    "total_seconds": 168.68006879300174
+  },
+  "common_preparation_seconds": 58.99848637500054,
+  "logical": {
+    "coarse2": {
+      "seconds": 128.73165123783497,
+      "coarse_seconds": 11.164233874999809,
+      "fine_calls": 2,
+      "failed_seconds": 0.0
+    },
+    "uniform2": {
+      "seconds": 117.56741736283516,
+      "coarse_seconds": 0.0,
+      "fine_calls": 2,
+      "failed_seconds": 0.0
+    },
+    "exhaustive3": {
+      "seconds": 157.86858516800203,
+      "coarse_seconds": 0.0,
+      "fine_calls": 3,
+      "failed_seconds": 0.0
+    }
+  },
+  "media_apportionment": "window media wall time apportioned by window-seconds (150/150/60 of 360); reconstructed",
+  "scout_projection": {
+    "max_source_seconds": 169.03281904300184,
+    "remaining_sources": 90,
+    "safety_factor": 1.5,
+    "projected_seconds": 22819.43057080525,
+    "main_run_seconds": 14400,
+    "max_stage_ceiling_fraction": 0.6765088652833355,
+    "ceiling_fraction_limit": 0.6,
+    "feasible": false
+  }
+}

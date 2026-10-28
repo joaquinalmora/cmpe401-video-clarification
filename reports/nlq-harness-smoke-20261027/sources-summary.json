@@ -1,0 +1,27 @@
+[
+  {
+    "source_id": "synthetic-video-090",
+    "media": {
+      "status": "acquired",
+      "video_sha256": "76e0af1b2cb7361686a93fb8741212d24dbd113c90033f87c66c3560629b3e06"
+    },
+    "coarse": {
+      "status": "complete",
+      "encoder_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+    },
+    "windows": {
+      "0": {
+        "status": "complete",
+        "candidates": 10
+      },
+      "1": {
+        "status": "complete",
+        "candidates": 10
+      },
+      "2": {
+        "status": "complete",
+        "candidates": 10
+      }
+    }
+  }
+]

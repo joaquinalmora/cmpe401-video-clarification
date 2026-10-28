@@ -110,3 +110,29 @@ The review approved the design with changes. These revisions override the sectio
 10. **Smoke run and disk.** The real-model smoke run uses a new workspace and a newly generated long, high-resolution source; it never touches the consumed generated-video family. A disk-reserve check is sized to the eligible clips; full-resolution clips may total tens of GB.
 
 **User decision (October 27): the main-run maximum is 4 hours** of laptop time, fixed before any scout. If the scout projects beyond it, the study closes at feasibility; the cohort is not shrunk and the cap is not raised.
+
+## Amendment A — prefix size and preset (October 27, before any freeze or Ego4D data)
+
+This replaces revision 2's **540 px short side and x264 `medium`** with a **288 px short side and x264 `veryfast`**, keeping CRF 18 and `yuv420p`. The independent review approved it with changes.
+
+**Evidence:** the first real-model smoke run on a generated 1080p30 clip ([report](../reports/nlq-harness-smoke-20261027/summary.md); `costs.json` SHA256 `1ddaf3270e3fcdf9876d6afeb11597713c5849e898b44aedaf75c9a1ee7ef5cc`):
+- window media took 81.2 s, 68% of its ceiling;
+- the cohort projection was about 6.3 h, over the user's 4 h maximum.
+
+**Why it is safe for the models:** both resize the short side to 224 and centre-crop a 224 square, in the coarse recipe and in Moment-DETR's `data_utils.py:125-159`. The field of view is unchanged at any prefix size.
+
+**Why 288 rather than 256:** 288 gives exact even widths for 16:9 (512) and 4:3 (384) sources, where 256 rounds 16:9 to 456 (about 0.2% stretch). It costs 1.27× the pixels of 256, and still only 28% of 540.
+
+**Disclosed effects:**
+- 4:2:0 chroma at 288 is 144 px, below the 224 input.
+- Windows are re-encoded once more by the frozen script (a third generation).
+- The earlier "matches Ego4D 540ss" rationale no longer applies.
+
+**No Ego4D data, annotations or outcomes had been seen.** Frozen scripts are unchanged.
+
+**Pass criteria for the second smoke run, fixed before it runs.** The source is a generated 1920×1080, 30 fps, 1200 s clip (the longest Ego4D canonical clip length) with a nonzero start. It passes only if all three hold:
+1. window media takes ≤ 72 s;
+2. every stage stays ≤ 60% of its ceiling;
+3. the scout-style projection is ≤ 4 h.
+
+If any criterion fails, there is no further tuning loop. The options are then closing M4 at feasibility, or a disclosed acquisition change made before the scout (Ego4D's downscaled rendition), decided with review.

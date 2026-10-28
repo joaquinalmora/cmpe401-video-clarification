@@ -3,7 +3,7 @@
 Synthetic stage backends over the public-schema NLQ fixture and generated media
 (long, high-resolution, nonzero-start). Ways the harness could fail:
 - a prefix is not exactly 9000 CFR30 frames from time 0, exceeds 1920x1080 or
-  200 MB, or is not downscaled to the fixed 540 px short side;
+  200 MB, or is not downscaled to the fixed 288 px short side (Amendment A);
 - a short or missing clip is not mapped to decoded_duration_short/acquisition;
 - a source's windows run before its per-source plan record exists, or the batch
   nlq plan differs from those records;
@@ -85,14 +85,15 @@ def run(output, tokenizer):
     assert short['media'] == dict(status='failed', stage='decoded_duration_short', reason=short['media']['reason'])
     prefix = load(scout / first['directory'] / 'prefix/result.json')
     assert prefix['frames'] == 9000 and prefix['first_pts'] == 0 and prefix['duration'] == 300
-    assert min(prefix['width'], prefix['height']) == 540 and prefix['bytes'] < 200_000_000
+    assert (prefix['width'], prefix['height']) == (512, 288) and prefix['bytes'] < 200_000_000  # Amendment A
+    assert prefix['preset'] == 'veryfast' and prefix['pixel_format'] == 'yuv420p' and prefix['crf'] == 18
     assert prefix['source_probe']['start_time'] == 1.5 and prefix['source_probe']['width'] == 1920
     events = [e['event'] for e in load(scout / 'events.json') if e['source_id'] == rows[0]['source_id']]
     assert events.index('plan-record') < events.index('media') < events.index('retrieve-0'), events
     assert all(load(scout / s['directory'] / f'retrieve-{w}/control.json')['status'] == 'complete'
                for s in [first, second] for w in range(3))
     assert all(clip_hashes[p.name] == hashlib.sha256(p.read_bytes()).hexdigest() for p in clips.iterdir())
-    checks.append('scout: exact 540p CFR30 prefixes from long/high-res/nonzero-start clips, short clip mapped, plan record before windows')
+    checks.append('scout: exact 288p CFR30 prefixes from long/high-res/nonzero-start clips, short clip mapped, plan record before windows')
 
     costs = load(scout / 'costs.json')
     assert costs['physical']['stages'] and costs['common_preparation_seconds'] > 0

@@ -27,14 +27,17 @@ DESIGN = ROOT / 'docs/nlq-execution-harness-design-20261027.md'
 CEILINGS = dict(prefix=240, coarse=120, media=120, retrieve=120)
 SCOUT_CEILING_FRACTION, SAFETY_FACTOR, MAIN_RUN_SECONDS = .6, 1.5, 4 * 3600  # user-fixed before any scout
 PREFIX_FILTER = ("fps=30:start_time=0:round=near,trim=end_frame=9000,setpts=N/(30*TB),"
-                 "scale=w='if(gte(iw,ih),-2,540)':h='if(gte(iw,ih),540,-2)':flags=bicubic")
+                 "scale=w='if(gte(iw,ih),-2,288)':h='if(gte(iw,ih),288,-2)':flags=bicubic")  # design Amendment A
+PREFIX_SHORT_SIDE, PREFIX_PRESET, PREFIX_PIXEL_FORMAT = 288, 'veryfast', 'yuv420p'
 POLICIES = {'coarse2': ('coarse', 2), 'uniform2': ('uniform', 2), 'exhaustive3': ('uniform', 3)}
 SCENARIOS = ['normal', 'probe-scorer']
 DISK_RESERVE = 5_000_000_000
 
 
 def sha(path):
-    return supervisor.digest(Path(path))
+    """Streaming SHA256: clips can be several GB, and reading one whole would breach the 3 GB tree cap."""
+    with Path(path).open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
 def read(path):
@@ -438,16 +441,17 @@ def prefix_stage(directory, job, m):
         raise ValueError('Clip bytes changed after verification')
     output = directory / 'prefix.mp4'
     command = ['ffmpeg', '-v', 'error', '-nostdin', '-threads', '1', '-i', str(clip), '-map', '0:v:0', '-vf', m['prefix_filter'],
-               '-an', '-fps_mode', 'passthrough', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p',
+               '-an', '-fps_mode', 'passthrough', '-c:v', 'libx264', '-preset', PREFIX_PRESET, '-crf', '18', '-pix_fmt', PREFIX_PIXEL_FORMAT,
                '-threads', '1', '-filter_threads', '1', '-movflags', '+faststart', str(output)]
     subprocess.run(command, check=True, capture_output=True)
     result = probe(output, count=True)
     if (result['frames'] != 9000 or abs(result['duration'] - 300) > 1e-6 or result['start_time'] != 0 or
-            min(result['width'], result['height']) != 540 or output.stat().st_size >= 200_000_000):
-        raise ValueError('Prefix is not an exact 9000-frame 540p CFR30 derivative: %s' % result)
+            min(result['width'], result['height']) != PREFIX_SHORT_SIDE or output.stat().st_size >= 200_000_000):
+        raise ValueError('Prefix is not an exact 9000-frame %dp CFR30 derivative: %s' % (PREFIX_SHORT_SIDE, result))
     write(directory / 'result.json', dict(status='complete', path=str(output), sha256=sha(output), bytes=output.stat().st_size,
           frames=result['frames'], first_pts=result['start_time'], duration=round(result['duration'], 6),
-          width=result['width'], height=result['height'], source_probe=job['source_probe'], command=command,
+          width=result['width'], height=result['height'], short_side=PREFIX_SHORT_SIDE, preset=PREFIX_PRESET,
+          pixel_format=PREFIX_PIXEL_FORMAT, crf=18, source_probe=job['source_probe'], command=command,
           tools=m['tools'], real_model_calls=0))
 
 
