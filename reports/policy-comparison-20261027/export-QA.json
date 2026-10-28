@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "pools equal the study path's coordinator pools per locked plan record; deterministic; cohort directory never opened",
+    "refuses an unfinished workspace, a source without acquired media and overwriting"
+  ],
+  "synthetic_stage_backends": true,
+  "real_model_calls": 0,
+  "command": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/.venv/bin/python",
+    "-B",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/tests/e2e_policy_comparison_export.py",
+    "--output",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/policy-comparison-QA-20261027",
+    "--tokenizer-dir",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/vendor/moment_detr/run_on_video/clip"
+  ]
+}

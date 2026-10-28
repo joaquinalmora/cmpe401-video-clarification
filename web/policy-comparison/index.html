@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Compare three ways to search the same five-minute video: which windows each searched, what each found and what each cost.">
+  <title>Moment | Search policy comparison</title>
+  <style>__VIEW_CSS__</style>
+</head>
+<body data-state="loading">
+  <a class="skip-link" href="#video">Skip to video</a>
+  <header class="topbar container">
+    <div class="wordmark"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><path d="M8 3H3v5M18 3h5v5M23 18v5h-5M8 23H3v-5"/><path d="m10 8 8 5-8 5Z"/></svg>Moment</div>
+    <span class="mode-label" id="mode-label"></span>
+  </header>
+  <main class="container">
+    <div class="page-heading"><div><h1>Three ways to search five minutes</h1><p>Same video, same question, same models. What each policy searched, found and cost.</p></div></div>
+    <p class="load-status" id="load-status" role="status">Opening the embedded run record…</p>
+    <p class="error-note" id="error-note" role="alert" hidden></p>
+    <noscript><p class="notice">This page compares three recorded search policies on one video. Enable JavaScript to inspect it. Quality is unmeasured.</p></noscript>
+    <div class="workbench" id="workbench" hidden>
+      <section class="media-panel" aria-labelledby="source-heading">
+        <div class="section-heading"><h2 id="source-heading">Source playback</h2><span class="muted numeric" id="source-format"></span></div>
+        <div class="player-wrap"><video id="video" controls playsinline preload="metadata" aria-label="First 300 seconds of the source video"></video></div>
+        <div class="source-caption"><span id="query-caption"></span><span id="playback-status" role="status">Choose a candidate to play it.</span></div>
+        <figure class="timeline comparison" aria-labelledby="timeline-caption">
+          <figcaption id="timeline-caption">Where each policy searched</figcaption>
+          <div class="timeline-row"><span>Coarse scan</span><div class="track relevance-track" id="relevance-track"></div></div>
+          <div id="policy-tracks"></div>
+          <div class="timeline-scale"><span>0:00</span><span>2:30</span><span>5:00</span></div>
+          <p class="muted">Outlined spans were searched in detail; the grey bars inside are returned candidate spans, darker where several overlap. Unsearched time was never localized, which does not mean the event is absent there.</p>
+        </figure>
+      </section>
+      <aside class="record-panel" aria-labelledby="record-heading">
+        <h2 id="record-heading">The question</h2>
+        <blockquote id="query"></blockquote>
+        <div class="evidence-note"><h3 id="evidence-label"></h3><p id="evidence-description"></p><h3>Quality unmeasured</h3><p>This run has no ground-truth answers, so it shows search behaviour and cost, not which policy finds the right moment. That comparison is the Ego4D study.</p></div>
+      </aside>
+    </div>
+    <section class="evidence-section" id="policy-section" aria-labelledby="policy-heading" hidden>
+      <div class="section-heading"><h2 id="policy-heading">Policies side by side</h2><span class="muted">Logical cost per policy; shared preparation included</span></div>
+      <table class="data-table policy-table"><thead><tr><th scope="col">Policy</th><th scope="col">Windows searched</th><th scope="col">Video searched</th><th scope="col">Candidates</th><th scope="col">Model calls</th><th scope="col">Cost</th></tr></thead><tbody id="policy-rows"></tbody></table>
+      <div class="policy-candidates" id="policy-candidates"></div>
+    </section>
+    <section class="evidence-section" id="stage-section" aria-labelledby="stage-heading" hidden>
+      <h2 id="stage-heading">Measured stages</h2>
+      <p class="section-note">Each stage ran once in a supervised process; policies share them. Peak memory is the sampled process tree.</p>
+      <table class="data-table"><thead><tr><th scope="col">Stage</th><th scope="col">Status</th><th scope="col">Wall time</th><th scope="col">Peak memory</th></tr></thead><tbody id="stage-rows"></tbody></table>
+    </section>
+    <footer><p>Read-only record. The source prefix and run evidence are embedded in this file; nothing is sent anywhere.</p></footer>
+  </main>
+  <script id="run-data" type="application/json">__RUN_DATA__</script>
+  <script type="module">__VIEW_JS__</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "html": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/policy-comparison-smoke3-20261027/index.html",
+  "checks": [
+    "evidence mode and question are labelled",
+    "each policy row shows its locked windows and candidate count",
+    "timeline draws one searched span per window and one tick per candidate",
+    "embedded prefix decodes as a 300-second video",
+    "a candidate button seeks, plays and stops at its end",
+    "desktop and phone layouts fit without horizontal overflow",
+    "keyboard focus reaches a candidate button visibly",
+    "no external requests, browser errors or storage access"
+  ],
+  "browserErrors": [],
+  "externalRequests": [],
+  "storageAccesses": [],
+  "screenshots": [
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/policy-comparison-browser-agent-20261027/desktop.png",
+    "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/policy-comparison-browser-agent-20261027/phone.png"
+  ],
+  "realModelCalls": 0,
+  "browserCloseCompleted": true
+}

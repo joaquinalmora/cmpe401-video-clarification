@@ -1,0 +1,18 @@
+{
+  "status": "exported",
+  "scope": "Offline three-policy comparison; no new inference; quality unmeasured",
+  "evidence_mode": "real_models_generated_video",
+  "workspace": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/nlq-harness-smoke3-20261027/workspace",
+  "source_id": "synthetic-video-090",
+  "plan_record_sha256": "0fc9a5b38712b44829763e2f43d6c94ca5e03085c2d4418cebcbf7a83124a64d",
+  "video_sha256": "14b06795a66b5a66de8097b267433c750c747f6f91fe6ca792d2a363ec2250cf",
+  "html_sha256": "eb0c04665dca7b6182df07da81cc59ba323e5ff9dd8136f71a04179d3c8f2213",
+  "new_model_calls": 0,
+  "source_sha256": {
+    "scripts/export_policy_comparison.py": "b1bc88529ece6412a6ce9924c82b5cf87778476ef9cc9802a68bd9cd6899a336",
+    "web/long-video/style.css": "43496d11969a966abad154a165ff13e5a15f938d923ec075438a916e1ad0559a",
+    "web/policy-comparison/index.html": "778f94ea417559a6cd8d79b9b5b703645e4e68ba99359d969ecb4ea2bf7e8033",
+    "web/policy-comparison/style.css": "1ad2bc1784fd283dd8d5fe52f8c15ddb781a11a202e54a137401a64c6880afee",
+    "web/policy-comparison/app.mjs": "891f4f54277529cac9988e7778a877a8e635985aa85073a995ebd7b51aba4342"
+  }
+}

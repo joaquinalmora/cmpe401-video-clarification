@@ -1,0 +1,16 @@
+/* Additions to the long-video viewer's tokens and components for the policy comparison. */
+.comparison .timeline-row { grid-template-columns: 104px minmax(0, 1fr); }
+.comparison .timeline-scale { margin-left: 116px; }
+.policy-track { height: 20px; }
+.interval.scanned { background: var(--color-paper-3); outline: 1px dashed var(--color-muted); outline-offset: -1px; }
+.interval.searched { background: var(--color-accent-soft); outline: 1px solid var(--color-accent); outline-offset: -1px; }
+.interval.candidate { background: var(--color-ink); min-width: 2px; top: 6px; bottom: 6px; opacity: .22; border-radius: 1px; }  /* overlapping spans build up as density */
+.cell-detail { display: block; margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-xs); }
+.policy-candidates { margin-top: var(--space-lg); display: grid; gap: var(--space-sm); }
+.policy-candidates summary { cursor: pointer; font-weight: 600; }
+.candidate-list { list-style: none; margin: var(--space-sm) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.candidate-list .button { white-space: normal; text-align: left; }
+@media (max-width: 720px) {
+  .comparison .timeline-row { grid-template-columns: 76px minmax(0, 1fr); }
+  .comparison .timeline-scale { margin-left: 88px; }
+}
