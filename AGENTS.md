@@ -8,6 +8,7 @@
 - Do not train on validation/test data. Group new splits by original source video, including all derived questions and segments.
 - No target intervals or future user answers in the policy's inference inputs.
 - Keep media, weights, environments, generated pages, and caches out of Git. Preserve original upstream sources and licenses.
+  - Exception (owner decision, November 21, 2026): the self-contained demo pages linked from the READMEs (`evidence_qa/reports/mdn-rabbit/`, `reports/evidence-qa-20261118/recipe.html`, `workflow_compare/reports/`, `workflow_recordings/*.html`) stay committed so they open from GitHub. Embedded footage must be generated or openly licensed and credited.
 - Run `python run.py test` for logic changes. Use the local review page to verify interface changes.
 - Start with short clips and one grounded clarification choice. Check the experiment plan before adding long-video search or free-form generation.
 - Do not publish, push, create a remote, or contact anyone unless requested.
