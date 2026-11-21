@@ -1,0 +1,590 @@
+{
+  "planned": 40,
+  "observed": 38,
+  "missing": [
+    "2793260225-6",
+    "2405940242-0"
+  ],
+  "cases": [
+    {
+      "id": "9873067604-4",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "5735711594-5",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "9088819598-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.48780487804878053
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.24390243902439027
+      }
+    },
+    {
+      "id": "5296635780-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.3707865168539327
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.24390243902439027
+      }
+    },
+    {
+      "id": "2614918961-1",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "6201488511-5",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "2976913210-6",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.25
+      }
+    },
+    {
+      "id": "7508439506-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.4166666666666667
+      }
+    },
+    {
+      "id": "6136926089-8",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "5987365500-1",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.14000000000000004
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.05319148936170213
+      }
+    },
+    {
+      "id": "6018490041-6",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "6793786769-5",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "6582763207-2",
+      "coarse": {
+        "answer": false,
+        "time": true,
+        "joint": false,
+        "iou": 0.5249999999999999
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.19999999999999996
+      }
+    },
+    {
+      "id": "7416295940-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.033707865168538985
+      }
+    },
+    {
+      "id": "3171006258-0",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.04214559386973185
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.043103448275862065
+      }
+    },
+    {
+      "id": "3943634344-4",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.3111387678904793
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.31250000000000006
+      }
+    },
+    {
+      "id": "5833145209-5",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.03125000000000003
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "5333075105-10",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.1486988847583643
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.11152416356877322
+      }
+    },
+    {
+      "id": "5679866364-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.05128205128205127
+      }
+    },
+    {
+      "id": "5116088152-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "4094488636-4",
+      "coarse": {
+        "answer": false,
+        "time": true,
+        "joint": false,
+        "iou": 0.5
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.125
+      }
+    },
+    {
+      "id": "3562017845-7",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.1012658227848101
+      }
+    },
+    {
+      "id": "6895608152-8",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.038679731820526045
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.06446621970087674
+      }
+    },
+    {
+      "id": "3429509208-3",
+      "coarse": {
+        "answer": false,
+        "time": true,
+        "joint": false,
+        "iou": 0.7995588640749931
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.3448275862068965
+      }
+    },
+    {
+      "id": "3477387686-2",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "7308042410-3",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "7499763064-5",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "8740703217-1",
+      "coarse": {
+        "answer": true,
+        "time": true,
+        "joint": true,
+        "iou": 0.6610169491525424
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.1304347826086957
+      }
+    },
+    {
+      "id": "6329077812-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "4815534482-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "4584426085-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.22099447513812162
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.11049723756906081
+      }
+    },
+    {
+      "id": "4263096481-0",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0847457627118644
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "7533369046-6",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.17741935483870994
+      },
+      "refined": {
+        "answer": true,
+        "time": true,
+        "joint": true,
+        "iou": 0.749999999999997
+      }
+    },
+    {
+      "id": "4273039295-4",
+      "coarse": {
+        "answer": true,
+        "time": true,
+        "joint": true,
+        "iou": 0.5405405405405407
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.27027027027027034
+      }
+    },
+    {
+      "id": "3711681535-1",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "3066064005-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "11871253306-4",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "3851961428-11",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    }
+  ],
+  "coarse": {
+    "answer": 20,
+    "time": 5,
+    "joint": 2
+  },
+  "refined": {
+    "answer": 21,
+    "time": 1,
+    "joint": 1
+  }
+}

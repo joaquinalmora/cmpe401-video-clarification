@@ -1,4 +1,4 @@
-"""Prepare eight official NExT-GQA requests separately from their scoring keys."""
+"""Prepare official NExT-GQA requests separately from their scoring keys (eight by default)."""
 
 import argparse
 import csv
@@ -13,7 +13,7 @@ def write(path, value):
     path.write_text(json.dumps(value, indent=2) + "\n")
 
 
-def prepare(source, out):
+def prepare(source, out, count=8, exclude=()):
     out.mkdir(parents=True, exist_ok=False)
     (out / "requests").mkdir()
     spans = json.loads((source / "next-spans.json").read_text())
@@ -22,7 +22,7 @@ def prepare(source, out):
     with (source / "next-val.csv").open(newline="") as stream:
         for row in csv.DictReader(stream):
             video, qid = row["video_id"], row["qid"]
-            if video in seen or video not in spans:
+            if video in seen or video in exclude or video not in spans:
                 continue
             refs = [r for r in spans[video]["location"].get(qid, []) if r[1] > r[0]]
             choices = [row[f"a{i}"] for i in range(5)]
@@ -50,10 +50,10 @@ def prepare(source, out):
                 )
             )
             seen.add(video)
-            if len(keys) == 8:
+            if len(keys) == count:
                 break
-    if len(keys) != 8:
-        raise ValueError(f"Expected eight eligible videos; got {len(keys)}")
+    if len(keys) != count:
+        raise ValueError(f"Expected {count} eligible videos; got {len(keys)}")
     write(out / "keys.json", keys)
     write(out / "manifest.json", manifest)
     control = {}
@@ -67,5 +67,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("source", type=Path)
     ap.add_argument("out", type=Path)
+    ap.add_argument("--count", type=int, default=8)
+    ap.add_argument("--exclude", type=Path, help="earlier manifest whose videos are skipped")
     args = ap.parse_args()
-    prepare(args.source, args.out)
+    used = {r["video_id"] for r in json.loads(args.exclude.read_text())} if args.exclude else set()
+    prepare(args.source, args.out, args.count, used)

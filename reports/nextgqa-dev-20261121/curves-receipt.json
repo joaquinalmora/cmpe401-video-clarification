@@ -1,0 +1,212 @@
+{
+  "cohort": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/evidence-dev40-20261121",
+  "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "model_calls": 456,
+  "available_until": "2026-11-21T17:25:59-07:00",
+  "wall_seconds": 166.1,
+  "code_sha256": {
+    "dev_curves.py": "5b220401a69d2108011b12be7b3f50331c008755f4ca4d7a7672507f3d2b2a01",
+    "live.py": "3d60c7ccbc045d6f203bbb7aa4742ef97eb1c216adbb9b114570060480d5738e",
+    "retrieval.py": "7e45b54369538eda40d66aced2812bbcb083869440dafa8c0a9d0c27507854d6"
+  },
+  "sources": [
+    {
+      "id": "9873067604-4",
+      "status": "finished",
+      "windows": 39
+    },
+    {
+      "id": "5735711594-5",
+      "status": "finished",
+      "windows": 20
+    },
+    {
+      "id": "9088819598-1",
+      "status": "finished",
+      "windows": 23
+    },
+    {
+      "id": "5296635780-7",
+      "status": "finished",
+      "windows": 22
+    },
+    {
+      "id": "2614918961-1",
+      "status": "finished",
+      "windows": 44
+    },
+    {
+      "id": "6201488511-5",
+      "status": "finished",
+      "windows": 86
+    },
+    {
+      "id": "2976913210-6",
+      "status": "finished",
+      "windows": 19
+    },
+    {
+      "id": "2793260225-6",
+      "status": "unsupported_container"
+    },
+    {
+      "id": "7508439506-1",
+      "status": "finished",
+      "windows": 26
+    },
+    {
+      "id": "6136926089-8",
+      "status": "finished",
+      "windows": 51
+    },
+    {
+      "id": "5987365500-1",
+      "status": "finished",
+      "windows": 24
+    },
+    {
+      "id": "6018490041-6",
+      "status": "finished",
+      "windows": 28
+    },
+    {
+      "id": "6793786769-5",
+      "status": "finished",
+      "windows": 49
+    },
+    {
+      "id": "6582763207-2",
+      "status": "finished",
+      "windows": 30
+    },
+    {
+      "id": "7416295940-7",
+      "status": "finished",
+      "windows": 80
+    },
+    {
+      "id": "3171006258-0",
+      "status": "finished",
+      "windows": 37
+    },
+    {
+      "id": "3943634344-4",
+      "status": "finished",
+      "windows": 22
+    },
+    {
+      "id": "5833145209-5",
+      "status": "finished",
+      "windows": 18
+    },
+    {
+      "id": "5333075105-10",
+      "status": "finished",
+      "windows": 40
+    },
+    {
+      "id": "5679866364-1",
+      "status": "finished",
+      "windows": 26
+    },
+    {
+      "id": "5116088152-1",
+      "status": "finished",
+      "windows": 41
+    },
+    {
+      "id": "4094488636-4",
+      "status": "finished",
+      "windows": 28
+    },
+    {
+      "id": "3562017845-7",
+      "status": "finished",
+      "windows": 41
+    },
+    {
+      "id": "6895608152-8",
+      "status": "finished",
+      "windows": 88
+    },
+    {
+      "id": "3429509208-3",
+      "status": "finished",
+      "windows": 16
+    },
+    {
+      "id": "3477387686-2",
+      "status": "finished",
+      "windows": 68
+    },
+    {
+      "id": "2405940242-0",
+      "status": "unsupported_container"
+    },
+    {
+      "id": "7308042410-3",
+      "status": "finished",
+      "windows": 35
+    },
+    {
+      "id": "7499763064-5",
+      "status": "finished",
+      "windows": 26
+    },
+    {
+      "id": "8740703217-1",
+      "status": "finished",
+      "windows": 21
+    },
+    {
+      "id": "6329077812-7",
+      "status": "finished",
+      "windows": 62
+    },
+    {
+      "id": "4815534482-7",
+      "status": "finished",
+      "windows": 91
+    },
+    {
+      "id": "4584426085-1",
+      "status": "finished",
+      "windows": 91
+    },
+    {
+      "id": "4263096481-0",
+      "status": "finished",
+      "windows": 22
+    },
+    {
+      "id": "7533369046-6",
+      "status": "finished",
+      "windows": 34
+    },
+    {
+      "id": "4273039295-4",
+      "status": "finished",
+      "windows": 89
+    },
+    {
+      "id": "3711681535-1",
+      "status": "finished",
+      "windows": 36
+    },
+    {
+      "id": "3066064005-1",
+      "status": "finished",
+      "windows": 28
+    },
+    {
+      "id": "11871253306-4",
+      "status": "finished",
+      "windows": 50
+    },
+    {
+      "id": "3851961428-11",
+      "status": "finished",
+      "windows": 69
+    }
+  ]
+}
