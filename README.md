@@ -6,7 +6,7 @@ The research asks when feedback should rerank existing moments and when it shoul
 
 ## Ask a question and play the evidence
 
-The evidence player shows a multiple-choice answer and its clip, then lets you inspect the result of one finer search. Try the [public rabbit-footage demo](evidence_qa/reports/mdn-rabbit/answer.html) or ask [which recipe step happened out of order](reports/evidence-qa-20261118/recipe.html). The first uses an independent subtitle track. The second uses human-annotated step starts and a recipe dependency graph. It flagged two published order errors and missed nine across three recordings. Eight public NExT-GQA questions are prepared for a visual-model evaluation. [Evidence, limitations and reproduction](reports/evidence-qa-20261118/README.md)
+The evidence player shows a multiple-choice answer and its clip, then lets you inspect the result of one finer search. Try the [public rabbit-footage demo](evidence_qa/reports/mdn-rabbit/answer.html) or ask [which recipe step happened out of order](reports/evidence-qa-20261118/recipe.html). The first uses an independent subtitle track. The second uses human-annotated step starts and a recipe dependency graph. It flagged two published order errors and missed nine across three recordings. On eight public NExT-GQA questions, the visual model chose 4 correct answers but localized none of the evidence intervals, and its refinement step did not help. [Evidence, limitations and reproduction](reports/evidence-qa-20261118/README.md)
 
 ## Compare two attempts at the same task
 

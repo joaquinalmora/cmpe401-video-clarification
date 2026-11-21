@@ -1,0 +1,63 @@
+{
+  "run": "2026-11-21",
+  "coverage": [
+    {
+      "id": "4882821564-1",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "2435100235-7",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "2834146886-8",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "8132842161-2",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "4260763967-4",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "3462517143-2",
+      "status": "failed",
+      "stage": "inference",
+      "returncode": 2
+    },
+    {
+      "id": "3441428429-10",
+      "status": "finished",
+      "stage": "inference"
+    },
+    {
+      "id": "6356067859-6",
+      "status": "finished",
+      "stage": "inference"
+    }
+  ],
+  "failure": {
+    "id": "3462517143-2",
+    "reason": "No decodable frame at 24.063 s; the H.264 track ends before the 24.126 s container duration",
+    "control": {
+      "status": "failed",
+      "reason": "child_failed",
+      "returncode": 2,
+      "wall_seconds": 2.5827979590030736,
+      "new_model_calls": 0,
+      "cleanup": {
+        "clean": true,
+        "forced": false,
+        "remaining_pids": [],
+        "inspection_errors": []
+      }
+    }
+  }
+}

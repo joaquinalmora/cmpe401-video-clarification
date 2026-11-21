@@ -18,7 +18,17 @@ Recording 1_37 illustrates the limit of the rule. The annotators identified an e
 
 ## What the visual benchmark has measured
 
-Eight distinct NExT-GQA validation videos were selected in CSV order before running predictions. The inference requests contain only the question and choices. Scoring checks answer identity, interval overlap against any published reference, and whether both are correct. The fixed control always chooses the first answer and the whole duration. It recorded 0/8 answer hits, 0/8 time hits and 0/8 joint hits. The visual model has **zero completed predictions** on these eight. Its accuracy and the benefit of its extra search are unmeasured. The remote ZIP contains 24.25 GB; the subset extractor requests only the selected entries. Local network access to the mirror was blocked and no local archive was available. The owner left live model execution pending. [Frozen rules](../../evidence_qa/public/PROTOCOL.md) · [Selected cohort](cohort.json) · [Control scores](whole-video-control.json) · [Visual coverage](visual-coverage.json) · [Official dataset](https://github.com/doc-doc/NExT-GQA)
+Eight distinct NExT-GQA validation videos were selected in CSV order before running predictions. The inference requests contain only the question and choices. Scoring checks answer identity, interval overlap against any published reference, and whether both are correct. A time hit needs temporal IoU of at least 0.5.
+
+The November 21 run completed 7 of 8 sources. One failed before inference: its video track ends at about 24.06 s, earlier than the 24.13 s container duration, and the frame sampler requested a frame past the last decodable one. Under the frozen rules it stays in the denominator as missing, without replacement or rerun.
+
+| Method | Answer | Time | Joint |
+| --- | --- | --- | --- |
+| Visual model, first search | 4/8 | 0/8 | 0/8 |
+| Visual model, after one refinement | 4/8 | 0/8 | 0/8 |
+| Fixed control: first choice, whole video | 0/8 | 0/8 | 0/8 |
+
+With five choices, guessing gives 1.6/8 answer hits on average; 4/8 or more happens by chance about 6% of the time, so eight questions cannot establish answer skill. Localization failed: the best first-search overlap was 0.33, and refinement lowered overlap on every source where the first search had any (0.12→0, 0.30→0, 0.33→0.14). The extra search did not help here. [Results](visual-results-20261121.json) · [Run coverage and failure](visual-run-20261121.json) · [Frozen rules](../../evidence_qa/public/PROTOCOL.md) · [Selected cohort](cohort.json) · [Control scores](whole-video-control.json) · [Earlier blocked attempt](visual-coverage.json) · [Official dataset](https://github.com/doc-doc/NExT-GQA)
 
 ## Reproduce
 

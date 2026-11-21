@@ -1,0 +1,124 @@
+{
+  "planned": 8,
+  "observed": 7,
+  "missing": [
+    "3462517143-2"
+  ],
+  "cases": [
+    {
+      "id": "4882821564-1",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.12359550561797748
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "2435100235-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "2834146886-8",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.012500000000000178
+      }
+    },
+    {
+      "id": "8132842161-2",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.3305785123966942
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.13513513513513511
+      }
+    },
+    {
+      "id": "4260763967-4",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.3
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "3441428429-10",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "id": "6356067859-6",
+      "coarse": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      },
+      "refined": {
+        "answer": true,
+        "time": false,
+        "joint": false,
+        "iou": 0.0
+      }
+    }
+  ],
+  "coarse": {
+    "answer": 4,
+    "time": 0,
+    "joint": 0
+  },
+  "refined": {
+    "answer": 4,
+    "time": 0,
+    "joint": 0
+  }
+}
