@@ -1,0 +1,32 @@
+{
+  "generated_controls": {
+    "color": {
+      "coarse": {
+        "answer_correct": true,
+        "temporal_iou": 0.5,
+        "joint_at_05": true
+      },
+      "refined": {
+        "answer_correct": true,
+        "temporal_iou": 1.0,
+        "joint_at_05": true
+      }
+    },
+    "captions": {
+      "coarse": {
+        "answer_correct": true,
+        "temporal_iou": 0.5,
+        "joint_at_05": true
+      },
+      "refined": {
+        "answer_correct": true,
+        "temporal_iou": 1.0,
+        "joint_at_05": true
+      }
+    }
+  },
+  "missing_activation_rejected": true,
+  "reference_label_rejected": true,
+  "fixture_source": "deterministic generated video and separately authored captions",
+  "new_clip_calls": 0
+}

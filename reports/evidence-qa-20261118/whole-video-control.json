@@ -1,0 +1,137 @@
+{
+  "planned": 8,
+  "observed": 8,
+  "missing": [],
+  "cases": [
+    {
+      "id": "4882821564-1",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.17777777777777778
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.17777777777777778
+      }
+    },
+    {
+      "id": "2435100235-7",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.109375
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.109375
+      }
+    },
+    {
+      "id": "2834146886-8",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.11269841269841271
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.11269841269841271
+      }
+    },
+    {
+      "id": "8132842161-2",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.327027027027027
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.327027027027027
+      }
+    },
+    {
+      "id": "4260763967-4",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.07941176470588235
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.07941176470588235
+      }
+    },
+    {
+      "id": "3462517143-2",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.18333333333333343
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.18333333333333343
+      }
+    },
+    {
+      "id": "3441428429-10",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.07444444444444444
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.07444444444444444
+      }
+    },
+    {
+      "id": "6356067859-6",
+      "coarse": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.1083333333333333
+      },
+      "refined": {
+        "answer": false,
+        "time": false,
+        "joint": false,
+        "iou": 0.1083333333333333
+      }
+    }
+  ],
+  "coarse": {
+    "answer": 0,
+    "time": 0,
+    "joint": 0
+  },
+  "refined": {
+    "answer": 0,
+    "time": 0,
+    "joint": 0
+  }
+}

@@ -1,6 +1,6 @@
 # Video project — next work
 
-The action sequence for this project. Operational rules and cross-project status are in [the course handoff](../../HANDOFF.md). Milestones, gates and dates are in the [portfolio timeline](portfolio-timeline-20261027.md). Results are in the [README findings](../README.md#findings) and `reports/`. Earlier versions of this file, with dated narratives of closed studies, are in git history.
+For the December hand-in, use the [submission to-do](../../HANDOFF.md#submission-to-do). This roadmap tracks research extensions. Operational rules and cross-project status are in [the course handoff](../../HANDOFF.md). Milestones, gates and dates are in the [portfolio timeline](portfolio-timeline-20261027.md). Results are in the [README findings](../README.md#findings) and `reports/`. Earlier versions of this file, with dated narratives of closed studies, are in git history.
 
 ## Where the project stands (October 27)
 
@@ -13,7 +13,7 @@ The action sequence for this project. Operational rules and cross-project status
 | M5 replay and comparison views | Done for available evidence | [replay](long-video-replay.md), [policy comparison](../reports/policy-comparison-20261027/summary.md) |
 | M6 paper, talk and final package | Next after M4 (or its feasibility closure) | [current paper](../output/pdf/bounded-feedback-recovery-20261027.pdf), [slides](../output/pdf/studio-routing-presentation-20261027.pdf), [narration](studio-presentation-script-20261027.md) |
 
-## Next actions
+## Optional research continuation
 
 1. **When Ego4D access arrives,** follow the sequence in the handoff: annotations, schema report, freeze, clips, the quality-blind scout against the 4 h maximum, the main run, then plan → lock → score, then independent review.
 2. **After M4,** integrate its result into the paper and talk, export the M4 comparison view for real sources, and refresh the source package.

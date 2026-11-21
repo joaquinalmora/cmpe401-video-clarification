@@ -1,0 +1,20 @@
+{
+  "engine": "jsdom / FFmpeg",
+  "selected_attempts_tested": [
+    2,
+    1
+  ],
+  "seek_times_s": [
+    [
+      6,
+      6
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "decoded_both_embedded_mp4_at_second_attempt": true,
+  "standalone_input_hashes_match": true,
+  "scope": "DOM choices, seek requests and FFmpeg decoding. Browser layout and synchronized playback are outside this check."
+}

@@ -1,0 +1,34 @@
+{
+  "source": "generated receipt screen with a 34-to-43 edit",
+  "field_change": "difference",
+  "region": {
+    "x": 397,
+    "y": 137,
+    "width": 45,
+    "height": 27,
+    "units": "original_frame_pixels",
+    "origin": "top_left"
+  },
+  "original_evidence_times_s": [
+    2.0,
+    2.0
+  ],
+  "inputs_sha256": {
+    "reference.mp4": "82927e85e8333e2f9d12764db12e662f080cada3b3a1051e587f8244270c0f85",
+    "field.mp4": "3532b7277b84e907a8ef590bdb64c71c1943d212033b17a3b66d7220c809979e",
+    "outside.mp4": "92891a237d07147e8b2a8aa915c3ce1893943ffc1c5bdf65bf7a892876281baf"
+  },
+  "outside_change": "no_change",
+  "whole_screen_on_field_change": "no_change",
+  "original_videos_embedded_byte_for_byte": true,
+  "original_frame_outlines": 2,
+  "checks_rejected": {
+    "wheel": "compare_region.py: error: argument --region: Region must contain four integers: X,Y,W,H.",
+    "3,5,4": "compare_region.py: error: argument --region: Region must contain four integers: X,Y,W,H.",
+    "2,2,0,4": "compare_region.py: error: argument --region: Region needs a nonnegative origin and positive dimensions.",
+    "1,-1,3,4": "compare_region.py: error: argument --region: Region needs a nonnegative origin and positive dimensions.",
+    "630,100,12,4": "Region comparison failed: Region lies outside the 640 \u00d7 360 frame.",
+    "size_mismatch": "Region comparison failed: Region comparison requires the same pixel dimensions in both recordings."
+  },
+  "whole_frame_method_sha256": "d1bbf34d7b2007a4f39ba5309b559d15f1472d20d2eb1ad8ed875c592b909156"
+}

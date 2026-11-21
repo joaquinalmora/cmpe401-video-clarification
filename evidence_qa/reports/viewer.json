@@ -1,0 +1,19 @@
+{
+  "engine": "jsdom + FFmpeg",
+  "source_bytes_validated": true,
+  "checks": [
+    {
+      "pass": "coarse",
+      "seek_s": 0,
+      "frame_decoded_at_s": 2,
+      "decoded_rgb_sha256": "456610cf0cf91d9899377dc6a4b0b8bf21ee9817967a7487ee111ccf5d2b0970"
+    },
+    {
+      "pass": "refined",
+      "seek_s": 1.25,
+      "frame_decoded_at_s": 4,
+      "decoded_rgb_sha256": "59bc77d62c38a835724b801d56823bd4b525ec66d77662468ea430e051c4ad62"
+    }
+  ],
+  "scope": "DOM interaction and actual embedded MP4 decoding verified separately; no graphical browser available for visual layout or playback checks."
+}

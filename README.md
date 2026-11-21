@@ -4,7 +4,43 @@ A local interactive video-search system: enter a query, play a proposed moment, 
 
 The research asks when feedback should rerank existing moments and when it should spend compute searching again. Source-grouped studies, small trained adapters/policies and explicit cheap controls retain mixed and negative findings. [Architecture and guarantees](docs/studio-method-and-replay.md), [portfolio description](docs/portfolio-description.md) and [walkthrough draft](docs/portfolio-walkthrough-draft.md) explain the system and evidence.
 
-For continuation, start with the [course handoff](../HANDOFF.md), then the [video roadmap](docs/roadmap.md). The [dated résumé timeline](docs/portfolio-timeline-20261027.md) sets the next milestones through December 13: first-use engineering, a bounded long-video extension, fair evaluation and product refinement before final delivery. M0 and M2 are verified; M1 install/API is verified. The [generated300-second real-model operational run](reports/long-video-operational-20261027/summary.md) completed in23.84seconds with two fine-window calls; this is operation, not measured retrieval accuracy. The [offline viewer and feature/decision replay](docs/long-video-replay.md) are implemented with [current browser and visual acceptance](reports/portfolio-browser-20261027/summary.md) verified:14checks, seven screenshots and no new model calls. The next ML question is the [reviewed conditional natural-video proposal](docs/long-video-natural-study-proposal-20261027.md). The user selected Ego4D; actual personal agreement review and permitted access remain prerequisites before collection. Finishing an experiment or report does not end that sequence. Results below are completed studies; they are not instructions to rerun closed evaluations. No SOTA or actual-human-benefit claim is made.
+## Ask a question and play the evidence
+
+The evidence player shows a multiple-choice answer and its clip, then lets you inspect the result of one finer search. Try the [public rabbit-footage demo](evidence_qa/reports/mdn-rabbit/answer.html) or ask [which recipe step happened out of order](reports/evidence-qa-20261118/recipe.html). The first uses an independent subtitle track. The second uses human-annotated step starts and a recipe dependency graph. It flagged two published order errors and missed nine across three recordings. Eight public NExT-GQA questions are prepared for a visual-model evaluation. [Evidence, limitations and reproduction](reports/evidence-qa-20261118/README.md)
+
+## Compare two attempts at the same task
+
+Give Moment two screen recordings and it finds lasting visual differences, even when the recordings advance at different speeds. When a screen recurs, you can choose which attempt to inspect. You can also specify a field to compare. Open a demo locally to play both recordings at the located moments. [Failed shipment demo](workflow_recordings/failed-save.html) · [Choose an attempt](workflow_compare/reports/repeated-attempt.html) · [Compare a single field](workflow_recordings/channel-field.html)
+
+[![Two dispatch recordings at the moment one confirms a shipment and the other puts it on hold](workflow_recordings/failed-save.png)](workflow_recordings/README.md)
+
+Across five independently designed examples, both whole-screen methods found four expected outcomes and missed a changed quantity. A separate user-selected field experiment found a number changing and ignored an unrelated status update. [Results and limits](workflow_recordings/README.md) · [Compare your own recordings](workflow_compare/README.md)
+
+## Try one correction
+
+The generated **second-flash fixture** lets you search, play a proposed moment, answer “Later,” and play the revised selection. Its video and predictions are fixtures that demonstrate the interaction and trace replay.
+
+Use macOS, Python 3.12 and ffmpeg/ffprobe with `libx264` on `PATH`. Keep this directory named `video-clarification`, give its parent write access, and have at least 5 GB free for the runtime reserve. From this directory, install the six-package controller and start the fixture:
+
+```sh
+python3.12 -m venv outputs/studio-controller/.venv
+outputs/studio-controller/.venv/bin/python -m pip install -r requirements-studio-standalone.lock.txt
+PYTHONDONTWRITEBYTECODE=1 outputs/studio-controller/.venv/bin/python -B scripts/video_studio.py demo --output outputs/studio-demo-NEW --port 4018
+```
+
+Open the printed local URL, search for **“Find the second flash,”** and play the first selection at **4–6 seconds**. Choose **“Later,”** then play the revised selection at **8–10 seconds** and download its trace. Stop with Ctrl-C. Choose a fresh output name on each run. The standalone controller supplies the fixture workers and needs no sibling project environment.
+
+| First selection, 4–6 seconds | After “Later,” 8–10 seconds |
+| --- | --- |
+| ![Generated second-flash fixture before clarification](reports/studio-browser-fix-20261026/desktop-initial.png) | ![Generated second-flash fixture after clarification](reports/studio-browser-fix-20261026/desktop-recovered.png) |
+
+These retained browser captures use generated media and fixture predictions. The [standalone quickstart](docs/quickstart.md) shows how to replay the downloaded bytes and repeat the source-copy API check. [Browser acceptance](reports/portfolio-browser-20261027/summary.md) records the search → reply → playback → trace → replay flow on desktop and phone.
+
+## Project status
+
+Ego4D approval is pending following the signed agreement; verify the existing request through the current official [Lab22 access portal](https://www.lab22.ai/ego4d) before starting the prepared natural-video study.
+
+For continuation, start with the [course handoff](../HANDOFF.md), then the [video roadmap](docs/roadmap.md). The [dated résumé timeline](docs/portfolio-timeline-20261027.md) sets the next milestones through December 13: first-use engineering, a bounded long-video extension, fair evaluation and product refinement before final delivery. M0 and M2 are verified; M1 install/API is verified. The [generated300-second real-model operational run](reports/long-video-operational-20261027/summary.md) completed in23.84seconds with two fine-window calls; this is operation, not measured retrieval accuracy. The [offline viewer and feature/decision replay](docs/long-video-replay.md) are implemented with [current browser and visual acceptance](reports/portfolio-browser-20261027/summary.md) verified:14checks, seven screenshots and no new model calls. The next ML question is the [reviewed conditional natural-video proposal](docs/long-video-natural-study-proposal-20261027.md). The user selected Ego4D and signed the agreement; approval and confirmation of permitted uses remain pending before collection. Finishing an experiment or report does not end that sequence. Results below are completed studies; they are not instructions to rerun closed evaluations. No SOTA or actual-human-benefit claim is made.
 
 The new [temporal question-value direction](docs/question-value-direction-20261026.md) is implemented: a standard-library decision core, [eight synthetic robustness cases](reports/question-value-synthetic-20261026/summary.md), and a [completed TRAIN-only metadata audit](reports/question-value-train-audit-20261026/summary.md). All243hypothetical channel/cost settings and four triggers are retained. Asking can help or harm depending on assumptions;42/140fitting targets have no successful candidate. These are reused training annotations and simulated replies, not a new held-out or human-performance result. The closed readout assessment remains closed.
 
@@ -25,18 +61,7 @@ python3.12 -I -B reports/studio-routing-20261027/replay/replay.py --output outpu
 
 The self-contained bundle includes predictions, simulated replies, identities and the frozen pure engine. It omits targets, quality metrics, media and model assets. [Actual isolated replay proof](reports/studio-routing-20261027/portable-replay.json) and [reproduction](docs/studio-routing-reproduction.md). The current [six-page systems paper](output/pdf/bounded-feedback-recovery-20261027.pdf), [six recording slides](output/pdf/studio-routing-presentation-20261027.pdf) and [370-word narration](docs/studio-presentation-script-20261027.md) synthesize this result; human authorship review, timed rehearsal and recording remain. Earlier scientific candidates are preserved.
 
-Try the clearly labelled generated fixture from this directory:
-
-```sh
-PYTHONDONTWRITEBYTECODE=1 ../time-series-benchmark/.venv/bin/python -B \
-  scripts/video_studio.py demo --output outputs/studio-demo-new --port 4018
-```
-
-Open the printed local URL. The interface uses no browser persistence or participant workflow. [Method, architecture and replay guarantees](docs/studio-method-and-replay.md) explain the owned mechanism and its limits.
-
-![Generated-fixture studio after one scripted reply](reports/studio-browser-fix-20261026/desktop-recovered.png)
-
-*Actual browser capture using generated fixture video and predictions; no accuracy claim.* [Setup, standalone controller option, browser acceptance and replay](docs/video-studio.md) explain the exact dependencies and limits. This is an engineering milestone toward the [résumé portfolio objective](docs/portfolio-objective-20261026.md), not a declaration that the flagship is finished.
+The [studio guide](docs/video-studio.md) covers setup, standalone controller dependencies, browser acceptance and replay. [Method and replay guarantees](docs/studio-method-and-replay.md) explain the owned mechanism and its limits, and the [portfolio objective](docs/portfolio-objective-20261026.md) defines the remaining delivery goals.
 
 ## Findings
 

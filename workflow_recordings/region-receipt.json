@@ -1,0 +1,51 @@
+{
+  "sha256": {
+    "REGION_PROTOCOL.md": "f5be709899cb073c2425081cea9c652ee5f12ab9fb52db5f38ab2b2eae074c3f",
+    "compare.py": "d1bbf34d7b2007a4f39ba5309b559d15f1472d20d2eb1ad8ed875c592b909156",
+    "compare_region.py": "51dc10d3522ab83c22dcc61e647e2799c25a473d45e61766faebe0d6e09d837e"
+  },
+  "region": "410,270,90,44",
+  "cases": [
+    {
+      "case": "channel-only",
+      "expected_candidate_s": 3,
+      "whole": {
+        "status": "no_change",
+        "candidate_s": null
+      },
+      "region": {
+        "status": "difference",
+        "candidate_s": 3.0
+      },
+      "passed": true
+    },
+    {
+      "case": "transport-only",
+      "expected_candidate_s": null,
+      "whole": {
+        "status": "difference",
+        "candidate_s": 3.0
+      },
+      "region": {
+        "status": "no_change",
+        "candidate_s": null
+      },
+      "passed": true
+    },
+    {
+      "case": "channel-and-transport",
+      "expected_candidate_s": 2,
+      "whole": {
+        "status": "difference",
+        "candidate_s": 2.0
+      },
+      "region": {
+        "status": "difference",
+        "candidate_s": 2.0
+      },
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "denominator": 3
+}

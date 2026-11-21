@@ -1,0 +1,108 @@
+{
+  "source": "deterministically rendered UI recordings",
+  "cases": {
+    "same": {
+      "expected_status": "no_change",
+      "status": "no_change",
+      "evidence_times": [],
+      "baseline": {
+        "status": "no_change",
+        "time_s": null
+      },
+      "input_sha256": [
+        "7634e4e609ace11aa11ff979597e38507861c2d186ac9af05e0a5fb5b68dab7c",
+        "7634e4e609ace11aa11ff979597e38507861c2d186ac9af05e0a5fb5b68dab7c"
+      ]
+    },
+    "slower": {
+      "expected_status": "no_change",
+      "status": "no_change",
+      "evidence_times": [],
+      "baseline": {
+        "status": "difference",
+        "time_s": 2.0
+      },
+      "input_sha256": [
+        "7634e4e609ace11aa11ff979597e38507861c2d186ac9af05e0a5fb5b68dab7c",
+        "ca3d63f7c70699e1e6a76fd0e146ebba31851ab1347862d5d5077dd665cd747e"
+      ]
+    },
+    "difference": {
+      "expected_status": "difference",
+      "status": "difference",
+      "evidence_times": [
+        [
+          4.0,
+          5.0
+        ]
+      ],
+      "baseline": {
+        "status": "difference",
+        "time_s": 2.0
+      },
+      "input_sha256": [
+        "7634e4e609ace11aa11ff979597e38507861c2d186ac9af05e0a5fb5b68dab7c",
+        "2baaa1e0018d0aa7ab1c0e65bb4f51f0f1dc32ed91dddfe85b1c9554b96f538a"
+      ]
+    },
+    "retry": {
+      "expected_status": "clarification_required",
+      "status": "clarification_required",
+      "evidence_times": [
+        [
+          2.0,
+          3.0
+        ],
+        [
+          6.0,
+          6.0
+        ]
+      ],
+      "baseline": {
+        "status": "difference",
+        "time_s": 2.0
+      },
+      "input_sha256": [
+        "edfed0972e3756839bd3a38394786b11a08f17061fb2f399640c59bdfb19cf27",
+        "7f30abd72a8befe03b31479256ff8aa2a569230d4891d700327e1f8e11e99e0c"
+      ]
+    },
+    "alternate_layout": {
+      "expected_status": "difference",
+      "status": "difference",
+      "evidence_times": [
+        [
+          4.0,
+          5.0
+        ]
+      ],
+      "baseline": {
+        "status": "difference",
+        "time_s": 1.0
+      },
+      "input_sha256": [
+        "ba1788140b69ffe49aa3fab864c98dd868f2842a105556d196d0a91ee378dd03",
+        "3eac70fceab1e37a373d885c844e54a1f9c6d2fd7149f33885e0abbbe54b748b"
+      ]
+    },
+    "extra_step": {
+      "expected_status": "difference",
+      "status": "difference",
+      "evidence_times": [
+        [
+          4.0,
+          4.0
+        ]
+      ],
+      "baseline": {
+        "status": "difference",
+        "time_s": 4.0
+      },
+      "input_sha256": [
+        "7634e4e609ace11aa11ff979597e38507861c2d186ac9af05e0a5fb5b68dab7c",
+        "40b2f9fa5bf584d0559ad6dd296dac5e2d6a77403118b941a633260b60ffca76"
+      ]
+    }
+  },
+  "second_attempt_cli_verified": true
+}

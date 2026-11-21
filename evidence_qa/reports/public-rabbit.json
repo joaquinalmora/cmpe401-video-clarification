@@ -1,0 +1,76 @@
+{
+  "source": "https://github.com/mdn/learning-area/blob/main/html/multimedia-and-embedding/video-and-audio-content/rabbit320.mp4",
+  "caption_source": "https://github.com/Pawper/HTML-Audio-Video-MDN/blob/master/captions_en.vtt",
+  "paired_example": "https://github.com/Pawper/HTML-Audio-Video-MDN/blob/master/index.html",
+  "input_sha256": "d0502ba7824940e90424847cd6094c858bab778703e382a0fbb71db533e4ad30",
+  "captions_sha256": "1254dc10b5966e84b67dd6e5979405e7a89d2a5dfa15e9f6f3043d50ec1cb2e4",
+  "source_duration_s": 7.8,
+  "authoring": "The demonstration questions were written after inspecting the public cue or video. Caption IoU measures agreement with a cue supplied to retrieval. No independent event labels.",
+  "results": [
+    {
+      "method": "captions",
+      "question": "What is the rabbit doing in the captioned moment?",
+      "choices": [
+        "Running",
+        "Keeping very still",
+        "Jumping"
+      ],
+      "expected_choice": "Keeping very still",
+      "reference_cue_s": [
+        1.25,
+        6.75
+      ],
+      "passes": {
+        "coarse": {
+          "answer": "Keeping very still",
+          "answer_correct": true,
+          "evidence_s": [
+            0,
+            4
+          ],
+          "cue_iou": 0.40741,
+          "joint_at_cue_iou_05": false
+        },
+        "refined": {
+          "answer": "Keeping very still",
+          "answer_correct": true,
+          "evidence_s": [
+            1.25,
+            6.75
+          ],
+          "cue_iou": 1.0,
+          "joint_at_cue_iou_05": true
+        }
+      }
+    },
+    {
+      "method": "color",
+      "question": "What color is the rabbit?",
+      "choices": [
+        "White",
+        "Brown",
+        "Blue"
+      ],
+      "expected_choice": "White",
+      "reference_cue_s": null,
+      "passes": {
+        "coarse": {
+          "answer": "Brown",
+          "answer_correct": false,
+          "evidence_s": [
+            0,
+            4
+          ]
+        },
+        "refined": {
+          "answer": "Brown",
+          "answer_correct": false,
+          "evidence_s": [
+            0,
+            3
+          ]
+        }
+      }
+    }
+  ]
+}

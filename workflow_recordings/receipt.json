@@ -1,0 +1,68 @@
+{
+  "method_sha256": "d1bbf34d7b2007a4f39ba5309b559d15f1472d20d2eb1ad8ed875c592b909156",
+  "protocol_sha256": "22620467cd7b5b8188b95f890c67baa101d47e888e2d6f46d14155f1009a66d6",
+  "cases": [
+    {
+      "case": "pace",
+      "expected_candidate_s": null,
+      "status": "no_change",
+      "candidate_s": null,
+      "passed": true,
+      "baseline": {
+        "status": "no_change",
+        "time_s": null
+      },
+      "baseline_passed": true
+    },
+    {
+      "case": "save-failure",
+      "expected_candidate_s": 5,
+      "status": "difference",
+      "candidate_s": 5.0,
+      "passed": true,
+      "baseline": {
+        "status": "difference",
+        "time_s": 5.0
+      },
+      "baseline_passed": true
+    },
+    {
+      "case": "same-failure",
+      "expected_candidate_s": null,
+      "status": "no_change",
+      "candidate_s": null,
+      "passed": true,
+      "baseline": {
+        "status": "no_change",
+        "time_s": null
+      },
+      "baseline_passed": true
+    },
+    {
+      "case": "wrong-detail",
+      "expected_candidate_s": 4,
+      "status": "no_change",
+      "candidate_s": null,
+      "passed": false,
+      "baseline": {
+        "status": "no_change",
+        "time_s": null
+      },
+      "baseline_passed": false
+    },
+    {
+      "case": "browser-pace",
+      "expected_candidate_s": null,
+      "status": "no_change",
+      "candidate_s": null,
+      "passed": true,
+      "baseline": {
+        "status": "no_change",
+        "time_s": null
+      },
+      "baseline_passed": true
+    }
+  ],
+  "passed": 4,
+  "denominator": 5
+}

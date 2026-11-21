@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which recipe step happened out of order?</title>
+<style>
+:root{color-scheme:light;font:17px/1.5 system-ui;color:#17362d;background:#f3f5ef}
+main{max-width:960px;margin:auto;padding:2rem 1rem}h1{font:clamp(1.9rem,4.5vw,3.3rem)/1.1 Georgia,serif}
+h2{font-size:1.15rem;margin:.25rem 0}.card{background:white;border:1px solid #becbbf;padding:1rem;border-radius:.6rem;margin:1rem 0}
+video{display:block;width:100%;max-height:56vh;background:#172721;margin:.8rem 0}
+button,select{font:inherit;padding:.35rem .65rem;color:#123c32}button{cursor:pointer}
+ol{padding-inline-start:2rem}li{margin:.4rem 0}li button{font-variant-numeric:tabular-nums;margin-right:.5rem}
+a{color:#16533f}p{max-width:76ch}
+</style>
+<main><a href="https://captaincook4d.github.io/captain-cook/">CaptainCook4D recordings</a>
+<h1>Which recipe step happened out of order?</h1>
+<p>Microwave egg sandwich. The tool checks the recorded start of each annotated action against the recipe’s required order. Choose a recording to see its first alert.</p>
+<label>Recording <select id="record"></select></label>
+<section class="card" aria-live="polite"><h2 id="answer"></h2><p id="explanation"></p><button id="jump">Play the flagged step</button></section>
+<video id="video" controls playsinline preload="none"></video>
+<p id="status" role="status"></p><p><a id="source">Open the publisher’s video</a> or <label>load a local copy of this recording <input id="file" type="file" accept="video/*"></label>.</p>
+<details><summary>All observed steps and timestamps</summary><ol id="timeline"></ol></details>
+</main><script type="application/json" id="data">__RECORDINGS__</script><script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id);
+const player=el('video'), select=el('record');
+let local=null, recording, stopAt=null;
+const clock=s=>Math.floor(s/60)+':'+(s%60).toFixed(1).padStart(4,'0');
+function playStep(start,end){
+  stopAt=end;
+  player.currentTime=start;
+  player.play().catch(()=>{el('status').textContent='Playback is unavailable. Open the publisher’s video or select the matching local MP4.'});
+}
+player.addEventListener('timeupdate',()=>{if(stopAt!==null && player.currentTime>=stopAt){player.pause();stopAt=null}});
+player.addEventListener('error',()=>{el('status').textContent='The remote video could not be loaded. The step times are available below.'});
+function resetMedia(){
+  player.pause();stopAt=null;
+  if(local){URL.revokeObjectURL(local);local=null}
+  el('file').value='';el('status').textContent='';
+}
+function show(){
+  resetMedia();
+  recording=data.recordings.find(r=>r.id===select.value);
+  player.src=recording.video;el('source').href=recording.video;
+  const hit=recording.alert[0];
+  el('answer').textContent=hit?data.graph[hit.step_id]:'No observed start-order violation found';
+  el('explanation').textContent=hit?'This step started at '+clock(hit.start_s)+'. A prerequisite started later: '+hit.late_prerequisites.map(x=>data.graph[x]).join(', ')+'.':'The order check only compares steps observed in this recording.';
+  el('jump').hidden=!hit;
+  el('jump').onclick=()=>playStep(hit.start_s,hit.end_s);
+  el('timeline').replaceChildren();
+  for(const [id,start,end] of [...recording.steps].sort((a,b)=>a[1]-b[1])){
+    const row=document.createElement('li'), button=document.createElement('button');
+    button.textContent=clock(start);button.onclick=()=>playStep(start,end);
+    row.append(button,document.createTextNode(data.graph[id]));el('timeline').append(row);
+  }
+}
+for(const r of data.recordings){select.add(new Option(r.id,r.id))}
+select.value=data.example;select.onchange=show;
+el('file').onchange=()=>{const f=el('file').files[0];if(f){resetMedia();local=URL.createObjectURL(f);player.src=local}};
+show();
+</script></html>

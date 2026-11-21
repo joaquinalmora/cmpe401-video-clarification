@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video evidence review</title>
+<style>
+:root{color-scheme:light;--ink:#1e292b;--muted:#526367;--line:#c9d3d0;--paper:#f8f9f6;--green:#175c4e;--tint:#e7f0ea;--mono:ui-monospace,monospace;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}
+main,header div{max-width:1180px;margin:auto;padding:0 clamp(18px,4vw,52px)}header{background:var(--ink);color:white}header div{padding-block:17px;font-weight:600}
+h1{font-size:clamp(30px,4vw,48px);font-weight:620;letter-spacing:-.052em;line-height:1.1;margin:30px 0 24px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,1fr);gap:26px}
+video{width:100%;max-height:64vh;display:block;background:#131a1a;border-radius:8px}
+.controls,.methods{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.controls{padding:14px 0}.methods{margin:0 0 16px}
+button{font:inherit;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;padding:7px 12px;border-radius:6px}
+button[aria-pressed=true],#play{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #d48c15;outline-offset:3px}h2{font-size:19px;letter-spacing:-.03em;margin:0 0 9px}
+#ans{font-size:24px;font-weight:620;margin:0 0 6px}#why,.source,details{color:var(--muted)}p{margin:0 0 12px}
+#stamp{font:14px var(--mono);color:var(--muted)}.options{list-style:none;padding:0;margin:10px 0 18px}.options li{padding:8px 10px;border-bottom:1px solid var(--line)}.options li[aria-current=true]{background:var(--tint);font-weight:600}
+section+section,details{border-top:1px solid var(--line);padding-top:14px}details{margin:22px 0}summary{font-weight:600;cursor:pointer}a{color:var(--green)}.source{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:710px){.grid{grid-template-columns:minmax(0,1fr);gap:8px}main{padding-bottom:18px}h1{margin:22px 0 18px}}
+</style>
+<header><div>Video evidence review</div></header><main><h1>__QUESTION__</h1>
+<div class="grid"><section><video id="video" controls playsinline preload="metadata" src="__MEDIA__"></video>
+<div class="controls"><button id="play" type="button">Play evidence</button><span id="stamp"></span></div><p class="source">__SOURCE__</p></section>
+<aside><div class="methods" role="group" aria-label="Search pass"><button id="refined">Refined search</button><button id="coarse">Coarse search</button></div>
+<section aria-live="polite"><h2>Selected answer</h2><p id="ans">__ANSWER__</p><p id="why">__WHY__</p></section>
+<section><h2>Answer choices</h2><ol class="options" id="choices">__CHOICES__</ol></section></aside></div>
+<details><summary>How the evidence was selected</summary><p>__METHOD__</p><p>Each pass scores every answer choice. The refined pass searches around the winning coarse window. Model scores describe relative matches within this question.</p></details>
+<script type="application/json" id="result">__JSON__</script>
+<script>
+const data=JSON.parse(document.querySelector('#result').textContent);
+const el=id=>document.getElementById(id), v=el('video');
+let active='refined', playingEvidence=false;
+function seek(t) {
+  if (v.readyState) v.currentTime=t;
+  else v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true});
+}
+function select(pass) {
+  active=pass; playingEvidence=false; v.pause();
+  ['coarse','refined'].forEach(p=>el(p).setAttribute('aria-pressed',String(p===pass)));
+  const result=data[pass], span=result.evidence_s;
+  el('ans').textContent=result.answer??'Insufficient evidence';
+  el('why').textContent=result.explanation;
+  el('stamp').textContent=span?span.map(x=>x.toFixed(1)+' s').join(' – '):'';
+  el('play').disabled=!span;
+  [...el('choices').children].forEach((li,i)=>li.setAttribute('aria-current',String(i===result.answer_index)));
+  if(span) seek(span[0]);
+}
+['coarse','refined'].forEach(p=>el(p).onclick=()=>select(p));
+el('play').onclick=async()=>{
+ const span=data[active].evidence_s; seek(span[0]); playingEvidence=true;
+ try{await v.play()}catch{playingEvidence=false;el('stamp').textContent='Use the video controls to play this interval.'}
+};
+v.addEventListener('timeupdate',()=>{if(playingEvidence && v.currentTime>=data[active].evidence_s[1]){v.pause();playingEvidence=false}});
+select(active);
+</script></main></html>

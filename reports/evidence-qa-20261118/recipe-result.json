@@ -1,0 +1,104 @@
+{
+  "recordings": 3,
+  "observed_steps": 36,
+  "correct_alerts": 2,
+  "false_alerts": 0,
+  "missed_order_errors": 9,
+  "predictions": {
+    "1_20": {
+      "predicted": [],
+      "observed_steps": 12,
+      "unlocalized_rows": 0
+    },
+    "1_37": {
+      "predicted": [
+        {
+          "step_id": 6,
+          "start_s": 185.72548013647983,
+          "end_s": 254.974,
+          "late_prerequisites": [
+            8
+          ]
+        }
+      ],
+      "observed_steps": 12,
+      "unlocalized_rows": 0
+    },
+    "1_42": {
+      "predicted": [
+        {
+          "step_id": 1,
+          "start_s": 0.071,
+          "end_s": 31.87,
+          "late_prerequisites": [
+            3
+          ]
+        }
+      ],
+      "observed_steps": 12,
+      "unlocalized_rows": 0
+    }
+  },
+  "annotated_order_errors": {
+    "1_20": [],
+    "1_37": [
+      [
+        1,
+        56.075,
+        90.923
+      ],
+      [
+        6,
+        185.72548013647983,
+        254.974
+      ],
+      [
+        9,
+        326.159,
+        365.843
+      ],
+      [
+        8,
+        393.138,
+        430.408
+      ]
+    ],
+    "1_42": [
+      [
+        1,
+        0.071,
+        31.87
+      ],
+      [
+        4,
+        33.325,
+        122.061
+      ],
+      [
+        11,
+        62.116,
+        136.67
+      ],
+      [
+        3,
+        137.161,
+        147.652
+      ],
+      [
+        12,
+        149.234,
+        202.324
+      ],
+      [
+        9,
+        202.461,
+        228.506
+      ],
+      [
+        2,
+        355.451,
+        377.415
+      ]
+    ]
+  }
+}

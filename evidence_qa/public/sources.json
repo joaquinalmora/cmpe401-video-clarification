@@ -1,0 +1,50 @@
+[
+  {
+    "name": "next-val.csv",
+    "url": "https://raw.githubusercontent.com/doc-doc/NExT-GQA/63772e0256ad9e34b83d6a108f1ba2041b924607/datasets/nextgqa/val.csv",
+    "bytes": 638860,
+    "git_blob": "bc4272da9bcda1afbe60876cf06873da6b471c81"
+  },
+  {
+    "name": "next-spans.json",
+    "url": "https://raw.githubusercontent.com/doc-doc/NExT-GQA/63772e0256ad9e34b83d6a108f1ba2041b924607/datasets/nextgqa/gsub_val.json",
+    "bytes": 115228,
+    "git_blob": "dc7d05b0afdeb081863924c9b1f08a96754862f8"
+  },
+  {
+    "name": "next-map.json",
+    "url": "https://raw.githubusercontent.com/doc-doc/NExT-GQA/63772e0256ad9e34b83d6a108f1ba2041b924607/datasets/nextgqa/map_vid_vidorID.json",
+    "bytes": 331540,
+    "git_blob": "c7da63e91b6aabf3d009d2356fb68aba01ef37f4"
+  },
+  {
+    "name": "cook-steps.csv",
+    "url": "https://raw.githubusercontent.com/CaptainCook4D/annotations/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/annotation_csv/step_annotations.csv",
+    "bytes": 589048,
+    "git_blob": "b7b81c42fbd55c248742c33c0a07dfcfb6fab402"
+  },
+  {
+    "name": "cook-errors.csv",
+    "url": "https://raw.githubusercontent.com/CaptainCook4D/annotations/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/annotation_csv/error_annotations.csv",
+    "bytes": 1186275,
+    "git_blob": "b6f385668b60b5c6598409e346635fd141c59bb9"
+  },
+  {
+    "name": "cook-graph.json",
+    "url": "https://raw.githubusercontent.com/CaptainCook4D/annotations/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/task_graphs/microwaveeggsandwich.json",
+    "bytes": 906,
+    "git_blob": "aa4e6ada60c0c693c69722d375936e867d7819cb"
+  },
+  {
+    "name": "cook-split.json",
+    "url": "https://raw.githubusercontent.com/CaptainCook4D/annotations/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/data_splits/recordings_data_split_combined.json",
+    "bytes": 3299,
+    "git_blob": "cad3a68dfabacaffaffc17b4510dcd1a39d7f8c7"
+  },
+  {
+    "name": "cook-links.json",
+    "url": "https://raw.githubusercontent.com/CaptainCook4D/downloader/cf248fe2139fc6e37f9737141ec719948fbd1747/metadata/download_links.json",
+    "bytes": 700705,
+    "git_blob": "6aca4c4080b31dc0fdd0c800635db558d1952f58"
+  }
+]

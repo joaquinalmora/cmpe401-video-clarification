@@ -1,5 +1,7 @@
 # Video project — deliverable checklist
 
+In the shared course workspace, use the [submission to-do](../../HANDOFF.md#submission-to-do) for open actions, owners and deadlines. This checklist records the evidence for this project.
+
 [Recorded requirements and report structure](report-plan.md) are the requirement source for this checklist. Solo participation and professor approval of scope/trained component are confirmed. Recorded deadline: December 13, 2026. This is a local preparation checkpoint, not submission completion.
 
 | Component | Evidence | State / remaining work |
