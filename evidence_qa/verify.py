@@ -98,6 +98,17 @@ def main():
         vmetrics["refined"]["temporal_iou"] > vmetrics["coarse"]["temporal_iou"]
         or visual["refined"]["evidence_s"] != visual["coarse"]["evidence_s"]
     )
+    # Audio outlasting the video track makes the container longer than the last frame,
+    # as in NExT-GQA source 3462517143; the final window's midpoint then has no frame.
+    padded = out / "generated-long-audio.mp4"
+    subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", "-i", str(media), "-f", "lavfi", "-t", "12.6",
+         "-i", "anullsrc=r=16000:cl=mono", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+         "-c:a", "aac", "-threads", "2", str(padded)],
+        check=True,
+    )
+    tail = execute(padded, out / "visual-request.json", out / "long-audio", "color")
+    assert tail["refined"]["answer"] == "red", tail
     request = out / "caption-request.json"
     request.write_text(
         json.dumps(

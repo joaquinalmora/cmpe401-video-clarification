@@ -11,7 +11,7 @@ import sys
 import time
 
 from answer import HERE, ROOT, digest, get_interval, inspect_video, load_request
-from retrieval import answer, frame
+from retrieval import answer, frame, last_frame_s
 
 CHECKPOINT = ROOT / ".cache/ViT-B-32.pt"
 CLIP_SHA = "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
@@ -93,6 +93,7 @@ class Clip:
         self.torch = torch
         self.F = F
         self.media = path
+        self.last_frame = last_frame_s(path)
         self.progress = progress
         self.choices = choices
         prompts = [f"Question: {question} Answer: {choice}." for choice in choices]
@@ -134,7 +135,12 @@ class Clip:
             for i in range(0, len(windows), 4):
                 group = windows[i : i + 4]
                 images = [
-                    frame(self.media, (a + b) / 2, (224, 224), center_crop=True)
+                    frame(
+                        self.media,
+                        min((a + b) / 2, self.last_frame),
+                        (224, 224),
+                        center_crop=True,
+                    )
                     for a, b in group
                 ]
                 x = (

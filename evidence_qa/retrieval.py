@@ -54,6 +54,16 @@ def frame(path, time, size, center_crop=False):
     return np.frombuffer(raw, np.uint8).reshape(height, width, 3)
 
 
+def last_frame_s(path):
+    """Start of the final video frame; audio can make the container run past it."""
+    out = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+         "packet=pts_time", "-of", "csv=p=0", str(path)],
+        text=True,
+    )
+    return max(float(t) for t in out.split())
+
+
 PALETTE = {
     "red": (255, 0, 0),
     "blue": (0, 0, 255),
@@ -74,6 +84,7 @@ class Color:
 
     def __init__(self, path, choices):
         self.path = path
+        self.last_frame = last_frame_s(path)
         self.names = []
         for text in choices:
             found = (
@@ -92,7 +103,7 @@ class Color:
     def score(self, windows):
         rows = []
         for a, b in windows:
-            image = frame(self.path, (a + b) / 2, (64, 36)).astype(np.float32)
+            image = frame(self.path, min((a + b) / 2, self.last_frame), (64, 36)).astype(np.float32)
             # Soft area of matching pixels rewards visible coverage and tolerates compression.
             d2 = ((image[:, :, None, :] - self.colors) ** 2).sum(axis=-1)
             rows.append(np.exp(-d2 / (2 * 65**2)).mean(axis=(0, 1)))
