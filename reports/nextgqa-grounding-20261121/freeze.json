@@ -1,0 +1,66 @@
+{
+  "protocol": "docs/nextgqa-grounding-head-20261121.md",
+  "frozen_before_test_download": true,
+  "models": {
+    "full": {
+      "file_sha256": "414be323a16dc83ed9050e8c47f8a704a2c11707cc51f02a54c4a855a41239aa",
+      "tensor_sha256": "8e950d0a0ef1f042348297a1534994d9f2e8ecce1908474f8b6ed820995d0717",
+      "setting": {
+        "width": 64,
+        "decay": 0.0001,
+        "epochs": 40,
+        "tau": 0.3,
+        "mean_iou": 0.24162447840568035
+      }
+    },
+    "text": {
+      "file_sha256": "8e6828c09c575e7bb945c40b7b661a7fcf08539aa8efb722331aa5b77aa1ecd0",
+      "tensor_sha256": "e37a15856e542c1953a6ed25efc624cd6cab2a24cfe47ca40ec2109979937f8b",
+      "setting": {
+        "width": 128,
+        "decay": 0.0001,
+        "epochs": 40,
+        "tau": 0.3,
+        "mean_iou": 0.2455790053911164
+      }
+    },
+    "prior": {
+      "file_sha256": "6e0be4701a4f115030faa7d12740d61b36b687baffec2108cfd440fceaf73d11",
+      "tensor_sha256": "92fc93915ac1bc3368362df800ed393aeca2a74dd043c0143ab73d876b919b84",
+      "setting": {
+        "width": 64,
+        "decay": 0.0001,
+        "epochs": 10,
+        "tau": 0.7,
+        "mean_iou": 0.21657691173366733
+      }
+    }
+  },
+  "code_sha256": {
+    "evidence_qa/grounding/features.py": "e5d2a1e7621a77d9fabf56189554ba002e8487d9dc8ef295a1c97bfac3b0f917",
+    "evidence_qa/grounding/train.py": "67c04db60462d722559a7a19d840628b13871905540e64780e9554fc987de9ae",
+    "evidence_qa/grounding/score.py": "1e4a6e0d8bd918402ab7c52d10dc76863bff952746e57d6a5f7b5131c49523cb",
+    "evidence_qa/grounding/dataset.py": "bc49dcfacccfa0b05b86f8651c054e1d6f9dcca76a3e207d34de98f53efdb134",
+    "evidence_qa/grounding/baselines.py": "4e608d59cada9f8a30f8ec74d6d7431dcf08968258642b2927793f9faa460d17",
+    "evidence_qa/retrieval.py": "7e45b54369538eda40d66aced2812bbcb083869440dafa8c0a9d0c27507854d6",
+    "evidence_qa/live.py": "3d60c7ccbc045d6f203bbb7aa4742ef97eb1c216adbb9b114570060480d5738e",
+    "evidence_qa/answer.py": "e53532a38cead4d3ecc40578471fdb5b4272b46155c45444a9c2af67bfbd0809",
+    "evidence_qa/public/run_cohort.py": "bc6fe28675c4bccb7e4747d701b9cfbfce7cdc30e579ca6fa2257a4c1212e97b",
+    "src/clarify_video/inference.py": "3cba15d181613772f9eb69f10ad6a89420292eef33c7fd2e43065821037814ed"
+  },
+  "train": {
+    "videos": 519,
+    "questions": 3033,
+    "keys_sha256": "edc69e0308fbf934162d80b08952085d9e47e525ec100195b54ce5ea5ec45be9"
+  },
+  "test_cohort": {
+    "source": "https://raw.githubusercontent.com/doc-doc/NExT-GQA/63772e0256ad9e34b83d6a108f1ba2041b924607/datasets/nextgqa/",
+    "files": [
+      "test.csv",
+      "gsub_test.json",
+      "map_vid_vidorID.json"
+    ],
+    "rule": "dataset.py --mode first --count 200, disjoint from all validation manifests"
+  },
+  "primary": "mean IoU full minus text, paired bootstrap 10000 seed 401; claim only if lower bound > 0"
+}
