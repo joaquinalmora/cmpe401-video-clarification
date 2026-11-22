@@ -21,7 +21,9 @@ sys.path.insert(0, str(HERE.parent))
 from answer import ROOT, inspect_video  # noqa: E402
 from retrieval import bins, frame, last_frame_s  # noqa: E402
 
-CONVERT = ["-map", "0:v:0", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-an"]
+# H.264 4:2:0 needs even dimensions; real Flash sources include 500x375. Crop drops at most one row or column.
+CONVERT = ["-map", "0:v:0", "-vf", "crop=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-preset", "medium",
+           "-crf", "18", "-pix_fmt", "yuv420p", "-an"]
 MEAN = np.array([0.48145466, 0.4578275, 0.40821073], np.float32).reshape(1, 3, 1, 1)
 STD = np.array([0.26862954, 0.26130258, 0.27577711], np.float32).reshape(1, 3, 1, 1)
 

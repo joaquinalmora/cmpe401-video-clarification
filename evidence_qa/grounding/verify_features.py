@@ -29,13 +29,17 @@ def main():
             dict(qid="0", question="What color is the signal light?", choices=["blue", "red", "green"]),
             dict(qid="1", question="What is shown?", choices=["a dog", "a light", "a car", "a tree", "a cup"]),
         ]
+    # Real NExT-GQA Flash files can have odd dimensions (500x375), which H.264 4:2:0 rejects without scaling.
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc=size=161x91:rate=2:duration=6",
+                    "-c:v", "flv", "-f", "flv", str(clips / "1003.mp4")], check=True)
+    questions["1003"] = [dict(qid="0", question="What is shown?", choices=["bars", "a dog"])]
     (out / "questions.json").write_text(json.dumps(questions))
     command = [sys.executable, "-B", str(HERE / "features.py"), str(out / "questions.json"), str(clips),
                str(out / "features")]
     proc = subprocess.run(command, capture_output=True, text=True)
     assert proc.returncode == 0, proc.stderr[-2000:]
     receipt = json.loads((out / "features" / "receipt.json").read_text())
-    assert receipt["converted"] == ["1002"] and receipt["missing"] == [], receipt
+    assert receipt["converted"] == ["1002", "1003"] and receipt["missing"] == [], receipt
     for vid in ("1001", "1002"):
         data = np.load(out / "features" / f"{vid}.npz")
         frames, windows = data["frames"], data["windows"]
@@ -46,7 +50,7 @@ def main():
         red = frames @ data["answers"][0, 1] - frames @ data["answers"][0, 0]
         assert 5 <= windows[red.argmax(), 0] < 7, (vid, red)
     assert subprocess.run(command, capture_output=True).returncode != 0
-    result = dict(status="passed", checks=["Flash file converted and recorded", "12 normalized 1 s frame embeddings",
+    result = dict(status="passed", checks=["Flash files converted and recorded, including odd dimensions", "12 normalized 1 s frame embeddings",
                   "question and padded choice embeddings aligned", "red frames match the red choice", "overwrite refused"])
     (out / "verification.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
