@@ -81,8 +81,12 @@ def main():
             converted.append(vid)
         windows = bins(0, inspect_video(media)["duration_s"], 1)
         last = last_frame_s(media)
-        with torch.inference_mode():
+        try:
             images = np.stack([frame(media, min((a + b) / 2, last), (224, 224), center_crop=True) for a, b in windows])
+        except ValueError:  # protocol: a source that cannot be decoded is missing for every method
+            missing.append(vid)
+            continue
+        with torch.inference_mode():
             x = (torch.from_numpy(images).permute(0, 3, 1, 2).float() / 255 - torch.from_numpy(MEAN)) / torch.from_numpy(STD)
             frames = np.concatenate([F.normalize(model.encode_image(x[i:i + 16]).float(), dim=-1).numpy()
                                      for i in range(0, len(x), 16)])

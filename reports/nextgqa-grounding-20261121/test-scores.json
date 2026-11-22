@@ -1,0 +1,109 @@
+{
+  "methods": {
+    "full_head": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5"
+      ],
+      "mean_iou": 0.23728701077736722,
+      "iou_at_0.3": 0.315,
+      "iou_at_0.5": 0.165,
+      "mean_iop": 0.29368104169380654,
+      "iop_at_0.5": 0.235,
+      "answer_accuracy": 0.38,
+      "grounded_accuracy": 0.1
+    },
+    "text_time_head": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5"
+      ],
+      "mean_iou": 0.22963841100841764,
+      "iou_at_0.3": 0.295,
+      "iou_at_0.5": 0.135,
+      "mean_iop": 0.2806589633858785,
+      "iop_at_0.5": 0.17,
+      "answer_accuracy": 0.38,
+      "grounded_accuracy": 0.085
+    },
+    "prior_head": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5"
+      ],
+      "mean_iou": 0.21351522739938203,
+      "iou_at_0.3": 0.2,
+      "iou_at_0.5": 0.09,
+      "mean_iop": 0.2161102010923632,
+      "iop_at_0.5": 0.09,
+      "answer_accuracy": 0.38,
+      "grounded_accuracy": 0.05
+    },
+    "zero_shot_clip": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5",
+        "3509821194-5"
+      ],
+      "mean_iou": 0.14507120365712975,
+      "iou_at_0.3": 0.225,
+      "iou_at_0.5": 0.105,
+      "mean_iop": 0.30307507130149497,
+      "iop_at_0.5": 0.305,
+      "answer_accuracy": 0.395,
+      "grounded_accuracy": 0.155
+    },
+    "middle_half": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5"
+      ],
+      "mean_iou": 0.1859108609468786,
+      "iou_at_0.3": 0.26,
+      "iou_at_0.5": 0.125,
+      "mean_iop": 0.22777656728163756,
+      "iop_at_0.5": 0.14,
+      "answer_accuracy": 0.38,
+      "grounded_accuracy": 0.065
+    },
+    "moment_detr_question": {
+      "questions": 200,
+      "missing": [
+        "6118838509-5"
+      ],
+      "mean_iou": 0.158015102170015,
+      "iou_at_0.3": 0.215,
+      "iou_at_0.5": 0.09,
+      "mean_iop": 0.22647707442445822,
+      "iop_at_0.5": 0.18,
+      "answer_accuracy": 0.38,
+      "grounded_accuracy": 0.11
+    }
+  },
+  "comparisons": {
+    "full_head-text_time_head": {
+      "mean_iou_difference": 0.007648599768949604,
+      "resamples": 10000,
+      "ci95": [
+        -0.024339165541298294,
+        0.0392849214280695
+      ]
+    },
+    "full_head-prior_head": {
+      "mean_iou_difference": 0.023771783377985203,
+      "resamples": 10000,
+      "ci95": [
+        -0.0024502609447677984,
+        0.050966752647761224
+      ]
+    },
+    "text_time_head-prior_head": {
+      "mean_iou_difference": 0.016123183609035596,
+      "resamples": 10000,
+      "ci95": [
+        -0.010408300900725493,
+        0.04288910100156073
+      ]
+    }
+  }
+}
