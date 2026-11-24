@@ -60,7 +60,8 @@ def main():
         rng = np.random.default_rng(401)
         means = diff[rng.integers(0, len(diff), (10000, len(diff)))].mean(axis=1)
         report["comparisons"][f"{a}-{b}"] = {"mean_iou_difference": diff.mean(), "resamples": 10000,
-                                             "ci95": np.percentile(means, [2.5, 97.5]).tolist()}
+                                             "ci95": np.percentile(means, [2.5, 97.5]).tolist(),
+                                             "p_one_sided": float((means <= 0).mean())}  # share of resampled means at or below zero
     args.output.write_text(json.dumps(report, indent=2, default=float) + "\n")
     print(json.dumps({k: round(v["mean_iou"], 4) for k, v in report["methods"].items()}))
 
