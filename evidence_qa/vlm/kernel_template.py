@@ -97,10 +97,14 @@ class Qwen:
         text = self.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
         clip = self.torch.from_numpy(video.copy()).permute(0, 3, 1, 2)
         inputs = self.processor(text=[text], videos=[clip], fps=fps, return_tensors="pt").to(self.model.device)
+        # The processor ignores `fps` for frames passed as arrays and assumes 24 fps, which compresses the video's
+        # timeline (found in the first development run). Set the seconds per temporal patch from the sampled rate.
+        step = self.processor.video_processor.temporal_patch_size / fps
+        inputs["second_per_grid_ts"] = self.torch.tensor([step], device=self.model.device)
         with self.torch.inference_mode():
             out = self.model.generate(**inputs, max_new_tokens=256, do_sample=False, use_cache=True)
         if not hasattr(self, "time_check"):  # confirm the frame rate reaches the model's time encoding
-            self.time_check = dict(fps=fps, second_per_grid_ts=inputs["second_per_grid_ts"].tolist() if "second_per_grid_ts" in inputs else None)
+            self.time_check = dict(fps=fps, second_per_grid_ts=inputs["second_per_grid_ts"].tolist())
         return self.processor.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)[0]
 
 
