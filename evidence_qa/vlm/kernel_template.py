@@ -5,6 +5,7 @@ stand-in model and --clips skips the download, for the local process E2E.
 """
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -24,7 +25,7 @@ PROMPTS = {
            "Question: {question}\nOptions:\n{options}\n\n"
            'Reply with JSON only: {{"answer": "<letter>", "start": <seconds>, "end": <seconds>}}'),
 }
-FRAME_SIZE = (392, 280)  # multiples of 28, about 4:3
+FRAME_SIZE = (224, 168)  # multiples of 28, 4:3; 392x280 ran out of memory on a T4 in the smoke run
 MAX_FRAMES = 128
 CONVERT = ["-map", "0:v:0", "-vf", "crop=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-preset", "medium",
            "-crf", "18", "-pix_fmt", "yuv420p", "-an"]
@@ -100,6 +101,7 @@ class Qwen:
 
 
 def main():
+    os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=Path("/kaggle/working/vlm"))
     ap.add_argument("--clips", type=Path, help="local clips instead of downloading (E2E)")

@@ -19,9 +19,11 @@ Both repositories were confirmed on Hugging Face on November 24 as Apache-2.0 an
 
 **Precision.** The T4 has no native bfloat16, and Qwen2.5-VL has reported float16 overflow problems. A smoke run on three development videos, including the longest, fixes the precision before the full development run: float16 if no reply is empty or non-finite, otherwise the vision tower in float32. The choice and its smoke results are committed before the full development run.
 
+**Smoke result (November 24).** At 392×280 pixels and up to 128 frames (about 9,000 visual tokens), both models ran out of GPU memory on the 90 s and 38 s smoke videos; the 20 s video returned valid JSON from both in float16. The frame size was reduced to 224×168 (about 3,100 visual tokens) before any full development run, keeping the 128-frame cap, and PyTorch's expandable memory segments were enabled.
+
 ## Inference
 
-For each question the model receives the video, the question and the five lettered choices, and must answer in JSON: `{"answer": "<letter>", "start": <seconds>, "end": <seconds>}`. Frames are 392×280 pixels, sampled at the configured rate and thinned uniformly to at most 128 frames; the frames and effective rate actually used are recorded per video, and the model is told that effective rate. Greedy decoding with at most 256 new tokens. The last JSON object in the reply is used, so a model that reasons first can still answer.
+For each question the model receives the video, the question and the five lettered choices, and must answer in JSON: `{"answer": "<letter>", "start": <seconds>, "end": <seconds>}`. Frames are 224×168 pixels, sampled at the configured rate and thinned uniformly to at most 128 frames; the frames and effective rate actually used are recorded per video, and the model is told that effective rate. Greedy decoding with at most 256 new tokens. The last JSON object in the reply is used, so a model that reasons first can still answer.
 
 The predicted span is clipped to [0, decoded video duration]. A reply counts as **missing** (zero overlap and a wrong answer, even if its letter was valid) when it cannot be parsed, names a letter outside the choices, has end ≤ start, or has nothing left after clipping. An out-of-memory error, timeout or other generation failure also counts as missing, with no retry at another setting; a stopped session may be resumed with the same configuration, and the resume is logged.
 
