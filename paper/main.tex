@@ -1,0 +1,249 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[margin=0.75in,columnsep=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times,amsmath,amssymb,booktabs,graphicx,microtype,xcolor,fancyhdr,flushend}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Feedback-Directed Video Retrieval Under an Explicit Compute Budget},pdfauthor={CMPE 401 local review draft},pdfsubject={Implemented video studio, operational evidence, and fixed reused-TRAIN routing benchmark}}
+\raggedbottom
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{9pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize CMPE 401 local review draft | 27 October 2026 (UTC)}
+\fancyfoot[R]{\footnotesize\thepage}
+\title{Feedback-Directed Video Retrieval\\Under an Explicit Compute Budget}
+\author{CMPE 401 | Local review draft}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{abstract}
+A clarification reply can select an existing video moment, but reranking cannot create a missing proposal. We implement a local interactive video-search studio that separates selection from one bounded physical crop search. Released Moment-DETR and frozen CLIP supply retrieval; project code owns routing, the model adapter, process supervision, interface and decision replay. A fixed comparison uses 70 existing fitting sources and 140 intents, with current initial predictions locked before privileged reply simulation. A separate target-free stage preserves 29 originals and makes 41 disclosed trim/pad derivatives shared by every policy. Filtering and conditional recovery each achieve 83/140 hits; always-search achieves 79. Compatible originals exist for 139/140 intents, so conditional recovery searches once and adds no hit. Always-search rescues five filtering failures but harms nine correct results. Actual shared execution completes 207 cold retrieval requests with 1.581\,GB sampled peak memory; all 560 recorded policy traces replay in standard-library Python without model assets. The contribution is an implemented, auditable recovery system and a measured limitation of its heuristic. Perfect simulated replies and an enriched reused-TRAIN cohort do not establish held-out effectiveness, optimal routing or human benefit.
+\end{abstract}
+
+\section{Introduction}
+A video-search result is a proposal about what a query means and where its event occurs. Even when several proposals look plausible to a model, their scores do not establish which occurrence a person intended. Returning alternatives creates one opportunity for correction. If the intended occurrence is absent from all alternatives, however, selecting a different rank cannot recover it. A useful interaction must distinguish choosing among retrieved moments from spending additional compute to retrieve again.
+
+This distinction motivates the studio's question: \emph{when should a categorical correction rerank existing moments, and when should the system run one bounded recovery search?} The present router uses an explicit heuristic. After showing the initial top-ranked interval, it finds original proposals compatible with a reply such as earlier or later. Conditional recovery searches only if that compatible set is empty. An always-search control performs the same permitted search even when compatible originals exist. The comparison exposes an important failure case: a compatible original can still be wrong, so compatibility is neither calibrated confidence nor evidence that search is unnecessary.
+
+The project began with learned clarification and reranking experiments. Their mixed and negative outcomes remain evidence. In particular, an earlier locked internal assessment obtained 3/48 hits for a frozen readout after numerical objective certification against 30/48 for its historical crop control. That result concerns a different backend and assessment, not the studio benchmark reported here. It motivates explicit simple controls and careful information boundaries, without implying that all feedback architectures fail. The exposed assessment stays closed to retuning.
+
+The new system connects the methodological distinction to executable behavior. A local workbench plays the shown interval and accepts one reply. The engine records a legal transition, the runtime owns at most one recovery worker, and the result can be replayed without loading a model. Source, media, query, checkpoint and crop bindings make the recorded choice inspectable. Failure, cancellation, unsure replies and unresolved support are represented directly.
+
+This paper contributes a prediction-only session interface separating existing-candidate selection from physical crop recovery, resource and provenance mechanisms for bounded execution, and a completed same-information comparison on a fixed reused training cohort. The comparison exposes a limitation: compatible-but-wrong originals usually prevent the conditional trigger from searching. A separate fixed operational illustration and portable replay support inspection of the implementation. Generalization and human-benefit claims require different evidence.
+
+\section{Related Work and Scope}
+QVHighlights provides natural-language video queries with temporal annotations; Moment-DETR predicts moments using a transformer encoder--decoder~\cite{lei2021}. The studio uses the released CLIP-only raw-video path. This local component choice is not a reproduction of the full published training or benchmark setting. CLIP supplies frozen image/text representations~\cite{radford2021}; the project does not claim to have trained those encoders or the released localizer.
+
+Interactive refinement of video queries already exists. FuzzySeek addresses multimodal refinement of imprecise queries~\cite{mishra2026}. Our scope is a small local system with one categorical reply, explicit crop-call limits and replayable decisions. We do not claim that interactive retrieval or the idea of clarification is novel. Distinctiveness lies in the implemented constraints, ownership boundaries and evidence that another person can inspect.
+
+Relevance feedback can also refer to deciding whether query-relevant content exists. Temporal sentence grounding with relevance feedback explicitly studies that setting~\cite{dong2024}. The studio's unresolved state has a different meaning: the allowed process did not select a compatible interval. It does not establish that the event is absent from the video. Similarly, a separate fixed-candidate question-value analysis cannot estimate the value of discovering a new candidate. Asking and post-answer compute routing therefore remain separate mechanisms.
+
+\section{Task and Recovery Rule}
+\subsection{Prediction-only inputs}
+For a configured video of duration $T\leq150$ seconds and query $q$, the initial localizer returns at most ten ranked candidates
+\begin{equation}
+ C=\{c_j=(a_j,b_j,z_j)\}_{j=1}^{K},\qquad 1\leq K\leq10,
+\end{equation}
+where $a_j,b_j$ are absolute video seconds and $z_j$ is a model score. The shown interval is $s=[a_1,b_1]$. Query, duration, video hash, checkpoint hash, backend, retrieval region and candidates are the engine's exact prediction fields. Source-video, clip and query identifiers are additionally bound by the controller's immutable input graph. Neither interface receives an annotation target or a future answer.
+
+The initial region covers the complete configured clip. A reply becomes available only after that prediction. The actual interface supports earlier, later, overlap and unsure; the annotation simulator emits only the three categorical temporal relations. Finishing without a question and replying unsure both keep the shown interval, with different recorded reasons. Unsure is not recorded as confirmation.
+
+Let $\rho(c,s)$ denote the project's frozen temporal relation rule. For a categorical reply $r$, define compatible original support as
+\begin{equation}
+ A_r=\{c\in C:\rho([a_c,b_c],s)=r\}.
+\end{equation}
+Filtering selects the highest-scored member of $A_r$, with original order resolving ties. An empty compatible set produces an explicit unresolved result. All policies use the same relation implementation rather than reconstructing response labels independently.
+
+\subsection{Four controls}
+Table~\ref{tab:policies} states the controls. Original ranking is a no-feedback reference, so it does not receive an answer. The three feedback policies receive exactly the same reply and initial prediction. No learned confidence threshold chooses a strategy.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{.22\columnwidth}p{.65\columnwidth}}
+\toprule
+Control & Decision after the initial result\\
+\midrule
+Original & Keep the shown top-ranked interval; no question.\\
+Filter & Choose the best compatible original or remain unresolved.\\
+Conditional & Filter when $A_r\ne\varnothing$; otherwise request one crop if support and budget permit.\\
+Always search & Request one crop after a categorical reply whenever its support is nonempty.\\
+\bottomrule
+\end{tabular}
+\caption{Original receives no reply; the three feedback controls share the same reply. A maximum of one recovery applies to each intent.}
+\label{tab:policies}
+\end{table}
+
+The conditional rule can be written as a request indicator
+\begin{equation}
+ d_{\mathrm{cond}}=\mathbf{1}[A_r=\varnothing,\ G(s,r,T)\ne\varnothing,\ B>0],
+\end{equation}
+where $B$ is the remaining recovery-call allowance and $G$ is the unchanged two-second-grid crop rule. The support is locked before execution. Empty support or exhausted allowance is retained, not replaced by a different region or answer. Conditional recovery can save calls when a compatible original exists, but cannot detect from compatibility alone whether that original matches the intended occurrence.
+
+\begin{figure}[t]
+\centering
+\fbox{\parbox{0.91\columnwidth}{\centering\small
+Configured video hash + query + checkpoint hash\\[2pt]
+$\downarrow$\\[2pt]
+Owned initial worker $\rightarrow$ ranked proposals + shown interval\\[2pt]
+$\downarrow$ one reply\\[2pt]
+Compatible originals $\quad\vert\quad$ one locked crop request\\[2pt]
+$\downarrow$ selection or owned recovery worker\\[2pt]
+Selected interval, unresolved result, failure or cancellation\\[2pt]
+$\downarrow$\\[2pt]
+Hash-bound events $\rightarrow$ standard-library replay}}
+\caption{The implemented runtime separates pure decision transitions from model execution. Targets belong only to privileged simulation/scoring after the relevant locks.}
+\label{fig:runtime}
+\end{figure}
+
+\subsection{Physical recovery and selection}
+A requested support $[\ell,u]$ is physically re-encoded into a local crop. The adapter checks its duration and provenance, runs the same released retrieval components with the same query, and maps crop-relative endpoint seconds back to the original video:
+\begin{equation}
+ [a',b']\longmapsto[\ell+a',\ell+b'].
+\end{equation}
+Mapped candidates are checked against the locked region and configured duration. This path differs from historical controls that sliced cached features; their outcomes are not interchangeable measurements of the same backend.
+
+After recovery, compatible originals and compatible new proposals form a single selection pool. Highest score wins, with original candidates first for exact ties. These scores are not calibrated across retrieval contexts. A high-scored crop prediction may displace a useful original, and a changed timestamp is not itself an improvement. Coverage, harms and unresolved cases therefore accompany aggregate success in the evaluation.
+
+The engine permits at most one reply and one recovery attempt. It records a requested attempt even when execution fails, and retains explicit failure or fallback reasons. Cancellation never invents a selected interval. A budget is an execution constraint, not evidence that further search would be worthless.
+
+\section{System and Provenance}
+\subsection{Separate mechanisms and owned work}
+The pure session engine owns legal transitions and selection. A model adapter owns decoding, feature extraction, crop execution and coordinate mapping. The service translates local requests into persistent session and operation claims before starting work. The interface displays shown/selected intervals and permits playback, one reply and trace download. The released retrieval models remain attributed dependencies; these surrounding mechanisms are project code.
+
+Each workspace has one server owner, and an operation claim persists across restart. Reopening a workspace does not restore an already consumed call. One worker executes at a time and shares the course compute mutex. Process identities use PID and creation time, so cleanup acts on matching owned processes rather than a broad process-name search. Parent death and cancellation terminate owned work and retain partial artifacts. The runtime is verified on macOS/Darwin; equivalent supervision on other operating systems is not established.
+
+Torch intra-op and inter-op threads are set to two before model construction. Physical crop decoding, filtering and output use one ffmpeg thread. Sampling remains one frame per two seconds for supported clips. Worker accounting includes initialization, decoding, feature extraction and localizer execution; encoder requests are reported separately from localization-head forwards. A head-call count is not the number of all internal neural operations.
+
+These controls are cooperative safeguards in trusted project code. They do not provide adversarial containment or a kernel-enforced resource guarantee for the whole machine. Sampled process-tree memory may miss a brief peak. Another application can affect local timings. Limits and receipts constrain the claim to the measured execution rather than promising hardware-independent latency.
+
+\subsection{Bindings, caches and resource ledgers}
+The source freeze binds executable code, protocols and the model assets used by a prepared stage. Every prediction request identifies media, query, duration, checkpoint and absolute region. Original media, re-encoded crop, feature recipe, cache metadata and feature bytes have separate hashes. A cache entry must match its requested recipe and stored bytes; cache-hit status is disclosed. This prevents an accidental warm feature result from being presented as fresh processing or a foreign crop from entering a recorded session.
+
+Inference workers receive exact target-free requests. Label and global reply-plan paths are excluded from that interface. Privileged simulation/scoring is separate from prediction, with initial and reply locks controlling release. A prospective input hash is an integrity binding; it does not make an annotation available to the retrieval method.
+
+The natural operational example used a fresh 600-charged-second family: 180 seconds conservatively reserved for QA, up to 300 for workers, and 120 for verification/reporting. The fixed benchmark used a separate 7,200-second family, with 900 QA, at most 6,000 execution seconds and 300 report reserve. Both use two numerical threads, sampled tree RSS at most 3\,GB and a 5\,GB disk reserve. Individual retrieval stages are capped at 150 seconds. A fresh single-use activation and current cutoff are required; an old cutoff or consumed activation cannot be reset to continue.
+
+A charged reserve is not a measurement of elapsed worker computation. Reports distinguish it from observed wall time. Exhaustion, incomplete cleanup or a failed model/resource stage stops the benchmark family. It does not authorize a retry, larger budget or smaller cohort. Closure and quality success are separate states.
+
+\subsection{Replay and closed-run verification}
+The version-1 trace stores predictions, requests and legal actions in a hash chain. Pure Python replay verifies sequence, exact fields, provenance and recalculated selected state without loading a numerical library or model. It does not reproduce encoder/head tensors, authenticate a person or sign an artifact. Someone could construct a different entire unsigned legal history; replay is an integrity and reproducibility mechanism, not an authorship proof.
+
+Typed JSON numbers are part of this format. A real browser acceptance run passed five interaction/layout/playback checks, then its wrapper failed when the test harness parsed and reserialized the downloaded response: floating literals such as \texttt{12.0} became \texttt{12}. The harness now saves raw response text. Offline Fetch/replay checks verify that correction; they are not a new successful browser capture. The original failed wrapper and its artifacts remain preserved.
+
+Closed-run verification loads the archived pure engine under a private package namespace and checks immutable manifests, source copies, seals, requests, caches, ledgers and process closure. It reports subsequent working-tree drift without rebinding old evidence or weakening the active runtime's strict source checks. A failed run may pass evidence-integrity verification while remaining operationally failed.
+
+\section{Fixed Routing Benchmark}
+\subsection{Fixed reused-TRAIN cohort}
+The benchmark uses exactly the existing 70 fitting sources and 140 unchanged intended intervals: two intents for the same video/query on each source. This cohort was previously used for fitting and derives from an enriched intended-occurrence study. It is not a new random sample, held-out evaluation or independent confirmation set. The stopped learned-readout family, exposed 24-source internal assessment, 38 development sources and 120 reserved confirmation sources remain closed.
+
+Media preparation derives source-to-case indices from hash-bound ordered task metadata and the fixed fitting membership before opening an old aggregate. The normalizer hashes the complete aggregate as opaque bytes, structurally locates its rows, and semantically decodes only the selected 70 TRAIN objects. Other rows are not decoded, logged or inspected. It verifies selected identities, canonical paths, prediction hashes and historical media hashes/byte counts. All 70 videos, totaling 762,671,415 bytes, passed this provenance preparation. No target annotation or feature array was opened for normalization.
+
+No source is replaced after a missing or mismatched input, model failure or unattractive result. The existing 400-source plan and its screening/failure dispositions are preserved. Both intents remain even if their newly simulated answers coincide; no new screening criterion restores directional diversity. These choices preserve the intended denominator and prevent a favorable subset from defining the comparison.
+
+\subsection{Media extent and canonical inputs}
+Metadata preflight found 29 conforming originals, 38 video-stream overruns shorter than one original frame period, and three short videos whose declared endpoints equal the two-second ceiling of their physical extent. A separately frozen preparation preserved the 29 originals and applied one 30-fps H.264 trim/pad recipe to the 41 affected clips before model activation. This changes preprocessing through whole-clip resampling/re-encoding. Original hashes, derivative hashes, source/query identities and all 140 intended intervals remain fixed. Every policy receives the same configured media. Synthetic tails are descriptive caveats and cannot remove episodes.
+
+All 70 outputs passed independent hash, dimension, origin, endpoint, frame-count and presentation-timestamp checks. Preparation used 861.592 supervised worker seconds and 1,281.592/1,800 charged seconds, with a sampled peak of 95.011\,MB and 132 ended process identities. Its separate budget does not enlarge the 7,200-second routing family. Holding a terminal frame supplies no recovered visual evidence.
+
+\subsection{Lock before privileged simulation}
+One current studio initial prediction is executed per source, at most 70. All initial predictions and dispositions are locked before target annotations are semantically opened. Historical replies are invalid for the new run because the newly shown interval may differ from the historical one.
+
+Only after complete initial locking does a separate privileged simulator read the exact fitting targets. For each intent it derives earlier, later or overlap relative to the new shown interval using the same relation rule as the engine. A valid single target defines a categorical relation; no new unsure rule is introduced. The planner receives only the emitted reply and prediction. Replies, four-control plans and required crop regions are locked before any recovery worker starts.
+
+At most 140 distinct crops may be required. Identical requests share a prediction only when source, query, media, checkpoint and absolute region agree. Sharing occurs across policies and across the two intents when their requests coincide. This is disclosed computation reuse, not another independent observation. Original receives no answer; all three feedback controls receive the identical answer for each intent.
+
+\subsection{Quality and cost endpoints}
+For predicted interval $p$ and the single fixed intended target $t$, temporal overlap is
+\begin{equation}
+ \operatorname{IoU}(p,t)=\frac{|p\cap t|}{|p\cup t|}.
+\end{equation}
+A hit has IoU at least 0.5. The complete benchmark reports hits/140, mean IoU, complete two-intent source pairs, unresolved/fallback counts and harms/rescues relative to filtering. Unresolved selections have zero overlap. Initial, compatible-original and crop coverage are privileged diagnostic metrics, never method inputs. A compatible-but-wrong case is particularly informative for the conditional heuristic.
+
+The two intents share one source and initial prediction. Thus 140 episodes are not 140 independent videos. Source-paired summaries accompany episode counts, and gains and losses are both retained. No quality outcome selects a new default, threshold, source pool or model checkpoint in this stage.
+
+Logical requested calls per policy are separate from actual shared execution. A per-episode logical initial request can reuse a source's one measured initial prediction, and identical crop requests can share one actual worker. Measured stage costs, cache status, initialization/feature/head components and sampled memory are reported for actual work. Any derived policy cost is not an independently measured interactive latency. The fixed benchmark contains no training, threshold search or reliability grid.
+
+If an initial phase or required crop fails, the family stops without retry. All 70-source/140-intent disposition metadata remain, including failed and not-attempted work. An incomplete family does not publish an invented full quality comparison. This differs from assigning zero to an unresolved result in a successfully completed protocol. Synthetic failed-initial scorer fixtures do not authorize continuation past a failed production ledger.
+
+\section{Completed Evidence}
+\subsection{Functional and browser evidence}
+The required 62 project regressions passed. The new source-bound acceptance includes 11 media-preparation and 15 integrated batch process groups, plus five cached-report and four portable-export groups. These exercise strict inputs, prediction/crop provenance, request sharing, cancellation/failure, ledger arithmetic and replay. Synthetic fixtures establish implemented behavior, not retrieval quality. The generated-fixture browser run additionally exercised actual TCP assets, MP4 playback endpoints, an API reply/recovery, phone layouts at 390 and 320 pixels, and literal query rendering with unresolved filtering. Its later trace-export failure and offline correction are reported separately above.
+
+\subsection{Fixed natural operational illustration}
+The first source in the existing fitting order was fixed prospectively, including its local media hash, query and one scripted \emph{later} reply. Its duration was 150 seconds. No annotation target was read and no quality scoring occurred. Table~\ref{tab:natural} reports selected intervals from the same initial prediction and reply.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Control & Selected seconds & Logical calls\\
+\midrule
+Original &90.438--122.330&1\\
+Filter &128.699--138.594&1\\
+Conditional &128.699--138.594&1\\
+Always search &130.664--138.802&2\\
+\bottomrule
+\end{tabular}
+\caption{One scripted reused-TRAIN illustration. The actual shared work was one initial and one physical crop retrieval. These are selections, not accuracy results.}
+\label{tab:natural}
+\end{table}
+
+Conditional recovery found a compatible original and therefore avoided an additional request. Always-search used its one permitted physical crop, $[122,150]$, and selected a different compatible interval. The example demonstrates the routing distinction; it does not establish which selected interval better matches the query or intended occurrence.
+
+Actual shared work used 24.833257 worker seconds and a sampled peak of 1,207,451,648 bytes (1.207\,GB). Both feature accesses were cold. There were two localization-head forwards and two requests each for video and text encoding. The ledger closed idle and consumed at 324.833257/600 charged seconds, including 300 reserved seconds. Verification checked 58 archived workspace sources, four additional outer-contract sources, three pinned assets, 12 opaque inputs and 12 ended process identities, with no source drift at closure. These are one laptop's operational measurements, not representative production latency.
+
+All four control traces replayed in an environment without NumPy, SciPy, Torch or TensorFlow, together with the existing eight session checks. Prediction-only traces and standard-library source are included for source-clone replay; third-party media, weights and target annotations are omitted. The natural run used the real API handler through a stdio bridge, not a new browser/TCP capture on that clip.
+
+\subsection{Completed routing comparison}
+\label{sec:routing-results}
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Control & Hits/140 & mIoU & Pairs/70 & Calls\\
+\midrule
+Original &43&0.272&0&140\\
+Filter &83&0.508&22&140\\
+Conditional &83&0.510&22&141\\
+Always search &79&0.488&21&280\\
+\bottomrule
+\end{tabular}
+\caption{Fixed reused-TRAIN comparison. Pairs require both intents correct. Calls sum logical retrieval requests over 140 intents; actual shared work and independent policy latency are separate scopes.}
+\label{tab:routing}
+\end{table}
+
+Table~\ref{tab:routing} retains all 140 intents. Compatible originals exist in 139 cases, where conditional recovery exactly matches filtering. Its single search resolves the remaining abstention with IoU 0.309886, below the hit threshold. The 56 wrong filtering outputs with nonempty compatible support never trigger another search. Always-search rescues five filtering failures and harms nine correct results, with all nine harms selecting a crop candidate. Eight source pairs lose total hits and four gain. The complete-pair count falls from 22 to 21.
+
+Target-using diagnostic coverage is 99/140 for any initial proposal, 97 for compatible originals, 95 for any crop proposal and 91 for compatible crop proposals. These overlapping oracle counts are neither additive nor method inputs. No target intersects the three prelocked synthetic tails; one always-search output does. All episodes remain in the primary denominator, and these counts do not establish preprocessing neutrality.
+
+Actual shared work is 70 initial and 137 distinct crop requests: three requests serve both intents. All 207 feature accesses are cold, with 207 localizer calls and 207 requests each for video and text encoding. Prediction stages use 2,640.947 seconds; full execution including controllers and privileged stages uses 2,786.020. The family closes idle and consumed at 3,986.020/7,200 charged seconds, including 1,200 reserved seconds. Sampled prediction-tree peak is 1,580,597,248 bytes. All 209 stages end cleanly without forced cleanup, and 1,065 recorded process identities end.
+
+Closed verification checks source/input/cache/crop bytes and reconstructs the score. A separate implementation reproduces all 560 policy selections and IoUs, 280 source-policy pairs, 1,261 trace events, truthful replies and diagnostics. It rechecks 72 text sources and 1,656 nonbinary locked artifacts while reusing the main verifier's bound binary and current-liveness proof. The nine-file portable bundle replays all 560 traces in an isolated environment without NumPy, SciPy, Torch or TensorFlow. It contains predictions, simulated replies and the frozen pure engine, with no targets, evaluation metrics, media or weights.
+
+
+\section{Discussion and Limitations}
+\paragraph{Compatibility is a weak routing signal.}
+The conditional rule is cheap and inspectable, but a nonempty compatible set can hide the intended occurrence's absence or a wrong highest score. Always-search can recover support or discard a useful original through uncalibrated score comparison. Conditional non-harm relative to this filter is structural: it agrees on nonempty support and otherwise fills an unresolved result. Zero harms therefore do not establish learned reliability. The observed five rescues and nine harms do not establish that calibration alone would fix the errors. Further calibration or learning would require a different prospectively justified stage.
+
+\paragraph{Operational success is not effectiveness.}
+The natural example establishes a full prediction--reply--crop--selection--replay path. It does not establish accuracy, and its scripted reply is not a human observation. Browser fixtures establish interaction and layout, not a localizer's quality. This reused-TRAIN comparison cannot estimate generalization to new video domains or real reply behavior. Upstream training exposure and the cohort's historical enrichment further limit interpretation.
+
+\paragraph{Negative studies remain constraints.}
+Earlier proposal and learned-readout studies motivated the distinction between ranking and support. Numerical certification did not establish retrieval quality on the historical internal assessment. Its 3/48 versus 30/48 outcome remains closed, and fitting argmax accuracy across its 140 fitting episodes was not measured; a training--assessment accuracy gap or established overfitting should not be inferred. The studio is a distinct implemented backend/control question, not a favorable rerun of that failed learned family.
+
+\paragraph{Reproduction has several levels.}
+A source clone can replay supplied prediction-only traces without model assets. Live inference additionally needs pinned released code/checkpoints, the model environment, media and configured resource authority. Reconstructing the full benchmark also requires its hash-bound fitting inputs and the documented shared workspace layout. Some large and operational artifacts are deliberately local. Copied-source or main-dependency checks do not establish full clean-clone retraining or cross-hardware identical predictions. The paper and source are local review artifacts, not a claim of publication or submission.
+
+\section{Conclusion}
+The studio implements a bounded feedback-recovery process with playable results, owned execution and model-free replay. Its fixed 70-source comparison identifies a limitation of searching only when compatible originals are absent: 139/140 intents already have compatible support, including 56 filtering errors. Conditional recovery ties filtering at 83 hits; always-search adds compute and ends at 79 after five rescues and nine harms. These outcomes constrain the heuristic rather than justify another fit or threshold search on this cohort. The contribution is a working system with inspectable resources, information boundaries and reproducible decisions. Held-out effectiveness, optimal routing, human benefit and state-of-the-art performance remain unestablished.
+
+\begin{thebibliography}{4}\small
+\bibitem{lei2021} J. Lei, T. L. Berg, and M. Bansal. QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries. \emph{NeurIPS}, 2021. \href{https://proceedings.neurips.cc/paper/2021/hash/62e0973455fd26eb03e91d5741a4a3bb-Abstract.html}{Primary paper}.
+\bibitem{radford2021} A. Radford et al. Learning Transferable Visual Models From Natural Language Supervision. \emph{ICML}, PMLR139:8748--8763, 2021. \href{https://proceedings.mlr.press/v139/radford21a.html}{Primary paper}.
+\bibitem{mishra2026} A. Mishra, K. Niinuma, and A. Gupta. FuzzySeek: Multimodal Refinement of Imprecise Video Queries for Moment Retrieval. \emph{IUI}, pp.1658--1674, 2026. doi:10.1145/3742413.3789095.
+\bibitem{dong2024} J. Dong et al. Temporal Sentence Grounding with Relevance Feedback in Videos. \emph{NeurIPS}, 2024. \href{https://proceedings.neurips.cc/paper_files/paper/2024/hash/4b96695d9885f038110b8b16ef50e882-Abstract-Conference.html}{Primary paper}.
+\end{thebibliography}
+\end{document}
