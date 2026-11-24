@@ -14,6 +14,7 @@ from pathlib import Path
 EXTRACT_SOURCE = None  # replaced by build.py
 QUESTIONS = None
 MANIFEST = None
+DEFAULT_ARGS = None  # arguments baked in by build.py; Kaggle runs scripts without any
 MODELS = {"qwen25vl7b": "Qwen/Qwen2.5-VL-7B-Instruct", "timer1_7b": "Boshenxx/Time-R1-7B"}
 PROMPTS = {
     "p1": ("Answer the multiple-choice question about this video, and give the time span in seconds of the part of "
@@ -106,7 +107,7 @@ def main():
     ap.add_argument("--models", nargs="+", default=list(MODELS))
     ap.add_argument("--configs", nargs="+", default=["1:p1", "1:p2", "2:p1", "2:p2"], help="fps:prompt")
     ap.add_argument("--vision-fp32", action="store_true")
-    args = ap.parse_args()
+    args = ap.parse_args(sys.argv[1:] or DEFAULT_ARGS)
     args.out.mkdir(parents=True, exist_ok=False)
     started = time.time()
     clips = args.clips

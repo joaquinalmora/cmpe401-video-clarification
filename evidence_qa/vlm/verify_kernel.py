@@ -45,6 +45,11 @@ def main():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     assert module.EXTRACT_SOURCE == (HERE.parent / "public" / "extract_media.py").read_text()
+    assert module.DEFAULT_ARGS == []
+    baked = out / "build-baked"
+    subprocess.run([sys.executable, "-B", str(HERE / "build.py"), "--username", "e2e-user", "--slug", "e2e2", "--cohort",
+                    str(cohort), "--out", str(baked), "--kernel-args=--models timer1_7b --configs 2:p1"], check=True)
+    assert "DEFAULT_ARGS = ['--models', 'timer1_7b', '--configs', '2:p1']" in (baked / "kernel.py").read_text()
     assert module.parse_reply('{"answer": "B", "start": 5, "end": 7}', 5, 12.0) == dict(answer_index=1, span=[5.0, 7.0])
     assert module.parse_reply('Sure! ```json\n{"answer": "(C)", "start": 1.5, "end": 3}\n```', 5, 12.0)["answer_index"] == 2
     # Spans are clipped to the decoded video; nothing left after clipping, or end <= start, is missing.

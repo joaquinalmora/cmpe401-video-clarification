@@ -13,6 +13,7 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--cohort", type=Path, required=True, help="directory with questions.json and manifest.json")
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--kernel-args", default="", help="arguments the kernel runs with on Kaggle")
     args = ap.parse_args()
     questions = json.loads((args.cohort / "questions.json").read_text())
     manifest = [dict(video_id=row["video_id"], path=row["path"]) for row in json.loads((args.cohort / "manifest.json").read_text())]
@@ -20,7 +21,7 @@ def main():
         raise SystemExit("Manifest and questions cover different videos")
     template = (HERE / "kernel_template.py").read_text()
     for name, value in [("EXTRACT_SOURCE", (HERE.parent / "public" / "extract_media.py").read_text()),
-                        ("QUESTIONS", questions), ("MANIFEST", manifest)]:
+                        ("QUESTIONS", questions), ("MANIFEST", manifest), ("DEFAULT_ARGS", args.kernel_args.split())]:
         line = f"{name} = None"
         if template.count(line) != 1:
             raise SystemExit(f"Template must contain one {line!r} line")
