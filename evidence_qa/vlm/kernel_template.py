@@ -19,9 +19,11 @@ DEFAULT_ARGS = None  # arguments baked in by build.py; Kaggle runs scripts witho
 MODELS = {"qwen25vl7b": "Qwen/Qwen2.5-VL-7B-Instruct", "timer1_7b": "Boshenxx/Time-R1-7B"}
 PROMPTS = {
     "p1": ("Answer the multiple-choice question about this video, and give the time span in seconds of the part of "
-           "the video that shows the evidence for your answer.\n\nQuestion: {question}\nOptions:\n{options}\n\n"
+           "the video that shows the evidence for your answer. The video is {duration:.1f} seconds long.\n\n"
+           "Question: {question}\nOptions:\n{options}\n\n"
            'Reply with JSON only: {{"answer": "<letter>", "start": <seconds>, "end": <seconds>}}'),
-    "p2": ("First find when in the video the evidence for this question happens, then choose the answer.\n\n"
+    "p2": ("First find when in the video the evidence for this question happens, then choose the answer. "
+           "The video is {duration:.1f} seconds long.\n\n"
            "Question: {question}\nOptions:\n{options}\n\n"
            'Reply with JSON only: {{"answer": "<letter>", "start": <seconds>, "end": <seconds>}}'),
 }
@@ -96,7 +98,9 @@ class Qwen:
         clip = self.torch.from_numpy(video.copy()).permute(0, 3, 1, 2)
         inputs = self.processor(text=[text], videos=[clip], fps=fps, return_tensors="pt").to(self.model.device)
         with self.torch.inference_mode():
-            out = self.model.generate(**inputs, max_new_tokens=256, do_sample=False)
+            out = self.model.generate(**inputs, max_new_tokens=256, do_sample=False, use_cache=True)
+        if not hasattr(self, "time_check"):  # confirm the frame rate reaches the model's time encoding
+            self.time_check = dict(fps=fps, second_per_grid_ts=inputs["second_per_grid_ts"].tolist() if "second_per_grid_ts" in inputs else None)
         return self.processor.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)[0]
 
 
@@ -132,7 +136,7 @@ def main():
             duration, _ = probe(path)
         media[vid] = (path, duration)
 
-    results, revisions, sampled = {}, {}, {}
+    results, revisions, sampled, time_checks = {}, {}, {}, {}
     for name in (["fake"] if args.fake else args.models):
         model = Fake() if args.fake else Qwen(MODELS[name], args.vision_fp32)
         revisions[name] = model.revision
@@ -147,7 +151,7 @@ def main():
                 for q in questions:
                     case = f"{vid}-{q['qid']}"
                     options = "\n".join(f"({LETTERS[i]}) {c}" for i, c in enumerate(q["choices"]))
-                    prompt = PROMPTS[prompt_id].format(question=q["question"], options=options)
+                    prompt = PROMPTS[prompt_id].format(question=q["question"], options=options, duration=duration)
                     t0 = time.time()
                     try:
                         reply = model.answer(video, effective, prompt)
@@ -164,6 +168,7 @@ def main():
                     else:
                         run["predictions"][case] = parsed
             results[f"{name}|{fps}|{prompt_id}"] = run
+            time_checks[name] = getattr(model, "time_check", None)
             print(name, config, len(run["predictions"]), "parsed", len(run["missing"]), "missing", flush=True)
         del model
     (args.out / "predictions.json").write_text(json.dumps(results, indent=1) + "\n")
@@ -175,7 +180,7 @@ def main():
                         gpus=[torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())])
     receipt = dict(protocol="docs/nextgqa-vlm-20261124.md", fake=args.fake, models={n: MODELS.get(n) for n in revisions},
                    revisions=revisions, configs=args.configs, vision_fp32=args.vision_fp32, frame_size=FRAME_SIZE, max_frames=MAX_FRAMES,
-                   converted=converted, sampled=sampled, videos=len(QUESTIONS), questions=sum(map(len, QUESTIONS.values())),
+                   converted=converted, sampled=sampled, time_check=time_checks, videos=len(QUESTIONS), questions=sum(map(len, QUESTIONS.values())),
                    wall_seconds=round(time.time() - started, 1), versions=versions, python=sys.version.split()[0])
     (args.out / "receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
     print(json.dumps(receipt, indent=2))
