@@ -1,0 +1,38 @@
+{
+  "questions": "/Users/joaquinalmora/code/ubc/cmpe401/video-clarification/outputs/vlm-test-20261124/cohort/questions.json",
+  "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "convert_args": [
+    "-map",
+    "0:v:0",
+    "-vf",
+    "crop=trunc(iw/2)*2:trunc(ih/2)*2",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "medium",
+    "-crf",
+    "18",
+    "-pix_fmt",
+    "yuv420p",
+    "-an"
+  ],
+  "converted": [
+    "2836465095",
+    "2411633466",
+    "2757193865",
+    "2927365215",
+    "2493035685",
+    "2774457371",
+    "2525831823",
+    "2623617367",
+    "2811954360",
+    "3065858527",
+    "2962278896"
+  ],
+  "missing": [],
+  "wall_seconds": 533.8,
+  "code_sha256": {
+    "features.py": "9e5315151842b5aba007d5de0d9e0c0f1bd282062285bb16290854471460b4dd",
+    "retrieval.py": "7e45b54369538eda40d66aced2812bbcb083869440dafa8c0a9d0c27507854d6"
+  }
+}
