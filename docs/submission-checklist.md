@@ -1,35 +1,27 @@
-# Video project — deliverable checklist
+# Video project: deliverable checklist
 
-In the shared course workspace, use the [submission to-do](../../HANDOFF.md#submission-to-do) for open actions, owners and deadlines. This checklist records the evidence for this project.
+Self-defined project, 40% of the course grade, due December 13, 2026. Solo, with the scope and trained component approved by the professor. The rubric gives the report 20 points, the video 15 and the repository 5 ([report plan](report-plan.md)). Open actions, owners and deadlines are in the [course handoff](../../HANDOFF.md#submission-to-do).
 
-[Recorded requirements and report structure](report-plan.md) are the requirement source for this checklist. Solo participation and professor approval of scope/trained component are confirmed. Recorded deadline: December 13, 2026. This is a local preparation checkpoint, not submission completion.
-
-| Component | Evidence | State / remaining work |
+| Deliverable | Current version | Remaining |
 | --- | --- | --- |
-| Pipeline and trained components | [README](../README.md), source/provenance, small localizer adaptation, trained logistic policy and later feedback adapters | Implemented/tested; preserve mixed and negative findings |
-| Experiments and interpretation | [Working report](academic-report.md), source-backed `reports/`, independent audits | Evidence through the completed October 26 internal assessment reconciled; preserve simple-control wins, earlier gate limitation and later valid negative result |
-| Intended-occurrence extension | [Audit](../reports/intent-audit-20261023/summary.md), [matched learning](../reports/intent-learning-20261023/summary.md), [independent review](../reports/intent-learning-20261023/independent-review.json) | Complete; support passed, six fits completed, all learned advancement conditions failed. Stop recipe; confirmation remains closed |
-| TRAIN-only mechanism diagnosis | [Fixed diagnostic](../reports/intent-diagnostic-20261023/summary.md), [independent verification](../reports/intent-diagnostic-20261023/independent-review.json) | Complete: partial capacity1/4pairs; no generalization/advancement claim |
-| Formatted paper | [Current six-page systems PDF](../output/pdf/bounded-feedback-recovery-20261027.pdf), [editable source](paper/bounded-feedback-recovery-20261027.tex), [build/visual receipt](../reports/paper-review-studio-20261027.json) | Completed routing result and negative-family context reconciled; six double-column pages, resolved citations and all pages inspected with no overflow. Earlier scientific papers preserved; final author review remains |
-| Presentation | [370-word studio narration](studio-presentation-script-20261027.md), [six slides](../output/pdf/studio-routing-presentation-20261027.pdf), [editable source](presentation/studio-routing-20261027.tex), [visual receipt](../reports/presentation-review-studio-20261027.json) | Complete system/control comparison included; all six pages checked, no warnings. Earlier negative-study deck preserved. Human timed rehearsal and recording remain |
-| Reproducibility | [Core guide](reproduction.md), [phase-two guide](phase2-reproduction.md), dependency locks and E2E receipts | Local/relocation/reporting checks retained; isolated source/wheel/CLI checks passed; fresh main dependencies/source acceptance verified; full retraining unverified; preserve shared helpers |
-| Human evidence | [Optional study checkpoint](checkpoint-human-review.md) | Actual-human-benefit unmeasured; no actual v3 export supplied. Not a blocker for model/simulator claims |
-| Publication/submission | Source, reports and artifacts remain local | Final authorship, claims, attribution and file-list review; choose destination/visibility; separately authorize publication; submit through course workflow and verify links |
+| Report (4–6 pages, double column) | [Overleaf project](https://www.overleaf.com/project/6b06003134d533e229601a6f), source in [`paper/main.tex`](../paper/main.tex): *Finding the Moment*, 4 pages, all required sections | Owner review of claims, voice and the two newest references |
+| Three-minute video | [Slides](../output/pdf/finding-the-moment-presentation-20261124.pdf) ([source](presentation/finding-the-moment-20261124.tex)) and [script](presentation-script-20261124.md), 356 words | Owner rehearsal and recording; check the file plays |
+| Repository | This repository: [README](../README.md), reports, protocols and process tests | Owner decision on grader access (currently private); tag the submitted version |
 
-Research continuation follows [the roadmap](roadmap.md). Existing negative branches stay stopped; no closed assessment, consumed activation or budget resets. Further experiments are justified by a new question and a passing prerequisite gate, not by time remaining. No extra rubric/template request is needed to continue preparation.
+## Evidence behind the report
 
-Local repository preparation follows the [October 23 packaging review](packaging-review-20261023.md); its actual export inventory includes current uncommitted source and shared support while classifying omitted local/participant evidence. It is not a publication approval.
+| Result | Report |
+| --- | --- |
+| Interactive system with model-free replay | [Method and replay guarantees](studio-method-and-replay.md) |
+| Routing comparison: 43 / 83 / 83 / 79 of 140 | [Routing result](../reports/studio-routing-20261027/summary.md) |
+| CLIP grounding heads, first test cohort: frames add +0.008 (CI crosses zero) | [Grounding study](../reports/nextgqa-grounding-20261121/README.md) |
+| Video-language models, second test cohort: Time-R1 0.320 mean IoU | [Test result](../reports/nextgqa-vlm-20261124/test-result.md) and [development](../reports/nextgqa-vlm-20261124/README.md) |
+| Earlier learned-feedback studies (negative, closed) | [Working report](academic-report.md) |
 
-October 25 research update: [TRAIN mechanism studies and readout witness](../reports/intent-readout-probe-20261025/summary.md) are reconciled in the working report and 352-word narration. The new six-page October 26 PDF integrates this evidence and the subsequent original-objective fit/internal numerical stop. The October 23 PDF remains preserved. Recording remains unfinished. Further model research follows the updated roadmap rather than stopping at assignment completion.
+## Preserved earlier versions
 
-October 26 closure: [internal assessment](../reports/intent-internal-assessment-20261026/summary.md) complete, primary3/48versuscrop30/48; stopfamily andclose24sources toretuning. Main regressions and14assessmentchecks passed. Current paper is six pages; slide deck is six16:9pages. Recording/deliverytime remain unmeasured. [Optional dependency installation](../reports/intent-optional-install-20261026/summary.md) remains unverified, while prior main-lock installation stays valid.
+The October 27 paper ([PDF](../output/pdf/bounded-feedback-recovery-20261027.pdf), [source](paper/bounded-feedback-recovery-20261027.tex)), slides ([PDF](../output/pdf/studio-routing-presentation-20261027.pdf)) and [script](studio-presentation-script-20261027.md) stay in the repository as earlier candidates.
 
-October26 additional research: the working report/README now include the [synthetic question-value core](../reports/question-value-synthetic-20261026/summary.md) and [completed70-source TRAIN-only full-grid audit](../reports/question-value-train-audit-20261026/summary.md). This is hypothetical-channel diagnostic evidence, not a new held-out or human result. The dated six-page paper and recording slides remain the preserved negative-study candidate; they do not yet include this separate direction. Decide final paper emphasis during author review before changing a dated candidate. All closed cohorts and failed gates remain intact.
+## Not required
 
-October26 portfolio engineering: [studio backend/pipeline verified](../reports/video-studio-20261026/summary.md),62regressions/33process-check groups, two real generated-video retrievals and replay, no training/quality score. Source/replay bundles and a walkthrough draft are prepared. [Five actual TCP/browser checks passed](../reports/studio-browser-fix-20261026/summary.md), with desktop/phone screenshots inspected. A subsequent test-export replay defect is fixed and verified offline; the original wrapper failure is preserved. This engineering milestone does not establish improved retrieval, actual human benefit or complete résumé readiness. The existing paper/presentation remain dated scientific candidates; representative demo, author review and recording are still unfinished.
-
-
-October26 natural-video follow-up: [fixed reused-TRAIN operational illustration](../reports/video-studio-natural-20261026/summary.md) and four-policy standard-library replay complete, with no quality claim. [Owned mechanism/architecture](studio-method-and-replay.md) is documented. A separate fixed routing benchmark is being prepared; no results yet. Final résumé narrative and human walkthrough/rehearsal remain distinct from course submission readiness.
-
-
-October 27 UTC closure: the [fixed 70-source/140-intent routing benchmark](../reports/studio-routing-20261027/summary.md) completed with original/filter/conditional/always hits 43/83/83/79. Conditional recovery added no hit; always-search rescued five and harmed nine. All 207 cold requests, 209 clean stages, 1,065 ended identities and 3,986.020/7,200 charged seconds verified. The separate media family completed at 1,281.592/1,800. Independent arithmetic and [all 560 portable decision replays](../reports/studio-routing-20261027/portable-replay.json) passed; the nine-file frozen engine/prediction bundle accompanies source without annotations, quality metrics, media or weights. This is reused-TRAIN/simulated-reply engineering evidence. The new paper/talk synthesize it; no additional computation is automatically recommended. Final authorship/claims review, timed recording, publication authorization and submission remain.
+Actual human benefit is not measured; the [optional human-study checkpoint](checkpoint-human-review.md) is not a blocker for model and simulator claims. Every closed cohort, consumed activation and stopped study family stays closed.

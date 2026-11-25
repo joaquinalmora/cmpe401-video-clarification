@@ -1,0 +1,138 @@
+\documentclass[aspectratio=169,14pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx}
+\definecolor{ink}{HTML}{14212B}
+\definecolor{accent}{HTML}{176B78}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{\hfill\color{accent}\scriptsize\insertframenumber\hspace{5mm}\vspace{3mm}}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setlength{\tabcolsep}{7pt}
+\hypersetup{pdftitle={Finding the Moment},pdfauthor={Joaquin Almora}}
+\newcommand{\aside}[1]{{\footnotesize\color{ink!75}#1\par}}
+% Compile from the repository root so image paths resolve.
+% Numbers: reports/studio-routing-20261027/summary.md, reports/nextgqa-grounding-20261121/README.md,
+% reports/nextgqa-vlm-20261124/test-result.md.
+
+\begin{document}
+
+\begin{frame}[plain]
+\vspace{3mm}
+{\color{accent}\large CMPE 401 self-defined project\par}
+\vspace{5mm}
+{\Huge\bfseries Finding the moment\par}
+\vspace{4mm}
+{\large Feedback-directed video search and evidence grounding\par}
+\vfill
+{\footnotesize Joaquin Almora\hfill University of British Columbia\par}
+\end{frame}
+
+\begin{frame}{Search, play, correct}
+\begin{columns}[c,onlytextwidth]
+\begin{column}{0.55\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=53mm,keepaspectratio]{reports/studio-browser-fix-20261026/desktop-recovered.png}
+\end{column}
+\begin{column}{0.41\textwidth}
+Describe a moment.\par
+\vspace{3mm}
+Watch the proposed interval.\par
+\vspace{3mm}
+Reply \emph{earlier}, \emph{later}, \emph{overlaps} or \emph{unsure}.\par
+\vspace{3mm}
+Every decision replays without a model.\par
+\end{column}
+\end{columns}
+\vspace{2mm}
+\aside{Screenshot uses generated video and fixture predictions.}
+\end{frame}
+
+\begin{frame}{One reply: choose again, or search again?}
+\centering
+\begin{tabular}{lrr}
+\toprule
+Rule (140 intents) & Correct & Searches\\
+\midrule
+No reply & 43 & 0\\
+Filter retrieved moments & \textbf{83} & 0\\
+Search only if none fit & \textbf{83} & 1\\
+Always search & 79 & 140\\
+\bottomrule
+\end{tabular}
+\vspace{4mm}
+
+\raggedright
+One reply nearly doubles correct results. Always searching rescued 5 and broke 9.\par
+\vspace{2mm}
+\aside{Fixed comparison on a reused training cohort with simulated replies.}
+\end{frame}
+
+\begin{frame}{Can CLIP features find the evidence?}
+\raggedright
+NExT-GQA asks \emph{why} and \emph{what happened before/after}, and labels where the evidence is.\par
+\vspace{4mm}
+\centering
+\begin{tabular}{lr}
+\toprule
+200 test questions & Mean IoU\\
+\midrule
+Head with frames, question and time & 0.237\\
+Head with question and time only & 0.230\\
+Guess the middle half & 0.186\\
+\bottomrule
+\end{tabular}
+\vspace{4mm}
+
+\raggedright
+Adding the frames: $+0.008$ (95\% CI $-0.024$ to $+0.039$). \textbf{No measurable signal.}\par
+\end{frame}
+
+\begin{frame}{A video-language model can}
+\centering
+\begin{tabular}{lrr}
+\toprule
+200 new test questions & Mean IoU & Answers\\
+\midrule
+\textbf{Time-R1-7B} & \textbf{0.320} & \textbf{79.5\%}\\
+Qwen2.5-VL-7B & 0.270 & 79.0\%\\
+Best CLIP head & 0.219 & 40.0\%\\
+Guess the middle half & 0.166 & ---\\
+\bottomrule
+\end{tabular}
+\vspace{4mm}
+
+\raggedright
+$+0.102$ over the best head, $+0.154$ over the guess. Both pre-registered, both significant.\par
+\vspace{2mm}
+\aside{Frozen on validation data, scored once. No NExT-GQA grounding labels used.}
+\end{frame}
+
+\begin{frame}{Where it still fails}
+\raggedright
+\textbf{Right answer, wrong place.} 102 of Time-R1's 159 correct answers did not point at the evidence.\par
+\vspace{4mm}
+\textbf{Spans too wide.} Evidence lasts about 4\,s; Time-R1 predicts about 10\,s.\par
+\vspace{4mm}
+\textbf{Temporal questions are harder} for every method.\par
+\vspace{4mm}
+\aside{A bug once compressed each video's timeline 24-fold; a logged time check caught it before any test.}
+\end{frame}
+
+\begin{frame}{Takeaways}
+\raggedright
+Feedback helps when the right moment was already retrieved.\par
+\vspace{4mm}
+Frame-by-frame CLIP features cannot locate evidence for these questions.\par
+\vspace{4mm}
+A model that sees frames in order, with real timestamps, can.\par
+\vspace{4mm}
+Next: put that model inside the interactive search loop.\par
+\vfill
+\aside{Limits: one seed, 200 questions per test, simulated replies in the routing study.}
+\end{frame}
+
+\end{document}
