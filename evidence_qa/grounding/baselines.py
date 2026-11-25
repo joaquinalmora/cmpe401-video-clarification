@@ -70,7 +70,10 @@ def main():
                 coarse = json.loads(result.read_text())["coarse"]
                 predictions["zero_shot_clip"][case] = dict(answer_index=coarse["answer_index"], span=coarse["evidence_s"])
             predictions["middle_half"][case] = dict(answer_index=answer, span=[duration / 4, 3 * duration / 4])
-            top = localizer.predict(media / f"{vid}.mp4", q["question"])["candidates"][0]
+            try:
+                top = localizer.predict(media / f"{vid}.mp4", q["question"])["candidates"][0]
+            except ValueError:  # the released checkpoint refuses clips over 150 s; missing for Moment-DETR only
+                continue
             predictions["moment_detr_question"][case] = dict(answer_index=answer, span=[top["start"], top["end"]])
     (args.out / "predictions.json").write_text(json.dumps(predictions, indent=1) + "\n")
     print(json.dumps({k: len(v) for k, v in predictions.items()}))
