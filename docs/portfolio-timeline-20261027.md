@@ -1,5 +1,7 @@
 # Résumé project timeline: October 27–December 13, 2026
 
+**Superseded on November 24, 2026.** All experiments are finished; the current state and remaining steps are in the [course handoff](../../HANDOFF.md). This plan is kept as the record that reports below cite.
+
 This is the active delivery plan for the user's broader goal: a distinctive video project that demonstrates **ML/research engineering and software/systems engineering equally**. A completed experiment or paper draft is a milestone, not the end of this plan. The recorded course deadline is December 13. Target dates below are estimates, not measured work durations or a guarantee of unattended execution.
 
 **Current position (October 27):** M0–M3 are verified. M5's replay and policy-comparison views are verified for the evidence that exists. M4 is fully prepared (study path, reviewed execution harness, real-model smoke runs) and waits only on Ego4D access. See the [roadmap](roadmap.md) for the status table and next actions. Preserve completed evidence and record any scope change and its reason here.
@@ -66,4 +68,4 @@ There is no background schedule or automatic future model run created by this do
 
 ## Immediate next task
 
-M4 waits only on Ego4D access; the [roadmap](roadmap.md) and [handoff](../../HANDOFF.md) give the exact access-day sequence and the user-fixed 4 h maximum. Until then, ready work is in the instructor-project [upgrade options](../../time-series-benchmark/docs/next-upgrade-options.md) and [YOLO options](../../yolo-detection/docs/next-upgrade-options.md). The paper and talk are not refreshed until M4 has a result or a feasibility closure.
+M4 waits only on Ego4D access; the [roadmap](roadmap.md) and [handoff](../../HANDOFF.md) give the exact access-day sequence and the user-fixed 4 h maximum. Until then, ready work is in the instructor-project [upgrade options](../../time-series-benchmark/docs/submission-checklist.md) and [YOLO options](../../yolo-detection/docs/submission-checklist.md). The paper and talk are not refreshed until M4 has a result or a feasibility closure.
