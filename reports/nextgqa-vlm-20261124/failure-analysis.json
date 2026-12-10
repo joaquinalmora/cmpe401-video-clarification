@@ -1,0 +1,36 @@
+{
+  "questions": 200,
+  "by_type_count": {
+    "causal": 108,
+    "temporal": 92
+  },
+  "by_type_mean_iou": {
+    "timer1_7b": {
+      "causal": 0.339,
+      "temporal": 0.298
+    },
+    "qwen25vl7b": {
+      "causal": 0.3,
+      "temporal": 0.235
+    },
+    "full_head": {
+      "causal": 0.253,
+      "temporal": 0.178
+    },
+    "fixed_guess": {
+      "causal": 0.182,
+      "temporal": 0.147
+    }
+  },
+  "median_seconds": {
+    "label_span": 4.3,
+    "video": 34.5,
+    "timer1_7b": 10.0,
+    "qwen25vl7b": 5.0,
+    "full_head": 12.0
+  },
+  "timer1_answers": {
+    "correct": 159,
+    "correct_without_iop_0_5": 102
+  }
+}

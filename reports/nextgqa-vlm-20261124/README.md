@@ -18,3 +18,5 @@ For reference on the same development questions: the learned text-and-time head 
 **Invalid first run.** The first development grid ran with a bug that compressed each video's timeline about 24-fold: the processor ignored the frame rate and assumed 24 fps. Answers were unaffected (about 75–77% accuracy) but spans clustered near the start (mean IoU 0.14–0.18). It is kept for the record ([scores](dev-invalid-run-scores.json)) and was not used for selection.
 
 [Corrected development scores](dev-scores.json) · Receipts: [Qwen2.5-VL](dev-receipt-qwen25vl7b.json), [Time-R1](dev-receipt-timer1-7b.json) · [Freeze record](freeze.json)
+
+The paper's question-type, span-length and answer-without-evidence numbers come from `evidence_qa/vlm/failure_analysis.py` ([output](failure-analysis.json)). Run it with `--annotations` pointing at the NExT-GQA test `gsub_test.json` and `test.csv`; `--check` asserts the published values.
