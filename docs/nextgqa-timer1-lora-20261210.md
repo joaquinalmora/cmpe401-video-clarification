@@ -21,3 +21,7 @@ A missing or unparseable reply counts as IoU 0. The base model tends to reply wi
 ## Limits stated in advance
 
 One configuration, one seed and one pass, with no tuning. The fine-tuned model has seen NExT-GQA's annotation style, so it is no longer "without NExT-GQA grounding labels". If training, the test or its scoring is not finished by the cutoff, the attempt is reported as incomplete and the paper does not cite a result.
+
+## Amendment before training (December 10)
+
+The Kaggle smoke test (20 examples, receipt kept with this study's outputs) trained cleanly at 13 s per example, with the loss falling from about 1.1 to 0.4 and no skipped optimizer step, but 3 of 20 examples ran out of memory on the first 16 GB T4. Before any real training, the owner approved one rented A100 80 GB GPU instead of the two T4s. Nothing else changes: the same model, data, order, LoRA settings, optimizer, float16 mixed precision and stopping rules. With the larger GPU a full pass of all 3,033 examples is expected to fit, so N is all 3,033 unless the measured step time on the A100 says otherwise under the rule above. The test kernel runs on the same machine.

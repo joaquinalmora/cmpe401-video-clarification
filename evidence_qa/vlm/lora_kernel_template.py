@@ -68,6 +68,8 @@ def main():
         subprocess.run([sys.executable, "-B", str(work / "extract_media.py"), str(work / "manifest.json"), str(clips)], check=True)
     download_seconds = time.time() - started
 
+    # Kaggle's image ships an old torchao that peft refuses to load beside; this study does not use it.
+    subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", "-q", "torchao"], check=False)
     try:
         import peft  # noqa: F401
     except ImportError:
@@ -80,7 +82,8 @@ def main():
     processor = AutoProcessor.from_pretrained(REPO, revision=REVISION)
     model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
         REPO, revision=REVISION, torch_dtype=torch.float16, device_map="auto", attn_implementation="sdpa",
-        max_memory={0: "13GiB", 1: "15GiB"})
+        # On two 16 GB T4s keep headroom on the first card; one large GPU needs no split.
+        max_memory={0: "13GiB", 1: "15GiB"} if torch.cuda.device_count() == 2 else None)
     model.config.use_cache = False
     model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     model.enable_input_require_grads()
