@@ -96,7 +96,8 @@ def main():
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=False)
     started = time.time()
-    clips = args.clips or next(Path("/kaggle/input").glob(f"*{DATASET}*"))
+    # Kaggle has mounted datasets at /kaggle/input/<slug> and deeper; find the folder that holds the clips.
+    clips = args.clips or next(Path("/kaggle/input").rglob(f"{JOBS[0]['vid']}.mp4")).parent
     model = Fake() if args.fake else Qwen(MODEL)
     predictions, raw, seconds, sampled = {}, {}, {}, {}
     stopped = None
