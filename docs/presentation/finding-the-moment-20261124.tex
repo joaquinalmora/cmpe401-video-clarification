@@ -108,7 +108,7 @@ Guess the middle half & 0.166 & 40.0\% / 9.0\%\\
 \raggedright
 $+0.102$ over the best head, $+0.154$ over the guess. Both specified before testing, both significant.\par
 \vspace{2mm}
-\aside{Frozen on validation data, scored once. No NExT-GQA grounding labels used.}
+\aside{Frozen on validation data, scored once. No NExT-GQA grounding labels used. On 200 more test questions, unchanged: $+0.132$ over the guess.}
 \end{frame}
 
 \begin{frame}{Where it still fails}
@@ -130,7 +130,7 @@ Frame-by-frame CLIP features showed no measurable evidence signal.\par
 \vspace{4mm}
 A model that sees frames in order, with real timestamps, does much better.\par
 \vspace{4mm}
-Next: put that model inside the interactive search loop.\par
+Next: compare both models inside the search loop on videos neither has seen.\par
 \vfill
 \aside{Limits: one seed, 200 questions per test, simulated replies in the routing study.}
 \end{frame}
