@@ -56,6 +56,7 @@ def main():
         template = template.replace(line, f'{name} = {value!r}', 1)
     args.out.mkdir(parents=True, exist_ok=False)
     (args.out / 'kernel.py').write_text(template)
+    (args.out / 'manifest.json').write_text(json.dumps([dict(video_id=v, path=p) for v, p in manifest], indent=1) + '\n')
     meta = dict(id=f'{args.username}/cmpe401-{args.slug}', title=f'cmpe401-{args.slug}', code_file='kernel.py',
                 language='python', kernel_type='script', is_private=True, enable_gpu=True, enable_internet=True,
                 dataset_sources=[], competition_sources=[], kernel_sources=[])

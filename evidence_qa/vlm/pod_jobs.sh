@@ -22,10 +22,20 @@ case "$JOB" in
     python repo/evidence_qa/grounding/dataset.py ann/val.csv ann/gsub_val.json train-set --mode all \
       --videos repo/reports/nextgqa-timer1-lora-20261210/train-manifest.json
     python $V/lora_build.py --username none --slug lora --out train-build --train train-set --video-map ann/map_vid_vidorID.json
-    python train-build/kernel.py --out "$W/train" ;;
+    # Fetch clips first, retrying network failures; the extractor only publishes a complete folder.
+    for attempt in 1 2 3 4 5; do
+      [ -d train-clips ] && break
+      python repo/evidence_qa/public/extract_media.py train-build/manifest.json train-clips || sleep 60
+      echo "clip fetch attempt $attempt done"
+    done
+    rm -rf "$W/train"
+    python train-build/kernel.py --clips train-clips --out "$W/train" ;;
   test)
     R=repo/reports/nextgqa-timer1-lora-20261210
-    [ -d clips4 ] || python repo/evidence_qa/public/extract_media.py "$R/test-cohort-manifest.json" clips4
+    for attempt in 1 2 3 4 5; do
+      [ -d clips4 ] && break
+      python repo/evidence_qa/public/extract_media.py "$R/test-cohort-manifest.json" clips4 || sleep 60
+    done
     python $V/lora_eval.py --questions "$R/test-questions.json" --clips clips4 --adapter "$W/train/adapter" --out "$W/test" ;;
   fullres)
     WORK="$W/fullres" OUT="$W/fullres/out" bash $V/fullres_run.sh ;;
