@@ -1,0 +1,27 @@
+{
+  "protocol": "docs/timer1-loop-20261210.md",
+  "stage": "crop",
+  "fake": false,
+  "model": "Boshenxx/Time-R1-7B",
+  "revision": "9cdff40f6253b306e7dc59af12ba1701ebce479a",
+  "fps": 2.0,
+  "frame_size": [
+    224,
+    168
+  ],
+  "max_frames": 128,
+  "jobs": 109,
+  "missing": 0,
+  "stopped_before": null,
+  "short_regions": [],
+  "wall_seconds": 1226.3,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "python": "3.13.16"
+}

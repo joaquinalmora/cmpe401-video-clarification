@@ -1,0 +1,5225 @@
+{
+ "annotations_sha256": "f668a1eaea156ec5315e14718999cea043a8cf948d3cafbd8e8d655318c3cd02",
+ "eligible_sources": 287,
+ "excluded_sources": [
+  "00DH3yn5C30",
+  "0lbehz52PFU",
+  "3Bk5MJEo2EA",
+  "5JOEKQhV1UA",
+  "71Fa81Wr-dE",
+  "7QNJyAIprhg",
+  "869XmJMiEys",
+  "8CCyShsFArg",
+  "9Xzrtwiint4",
+  "BxujMCkwFLI",
+  "Ci4jrBQXtTI",
+  "CltHKz3Zfxc",
+  "DTh3uCDtres",
+  "DU3E7tTt0_s",
+  "DtLI1xR051U",
+  "EriqfBlZe5Y",
+  "FYhdTvyavoU",
+  "H3fhZxUC5M8",
+  "Jz1Cszaqck0",
+  "Lc4D95BLgXI",
+  "M2MuFhHSfIU",
+  "M7mePz5cXDk",
+  "N5DpPCcQxJ4",
+  "Nhelnhenn1w",
+  "NzyjaMWxNrU",
+  "QQeXn_WIfQ8",
+  "UGafHWHJrLg",
+  "UQHx-1rF89U",
+  "WC9KLy8Py-k",
+  "XWLHTkh1fAI",
+  "XcJPd4NhhCs",
+  "XpVt6Z1Gjjo",
+  "YBhpID-rR6o",
+  "av5DZl8MvcQ",
+  "bTqMo5klaCE",
+  "cOcN2KUgM7U",
+  "h6QKDqomIPk",
+  "h_XoA5-_8W0",
+  "iH1-Z6eB2cY",
+  "iJmrusvmEns",
+  "k4cmv7wjjt0",
+  "lWO0pIpnmIw",
+  "lwNho_1tKrc",
+  "m0cZFcXa5sc",
+  "nY42UppPhhg",
+  "ngen9r1T-5w",
+  "oQeSC0A1wuc",
+  "tSWcHfTzuA0",
+  "trcIoufeEgM",
+  "xqe9FSBJDx0"
+ ],
+ "namespace": "cmpe401-qvh-val-loop-v1",
+ "rows": [
+  {
+   "duration": 150,
+   "mirror_path": "o/OtMUZzca89Q_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     48.0
+    ],
+    [
+     80.0,
+     90.0
+    ]
+   ],
+   "qid": 4540,
+   "query": "A group of people are sailing on a boat.",
+   "source_video_id": "OtMUZzca89Q",
+   "vid": "OtMUZzca89Q_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/EwItjBAwCbQ_210.0_360.0.mp4",
+   "pair": [
+    [
+     34.0,
+     70.0
+    ],
+    [
+     132.0,
+     146.0
+    ]
+   ],
+   "qid": 3133,
+   "query": "A montage plays to show off an area where nearly everything is made of salt with music blaring in the backgorund.",
+   "source_video_id": "EwItjBAwCbQ",
+   "vid": "EwItjBAwCbQ_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/jyHSYDfqPnU_360.0_510.0.mp4",
+   "pair": [
+    [
+     86.0,
+     94.0
+    ],
+    [
+     96.0,
+     102.0
+    ]
+   ],
+   "qid": 949,
+   "query": "Man is wearing a red scarf and white top.",
+   "source_video_id": "jyHSYDfqPnU",
+   "vid": "jyHSYDfqPnU_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/A_MFAuOwK5k_210.0_360.0.mp4",
+   "pair": [
+    [
+     100.0,
+     126.0
+    ],
+    [
+     128.0,
+     130.0
+    ]
+   ],
+   "qid": 1751,
+   "query": "A man rolling and dicing a roti",
+   "source_video_id": "A_MFAuOwK5k",
+   "vid": "A_MFAuOwK5k_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "8/8_RYMkPdpE8_60.0_210.0.mp4",
+   "pair": [
+    [
+     72.0,
+     76.0
+    ],
+    [
+     96.0,
+     98.0
+    ]
+   ],
+   "qid": 10240,
+   "query": "Mike Pence speaks in front of a blue background with words on it.",
+   "source_video_id": "8_RYMkPdpE8",
+   "vid": "8_RYMkPdpE8_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/uE1ciE0PCIU_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     28.0
+    ],
+    [
+     54.0,
+     56.0
+    ]
+   ],
+   "qid": 6212,
+   "query": "Chef cooks peaches in a pot.",
+   "source_video_id": "uE1ciE0PCIU",
+   "vid": "uE1ciE0PCIU_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/fOU0-2bBRnU_360.0_510.0.mp4",
+   "pair": [
+    [
+     38.0,
+     60.0
+    ],
+    [
+     128.0,
+     130.0
+    ]
+   ],
+   "qid": 2043,
+   "query": "People walk across the street at night then talk in front of a store building.",
+   "source_video_id": "fOU0-2bBRnU",
+   "vid": "fOU0-2bBRnU_360.0_510.0"
+  },
+  {
+   "duration": 130,
+   "mirror_path": "_/_0u5I0OJP6U_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     20.0
+    ],
+    [
+     22.0,
+     104.0
+    ]
+   ],
+   "qid": 9885,
+   "query": "A persdon driving a black car in a video game",
+   "source_video_id": "_0u5I0OJP6U",
+   "vid": "_0u5I0OJP6U_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/z12l9AAZhXc_360.0_510.0.mp4",
+   "pair": [
+    [
+     66.0,
+     68.0
+    ],
+    [
+     72.0,
+     76.0
+    ]
+   ],
+   "qid": 4763,
+   "query": "Woman holding a phone with her left hand while talking",
+   "source_video_id": "z12l9AAZhXc",
+   "vid": "z12l9AAZhXc_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/KWBfQjuwp4E_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     72.0
+    ],
+    [
+     84.0,
+     150.0
+    ]
+   ],
+   "qid": 1264,
+   "query": "The woman is sitting on the olive green yoga mat with her dog while speaking about yoga.",
+   "source_video_id": "KWBfQjuwp4E",
+   "vid": "KWBfQjuwp4E_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/idvZpkYWOMQ_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     4.0
+    ],
+    [
+     8.0,
+     26.0
+    ]
+   ],
+   "qid": 239,
+   "query": "Two teen boys are in a airport lobby.",
+   "source_video_id": "idvZpkYWOMQ",
+   "vid": "idvZpkYWOMQ_60.0_210.0"
+  },
+  {
+   "duration": 144,
+   "mirror_path": "p/PAnfDGUj0JI_60.0_210.0.mp4",
+   "pair": [
+    [
+     74.0,
+     84.0
+    ],
+    [
+     90.0,
+     100.0
+    ]
+   ],
+   "qid": 9207,
+   "query": "A man reporting from outside of a destroyed house",
+   "source_video_id": "PAnfDGUj0JI",
+   "vid": "PAnfDGUj0JI_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/HL60CCu_R44_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     16.0,
+     84.0
+    ]
+   ],
+   "qid": 3354,
+   "query": "A man next to a small red car talking to the camera.",
+   "source_video_id": "HL60CCu_R44",
+   "vid": "HL60CCu_R44_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/l5kIbQRjJHk_60.0_210.0.mp4",
+   "pair": [
+    [
+     16.0,
+     22.0
+    ],
+    [
+     48.0,
+     56.0
+    ]
+   ],
+   "qid": 10003,
+   "query": "Emergency workers are arriving on a boat and putting on orange vests.",
+   "source_video_id": "l5kIbQRjJHk",
+   "vid": "l5kIbQRjJHk_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/B1RpWUrs06U_60.0_210.0.mp4",
+   "pair": [
+    [
+     100.0,
+     114.0
+    ],
+    [
+     122.0,
+     130.0
+    ]
+   ],
+   "qid": 5049,
+   "query": "Empty fields with large dirt patches.",
+   "source_video_id": "B1RpWUrs06U",
+   "vid": "B1RpWUrs06U_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/j9NNAmqweOA_60.0_210.0.mp4",
+   "pair": [
+    [
+     58.0,
+     62.0
+    ],
+    [
+     78.0,
+     80.0
+    ]
+   ],
+   "qid": 2646,
+   "query": "A woman makes a bathroom look nice with cleaning, arrangement, and a lit candle",
+   "source_video_id": "j9NNAmqweOA",
+   "vid": "j9NNAmqweOA_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_e8_yuedv6w_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     32.0
+    ],
+    [
+     36.0,
+     64.0
+    ]
+   ],
+   "qid": 3992,
+   "query": "Hand shows different foods on the table.",
+   "source_video_id": "_e8_yuedv6w",
+   "vid": "_e8_yuedv6w_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/A6U90Hon6bE_60.0_210.0.mp4",
+   "pair": [
+    [
+     22.0,
+     44.0
+    ],
+    [
+     52.0,
+     56.0
+    ]
+   ],
+   "qid": 9942,
+   "query": "The Honorable Jackie Speier is speaking at some sort of conference at a podium.",
+   "source_video_id": "A6U90Hon6bE",
+   "vid": "A6U90Hon6bE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/WBkLObX2Fdo_60.0_210.0.mp4",
+   "pair": [
+    [
+     26.0,
+     36.0
+    ],
+    [
+     96.0,
+     106.0
+    ]
+   ],
+   "qid": 3042,
+   "query": "Bearded man sits next to a gold lamp in his hotel room.",
+   "source_video_id": "WBkLObX2Fdo",
+   "vid": "WBkLObX2Fdo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/eSPaNVYEWn8_60.0_210.0.mp4",
+   "pair": [
+    [
+     96.0,
+     108.0
+    ],
+    [
+     114.0,
+     124.0
+    ]
+   ],
+   "qid": 10192,
+   "query": "Infographic shows prices in squares and circles.",
+   "source_video_id": "eSPaNVYEWn8",
+   "vid": "eSPaNVYEWn8_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/cpkXphR7tVo_660.0_810.0.mp4",
+   "pair": [
+    [
+     6.0,
+     14.0
+    ],
+    [
+     30.0,
+     32.0
+    ]
+   ],
+   "qid": 8586,
+   "query": "a woman shows a salad to the camera",
+   "source_video_id": "cpkXphR7tVo",
+   "vid": "cpkXphR7tVo_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "9/9kF-Rw5PrDY_60.0_210.0.mp4",
+   "pair": [
+    [
+     8.0,
+     22.0
+    ],
+    [
+     24.0,
+     30.0
+    ]
+   ],
+   "qid": 1047,
+   "query": "Man wears a green top around their shoulders.",
+   "source_video_id": "9kF-Rw5PrDY",
+   "vid": "9kF-Rw5PrDY_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/KSfxcXTfXDg_210.0_360.0.mp4",
+   "pair": [
+    [
+     12.0,
+     32.0
+    ],
+    [
+     38.0,
+     42.0
+    ]
+   ],
+   "qid": 655,
+   "query": "A person holding a bucket stands around penguins in an enclosure.",
+   "source_video_id": "KSfxcXTfXDg",
+   "vid": "KSfxcXTfXDg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_OiTj9QUt_g_60.0_210.0.mp4",
+   "pair": [
+    [
+     72.0,
+     94.0
+    ],
+    [
+     100.0,
+     120.0
+    ]
+   ],
+   "qid": 654,
+   "query": "Man and woman have a conversation in a train station.",
+   "source_video_id": "_OiTj9QUt_g",
+   "vid": "_OiTj9QUt_g_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/hYGAJNV6eYY_360.0_510.0.mp4",
+   "pair": [
+    [
+     84.0,
+     90.0
+    ],
+    [
+     114.0,
+     128.0
+    ]
+   ],
+   "qid": 10103,
+   "query": "A bald man in a black shirt discusses Coronavirus testing",
+   "source_video_id": "hYGAJNV6eYY",
+   "vid": "hYGAJNV6eYY_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "6/6Mzo1y19iTU_60.0_210.0.mp4",
+   "pair": [
+    [
+     38.0,
+     44.0
+    ],
+    [
+     74.0,
+     76.0
+    ]
+   ],
+   "qid": 2244,
+   "query": "The curly haired woman has a laptop with a YouTube logo on it.",
+   "source_video_id": "6Mzo1y19iTU",
+   "vid": "6Mzo1y19iTU_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "5/5BGa1HJslJA_60.0_210.0.mp4",
+   "pair": [
+    [
+     26.0,
+     36.0
+    ],
+    [
+     42.0,
+     48.0
+    ]
+   ],
+   "qid": 10160,
+   "query": "Man and woman sit on opposite sides of a circle desk.",
+   "source_video_id": "5BGa1HJslJA",
+   "vid": "5BGa1HJslJA_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/cJ8kzdeoevg_210.0_360.0.mp4",
+   "pair": [
+    [
+     34.0,
+     50.0
+    ],
+    [
+     132.0,
+     150.0
+    ]
+   ],
+   "qid": 3001,
+   "query": "Different sculpture and murals on display in a museum.",
+   "source_video_id": "cJ8kzdeoevg",
+   "vid": "cJ8kzdeoevg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/mr9kK0_7x08_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     22.0
+    ],
+    [
+     24.0,
+     100.0
+    ]
+   ],
+   "qid": 2589,
+   "query": "Two man are walking through a car factory speaking on diffenert aspects of bare cars.",
+   "source_video_id": "mr9kK0_7x08",
+   "vid": "mr9kK0_7x08_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/CXTWqVz5rhY_210.0_360.0.mp4",
+   "pair": [
+    [
+     104.0,
+     112.0
+    ],
+    [
+     116.0,
+     120.0
+    ]
+   ],
+   "qid": 5224,
+   "query": "A background voice calls out the herd of cows as they grace in the field.",
+   "source_video_id": "CXTWqVz5rhY",
+   "vid": "CXTWqVz5rhY_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/YhntzRB6TwM_210.0_360.0.mp4",
+   "pair": [
+    [
+     110.0,
+     126.0
+    ],
+    [
+     128.0,
+     134.0
+    ]
+   ],
+   "qid": 5475,
+   "query": "Woman are drinking coffee together.",
+   "source_video_id": "YhntzRB6TwM",
+   "vid": "YhntzRB6TwM_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FdMI99a1TZE_210.0_360.0.mp4",
+   "pair": [
+    [
+     68.0,
+     76.0
+    ],
+    [
+     82.0,
+     88.0
+    ]
+   ],
+   "qid": 5644,
+   "query": "Woman does her beauty routine in the mirror.",
+   "source_video_id": "FdMI99a1TZE",
+   "vid": "FdMI99a1TZE_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/hWr2e0vQaLA_210.0_360.0.mp4",
+   "pair": [
+    [
+     10.0,
+     16.0
+    ],
+    [
+     18.0,
+     20.0
+    ]
+   ],
+   "qid": 5671,
+   "query": "Man with backpacks walks down a dirt road.",
+   "source_video_id": "hWr2e0vQaLA",
+   "vid": "hWr2e0vQaLA_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/GrxpxImALZo_60.0_210.0.mp4",
+   "pair": [
+    [
+     80.0,
+     96.0
+    ],
+    [
+     120.0,
+     124.0
+    ]
+   ],
+   "qid": 3773,
+   "query": "Woman looks at her phone in her bathrobe on the roof.",
+   "source_video_id": "GrxpxImALZo",
+   "vid": "GrxpxImALZo_60.0_210.0"
+  },
+  {
+   "duration": 140,
+   "mirror_path": "9/9A_pVLuhN4Q_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     12.0
+    ],
+    [
+     38.0,
+     46.0
+    ]
+   ],
+   "qid": 10006,
+   "query": "Trump and Pence are speaking in front of different podiums.",
+   "source_video_id": "9A_pVLuhN4Q",
+   "vid": "9A_pVLuhN4Q_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/Mi7P9r1R6RA_360.0_510.0.mp4",
+   "pair": [
+    [
+     136.0,
+     138.0
+    ],
+    [
+     144.0,
+     150.0
+    ]
+   ],
+   "qid": 9988,
+   "query": "Man in pink top navigates a building in rubble.",
+   "source_video_id": "Mi7P9r1R6RA",
+   "vid": "Mi7P9r1R6RA_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xHypiQpL2yQ_360.0_510.0.mp4",
+   "pair": [
+    [
+     74.0,
+     96.0
+    ],
+    [
+     98.0,
+     106.0
+    ]
+   ],
+   "qid": 5715,
+   "query": "A woman with bangs is attending an Asian festival with a large crowd in attendance.",
+   "source_video_id": "xHypiQpL2yQ",
+   "vid": "xHypiQpL2yQ_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/at9Nxpb2MNQ_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     126.0
+    ],
+    [
+     132.0,
+     150.0
+    ]
+   ],
+   "qid": 267,
+   "query": "Brunette woman wearing red lipstick gives a monologue in her kitchen.",
+   "source_video_id": "at9Nxpb2MNQ",
+   "vid": "at9Nxpb2MNQ_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "2/2vFzBa_WKNg_510.0_660.0.mp4",
+   "pair": [
+    [
+     2.0,
+     16.0
+    ],
+    [
+     60.0,
+     64.0
+    ]
+   ],
+   "qid": 7585,
+   "query": "Vlogger shows a grocery cart full for produce.",
+   "source_video_id": "2vFzBa_WKNg",
+   "vid": "2vFzBa_WKNg_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/iB1iaveR00c_210.0_360.0.mp4",
+   "pair": [
+    [
+     110.0,
+     128.0
+    ],
+    [
+     144.0,
+     146.0
+    ]
+   ],
+   "qid": 166,
+   "query": "A panel is talking to a auditorium.",
+   "source_video_id": "iB1iaveR00c",
+   "vid": "iB1iaveR00c_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/yDu6jiOdj80_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     54.0
+    ],
+    [
+     66.0,
+     80.0
+    ]
+   ],
+   "qid": 10091,
+   "query": "Donald Trump speaks sitting in a large circular table.",
+   "source_video_id": "yDu6jiOdj80",
+   "vid": "yDu6jiOdj80_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/L9cUEhaXnK4_60.0_210.0.mp4",
+   "pair": [
+    [
+     120.0,
+     132.0
+    ],
+    [
+     134.0,
+     150.0
+    ]
+   ],
+   "qid": 6156,
+   "query": "A young woman shows her poppin' outfit consisting of super-ripped jeans and a thin holey top",
+   "source_video_id": "L9cUEhaXnK4",
+   "vid": "L9cUEhaXnK4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/EjV6yAxwyyI_510.0_660.0.mp4",
+   "pair": [
+    [
+     40.0,
+     64.0
+    ],
+    [
+     66.0,
+     74.0
+    ]
+   ],
+   "qid": 8818,
+   "query": "A girl with yellow top is chopping avocado and making a filling for sandwich.",
+   "source_video_id": "EjV6yAxwyyI",
+   "vid": "EjV6yAxwyyI_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/JlWjckrziyw_210.0_360.0.mp4",
+   "pair": [
+    [
+     28.0,
+     44.0
+    ],
+    [
+     48.0,
+     54.0
+    ]
+   ],
+   "qid": 5299,
+   "query": "Vlogger sprinkles chocolate on rice cakes.",
+   "source_video_id": "JlWjckrziyw",
+   "vid": "JlWjckrziyw_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/ioWAoEVYaP0_360.0_510.0.mp4",
+   "pair": [
+    [
+     62.0,
+     70.0
+    ],
+    [
+     112.0,
+     114.0
+    ]
+   ],
+   "qid": 7945,
+   "query": "Man in bright green top eats his dinner.",
+   "source_video_id": "ioWAoEVYaP0",
+   "vid": "ioWAoEVYaP0_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/atDm_Gamcqo_60.0_210.0.mp4",
+   "pair": [
+    [
+     118.0,
+     120.0
+    ],
+    [
+     124.0,
+     132.0
+    ]
+   ],
+   "qid": 10307,
+   "query": "Man pets camel before he is interviewed.",
+   "source_video_id": "atDm_Gamcqo",
+   "vid": "atDm_Gamcqo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/bP5KfdFJzC4_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     74.0
+    ],
+    [
+     144.0,
+     150.0
+    ]
+   ],
+   "qid": 2638,
+   "query": "Woman in plaid shirt sits still by a red couch.",
+   "source_video_id": "bP5KfdFJzC4",
+   "vid": "bP5KfdFJzC4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/E6yFTWlChmE_510.0_660.0.mp4",
+   "pair": [
+    [
+     16.0,
+     42.0
+    ],
+    [
+     132.0,
+     140.0
+    ]
+   ],
+   "qid": 7295,
+   "query": "People are competing in a ping pong competition.",
+   "source_video_id": "E6yFTWlChmE",
+   "vid": "E6yFTWlChmE_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FlIZP8D0_gQ_210.0_360.0.mp4",
+   "pair": [
+    [
+     60.0,
+     78.0
+    ],
+    [
+     80.0,
+     86.0
+    ]
+   ],
+   "qid": 5864,
+   "query": "Woman points to everything on a table.",
+   "source_video_id": "FlIZP8D0_gQ",
+   "vid": "FlIZP8D0_gQ_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/n_NdBRz6Z1E_210.0_360.0.mp4",
+   "pair": [
+    [
+     44.0,
+     48.0
+    ],
+    [
+     78.0,
+     104.0
+    ]
+   ],
+   "qid": 1136,
+   "query": "Two kids and a man walking and carrying suitcases through a tunnel.",
+   "source_video_id": "n_NdBRz6Z1E",
+   "vid": "n_NdBRz6Z1E_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "6/6gmGISTKDPw_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     10.0,
+     24.0
+    ]
+   ],
+   "qid": 587,
+   "query": "Computer screen showing different swimsuits.",
+   "source_video_id": "6gmGISTKDPw",
+   "vid": "6gmGISTKDPw_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/SyMt-tik9q0_510.0_660.0.mp4",
+   "pair": [
+    [
+     32.0,
+     34.0
+    ],
+    [
+     112.0,
+     118.0
+    ]
+   ],
+   "qid": 8657,
+   "query": "A man in a black and white striped shirt moves near a cliff",
+   "source_video_id": "SyMt-tik9q0",
+   "vid": "SyMt-tik9q0_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/ez8kypBrMVE_60.0_210.0.mp4",
+   "pair": [
+    [
+     64.0,
+     72.0
+    ],
+    [
+     106.0,
+     114.0
+    ]
+   ],
+   "qid": 584,
+   "query": "Woman is walking a dog.",
+   "source_video_id": "ez8kypBrMVE",
+   "vid": "ez8kypBrMVE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/cL8ouoEZtKM_60.0_210.0.mp4",
+   "pair": [
+    [
+     74.0,
+     108.0
+    ],
+    [
+     110.0,
+     130.0
+    ]
+   ],
+   "qid": 5374,
+   "query": "A man holding a camera hiking a mountain trail.",
+   "source_video_id": "cL8ouoEZtKM",
+   "vid": "cL8ouoEZtKM_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/tb6Br2F4KQM_510.0_660.0.mp4",
+   "pair": [
+    [
+     68.0,
+     76.0
+    ],
+    [
+     88.0,
+     90.0
+    ]
+   ],
+   "qid": 7548,
+   "query": "A fluffy white dog is playing near the grill and getting his own meal at the table.",
+   "source_video_id": "tb6Br2F4KQM",
+   "vid": "tb6Br2F4KQM_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "8/8yHwJ3f7Fi4_510.0_660.0.mp4",
+   "pair": [
+    [
+     18.0,
+     24.0
+    ],
+    [
+     100.0,
+     108.0
+    ]
+   ],
+   "qid": 8462,
+   "query": "a young woman dances in defferent outfits",
+   "source_video_id": "8yHwJ3f7Fi4",
+   "vid": "8yHwJ3f7Fi4_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/t83PFfp4TFA_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     28.0
+    ],
+    [
+     30.0,
+     44.0
+    ]
+   ],
+   "qid": 1331,
+   "query": "A lady displaying her decorated hand",
+   "source_video_id": "t83PFfp4TFA",
+   "vid": "t83PFfp4TFA_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "-/-l-ZfQfRs3I_60.0_210.0.mp4",
+   "pair": [
+    [
+     18.0,
+     34.0
+    ],
+    [
+     74.0,
+     94.0
+    ]
+   ],
+   "qid": 2506,
+   "query": "Woman rides in the car with headwrap and scarf.",
+   "source_video_id": "-l-ZfQfRs3I",
+   "vid": "-l-ZfQfRs3I_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_i9qWLsZToY_60.0_210.0.mp4",
+   "pair": [
+    [
+     122.0,
+     134.0
+    ],
+    [
+     140.0,
+     144.0
+    ]
+   ],
+   "qid": 898,
+   "query": "Woman in black rides escalators.",
+   "source_video_id": "_i9qWLsZToY",
+   "vid": "_i9qWLsZToY_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/N5g7D9Qk7WI_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     10.0
+    ],
+    [
+     12.0,
+     58.0
+    ]
+   ],
+   "qid": 4069,
+   "query": "A man in a black coat with a black and red hat is holding a saxophone while sitting on a bridge.",
+   "source_video_id": "N5g7D9Qk7WI",
+   "vid": "N5g7D9Qk7WI_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/jdhIgsf5X5o_210.0_360.0.mp4",
+   "pair": [
+    [
+     108.0,
+     122.0
+    ],
+    [
+     124.0,
+     126.0
+    ]
+   ],
+   "qid": 1825,
+   "query": "Scenes of different animals  in Alaska",
+   "source_video_id": "jdhIgsf5X5o",
+   "vid": "jdhIgsf5X5o_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "0/0Yf4z13YlrY_60.0_210.0.mp4",
+   "pair": [
+    [
+     102.0,
+     126.0
+    ],
+    [
+     134.0,
+     138.0
+    ]
+   ],
+   "qid": 10022,
+   "query": "Black people wearing green outfits are speaking at a press conference with a green backdrop.",
+   "source_video_id": "0Yf4z13YlrY",
+   "vid": "0Yf4z13YlrY_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "6/6OV8g7JkMvg_360.0_510.0.mp4",
+   "pair": [
+    [
+     10.0,
+     18.0
+    ],
+    [
+     22.0,
+     36.0
+    ]
+   ],
+   "qid": 4235,
+   "query": "A driver is showing their view under water.",
+   "source_video_id": "6OV8g7JkMvg",
+   "vid": "6OV8g7JkMvg_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/x1m7B8s1sQ0_60.0_210.0.mp4",
+   "pair": [
+    [
+     116.0,
+     128.0
+    ],
+    [
+     132.0,
+     140.0
+    ]
+   ],
+   "qid": 9919,
+   "query": "Police in riot gear are marching down the street.",
+   "source_video_id": "x1m7B8s1sQ0",
+   "vid": "x1m7B8s1sQ0_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_t21xx94wZw_60.0_210.0.mp4",
+   "pair": [
+    [
+     34.0,
+     54.0
+    ],
+    [
+     74.0,
+     80.0
+    ]
+   ],
+   "qid": 1155,
+   "query": "Video of a car in travel.",
+   "source_video_id": "_t21xx94wZw",
+   "vid": "_t21xx94wZw_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/BVRBR8LSk9w_510.0_660.0.mp4",
+   "pair": [
+    [
+     12.0,
+     14.0
+    ],
+    [
+     28.0,
+     60.0
+    ]
+   ],
+   "qid": 7390,
+   "query": "Woman is wearing purple bunny ears.",
+   "source_video_id": "BVRBR8LSk9w",
+   "vid": "BVRBR8LSk9w_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "2/2boYI6YVkCs_210.0_360.0.mp4",
+   "pair": [
+    [
+     96.0,
+     108.0
+    ],
+    [
+     118.0,
+     122.0
+    ]
+   ],
+   "qid": 1400,
+   "query": "Teen girl does her skin care routine.",
+   "source_video_id": "2boYI6YVkCs",
+   "vid": "2boYI6YVkCs_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/dsmZngVgytA_60.0_210.0.mp4",
+   "pair": [
+    [
+     72.0,
+     76.0
+    ],
+    [
+     86.0,
+     98.0
+    ]
+   ],
+   "qid": 1054,
+   "query": "Man talks to the camera from the plane window.",
+   "source_video_id": "dsmZngVgytA",
+   "vid": "dsmZngVgytA_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/Uphs5-SxtXg_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     14.0
+    ],
+    [
+     16.0,
+     80.0
+    ]
+   ],
+   "qid": 9450,
+   "query": "Ariel footage of huge  procession on bridge",
+   "source_video_id": "Uphs5-SxtXg",
+   "vid": "Uphs5-SxtXg_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/X326z_D4OyE_360.0_510.0.mp4",
+   "pair": [
+    [
+     76.0,
+     80.0
+    ],
+    [
+     82.0,
+     86.0
+    ]
+   ],
+   "qid": 1135,
+   "query": "Musicians are jumping on stage.",
+   "source_video_id": "X326z_D4OyE",
+   "vid": "X326z_D4OyE_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/UvgDldse9KU_510.0_660.0.mp4",
+   "pair": [
+    [
+     24.0,
+     34.0
+    ],
+    [
+     48.0,
+     58.0
+    ]
+   ],
+   "qid": 8949,
+   "query": "A young girl sitting on a chair holding her dog and plays with her as she talks",
+   "source_video_id": "UvgDldse9KU",
+   "vid": "UvgDldse9KU_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/RVOg4rk7MRg_210.0_360.0.mp4",
+   "pair": [
+    [
+     108.0,
+     124.0
+    ],
+    [
+     126.0,
+     136.0
+    ]
+   ],
+   "qid": 3077,
+   "query": "Girl showing awesome scene from tour",
+   "source_video_id": "RVOg4rk7MRg",
+   "vid": "RVOg4rk7MRg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/tlQPRLVDyH4_60.0_210.0.mp4",
+   "pair": [
+    [
+     44.0,
+     56.0
+    ],
+    [
+     134.0,
+     146.0
+    ]
+   ],
+   "qid": 9277,
+   "query": "A blonde woman in beige suite and white blouse is talking in front of a camera",
+   "source_video_id": "tlQPRLVDyH4",
+   "vid": "tlQPRLVDyH4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/opM6YIx3gA8_60.0_210.0.mp4",
+   "pair": [
+    [
+     6.0,
+     18.0
+    ],
+    [
+     38.0,
+     48.0
+    ]
+   ],
+   "qid": 9462,
+   "query": "Crowds of people at a rally are holding up pink signs that read Women for Trump.",
+   "source_video_id": "opM6YIx3gA8",
+   "vid": "opM6YIx3gA8_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/a2KIsaS9iJg_60.0_210.0.mp4",
+   "pair": [
+    [
+     80.0,
+     84.0
+    ],
+    [
+     86.0,
+     90.0
+    ]
+   ],
+   "qid": 1532,
+   "query": "A couple cleaning their motor bike with water",
+   "source_video_id": "a2KIsaS9iJg",
+   "vid": "a2KIsaS9iJg_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/ObBiYbyai0Y_210.0_360.0.mp4",
+   "pair": [
+    [
+     92.0,
+     102.0
+    ],
+    [
+     112.0,
+     124.0
+    ]
+   ],
+   "qid": 561,
+   "query": "A soccer play is giving a press conference in front of jeep and adidas logos.",
+   "source_video_id": "ObBiYbyai0Y",
+   "vid": "ObBiYbyai0Y_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/OIbtyKaPsCI_510.0_660.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     44.0,
+     56.0
+    ]
+   ],
+   "qid": 8841,
+   "query": "Mother and father update little girl's bedroom",
+   "source_video_id": "OIbtyKaPsCI",
+   "vid": "OIbtyKaPsCI_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/msAkt_9q6H0_210.0_360.0.mp4",
+   "pair": [
+    [
+     84.0,
+     88.0
+    ],
+    [
+     102.0,
+     106.0
+    ]
+   ],
+   "qid": 1342,
+   "query": "A mom holds on to her child in the snow.",
+   "source_video_id": "msAkt_9q6H0",
+   "vid": "msAkt_9q6H0_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/IAbAn-MkMH8_360.0_510.0.mp4",
+   "pair": [
+    [
+     12.0,
+     18.0
+    ],
+    [
+     130.0,
+     134.0
+    ]
+   ],
+   "qid": 66,
+   "query": "Graduates pose for the camera.",
+   "source_video_id": "IAbAn-MkMH8",
+   "vid": "IAbAn-MkMH8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/Z-L9RjWBTHg_210.0_360.0.mp4",
+   "pair": [
+    [
+     78.0,
+     84.0
+    ],
+    [
+     96.0,
+     110.0
+    ]
+   ],
+   "qid": 5566,
+   "query": "Vloggers give a tour of a indoor mall.",
+   "source_video_id": "Z-L9RjWBTHg",
+   "vid": "Z-L9RjWBTHg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/c2iz3qqVRbg_360.0_510.0.mp4",
+   "pair": [
+    [
+     38.0,
+     48.0
+    ],
+    [
+     58.0,
+     60.0
+    ]
+   ],
+   "qid": 2008,
+   "query": "A man explains the process of travelling to the Philippines with his mother who is researching on a laptop.",
+   "source_video_id": "c2iz3qqVRbg",
+   "vid": "c2iz3qqVRbg_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/rrTIeJRVGjg_210.0_360.0.mp4",
+   "pair": [
+    [
+     106.0,
+     116.0
+    ],
+    [
+     126.0,
+     136.0
+    ]
+   ],
+   "qid": 2253,
+   "query": "Asian man has his mask on his chin when talking.",
+   "source_video_id": "rrTIeJRVGjg",
+   "vid": "rrTIeJRVGjg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/g614xfyWKoE_210.0_360.0.mp4",
+   "pair": [
+    [
+     106.0,
+     108.0
+    ],
+    [
+     118.0,
+     128.0
+    ]
+   ],
+   "qid": 8065,
+   "query": "Woman sits indian style on the bed.",
+   "source_video_id": "g614xfyWKoE",
+   "vid": "g614xfyWKoE_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/Kuq50cVSFbw_60.0_210.0.mp4",
+   "pair": [
+    [
+     62.0,
+     66.0
+    ],
+    [
+     88.0,
+     94.0
+    ]
+   ],
+   "qid": 4571,
+   "query": "Man holds up different camera parts.",
+   "source_video_id": "Kuq50cVSFbw",
+   "vid": "Kuq50cVSFbw_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "2/2BzoQ31IPhk_360.0_510.0.mp4",
+   "pair": [
+    [
+     8.0,
+     22.0
+    ],
+    [
+     24.0,
+     32.0
+    ]
+   ],
+   "qid": 8061,
+   "query": "Two Asian women are walking throughout the city together.",
+   "source_video_id": "2BzoQ31IPhk",
+   "vid": "2BzoQ31IPhk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "4/4IYQN95j6ok_510.0_660.0.mp4",
+   "pair": [
+    [
+     4.0,
+     8.0
+    ],
+    [
+     14.0,
+     24.0
+    ]
+   ],
+   "qid": 8994,
+   "query": "People walk through a glass tunnel.",
+   "source_video_id": "4IYQN95j6ok",
+   "vid": "4IYQN95j6ok_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "v/Vrsl2ZU1LWg_60.0_210.0.mp4",
+   "pair": [
+    [
+     88.0,
+     94.0
+    ],
+    [
+     124.0,
+     128.0
+    ]
+   ],
+   "qid": 10107,
+   "query": "Woman is wearing a black shirt in front of a fireplace.",
+   "source_video_id": "Vrsl2ZU1LWg",
+   "vid": "Vrsl2ZU1LWg_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/M0aeShHuNvg_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     38.0
+    ],
+    [
+     82.0,
+     110.0
+    ]
+   ],
+   "qid": 3275,
+   "query": "Videographer goes to a restaurant and orders drinks and food.",
+   "source_video_id": "M0aeShHuNvg",
+   "vid": "M0aeShHuNvg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "3/3fESWnyZC0o_60.0_210.0.mp4",
+   "pair": [
+    [
+     26.0,
+     34.0
+    ],
+    [
+     126.0,
+     130.0
+    ]
+   ],
+   "qid": 666,
+   "query": "Overhead shots of food in restaurants.",
+   "source_video_id": "3fESWnyZC0o",
+   "vid": "3fESWnyZC0o_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/gDgMQI6q448_60.0_210.0.mp4",
+   "pair": [
+    [
+     8.0,
+     10.0
+    ],
+    [
+     12.0,
+     150.0
+    ]
+   ],
+   "qid": 6441,
+   "query": "Four people having some drinks at a restaurant while two of them talk to the camera",
+   "source_video_id": "gDgMQI6q448",
+   "vid": "gDgMQI6q448_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/m_-A8xoc1Oo_510.0_660.0.mp4",
+   "pair": [
+    [
+     56.0,
+     82.0
+    ],
+    [
+     100.0,
+     108.0
+    ]
+   ],
+   "qid": 6909,
+   "query": "Man in red sweater does his son's homework at a desk",
+   "source_video_id": "m_-A8xoc1Oo",
+   "vid": "m_-A8xoc1Oo_510.0_660.0"
+  },
+  {
+   "duration": 128,
+   "mirror_path": "i/izeyQalOwGg_210.0_360.0.mp4",
+   "pair": [
+    [
+     80.0,
+     88.0
+    ],
+    [
+     94.0,
+     106.0
+    ]
+   ],
+   "qid": 6240,
+   "query": "Liverpool player is interviewed next to a logo wall.",
+   "source_video_id": "izeyQalOwGg",
+   "vid": "izeyQalOwGg_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xDaZ261SHZA_360.0_510.0.mp4",
+   "pair": [
+    [
+     76.0,
+     82.0
+    ],
+    [
+     86.0,
+     88.0
+    ]
+   ],
+   "qid": 6657,
+   "query": "A woman in a black dress and sunglasses is relaxing under an orange umbrella on the beach.",
+   "source_video_id": "xDaZ261SHZA",
+   "vid": "xDaZ261SHZA_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/Hb1O2CUuSwk_360.0_510.0.mp4",
+   "pair": [
+    [
+     44.0,
+     60.0
+    ],
+    [
+     72.0,
+     88.0
+    ]
+   ],
+   "qid": 1117,
+   "query": "Some people of different ages having fun at a pool.",
+   "source_video_id": "Hb1O2CUuSwk",
+   "vid": "Hb1O2CUuSwk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/TSi_JjS_nmk_210.0_360.0.mp4",
+   "pair": [
+    [
+     22.0,
+     30.0
+    ],
+    [
+     82.0,
+     86.0
+    ]
+   ],
+   "qid": 10243,
+   "query": "Military vehicles fire their weapons.",
+   "source_video_id": "TSi_JjS_nmk",
+   "vid": "TSi_JjS_nmk_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/gY3GOIn80k8_360.0_510.0.mp4",
+   "pair": [
+    [
+     38.0,
+     48.0
+    ],
+    [
+     104.0,
+     106.0
+    ]
+   ],
+   "qid": 5193,
+   "query": "YouTube creator briefly explains Skillshare online learning courses",
+   "source_video_id": "gY3GOIn80k8",
+   "vid": "gY3GOIn80k8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/qaDShOiRe-0_660.0_810.0.mp4",
+   "pair": [
+    [
+     60.0,
+     66.0
+    ],
+    [
+     70.0,
+     100.0
+    ]
+   ],
+   "qid": 8386,
+   "query": "A man looks at a mobile phone while laying down.",
+   "source_video_id": "qaDShOiRe-0",
+   "vid": "qaDShOiRe-0_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/hl_ErejT_CE_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     90.0
+    ],
+    [
+     92.0,
+     150.0
+    ]
+   ],
+   "qid": 374,
+   "query": "Women sharing her experience with her special child",
+   "source_video_id": "hl_ErejT_CE",
+   "vid": "hl_ErejT_CE_60.0_210.0"
+  },
+  {
+   "duration": 144,
+   "mirror_path": "l/LcKnx7I97yk_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     26.0
+    ],
+    [
+     96.0,
+     108.0
+    ]
+   ],
+   "qid": 3397,
+   "query": "Some amazing scenes from Ireland",
+   "source_video_id": "LcKnx7I97yk",
+   "vid": "LcKnx7I97yk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/GAUdBAL0K5A_210.0_360.0.mp4",
+   "pair": [
+    [
+     90.0,
+     112.0
+    ],
+    [
+     132.0,
+     138.0
+    ]
+   ],
+   "qid": 3403,
+   "query": "Couples having fun and sharing some cool scenes",
+   "source_video_id": "GAUdBAL0K5A",
+   "vid": "GAUdBAL0K5A_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FYU3KWg9TdQ_660.0_810.0.mp4",
+   "pair": [
+    [
+     0.0,
+     24.0
+    ],
+    [
+     114.0,
+     150.0
+    ]
+   ],
+   "qid": 7373,
+   "query": "Blonde woman in black sweatshirt sits in a parked car.",
+   "source_video_id": "FYU3KWg9TdQ",
+   "vid": "FYU3KWg9TdQ_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/SD3Rg6hTEzw_360.0_510.0.mp4",
+   "pair": [
+    [
+     52.0,
+     54.0
+    ],
+    [
+     58.0,
+     76.0
+    ]
+   ],
+   "qid": 3215,
+   "query": "Asian man wearing a cap without glasses walks through a airport.",
+   "source_video_id": "SD3Rg6hTEzw",
+   "vid": "SD3Rg6hTEzw_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/YIUaJzjNPuo_210.0_360.0.mp4",
+   "pair": [
+    [
+     26.0,
+     50.0
+    ],
+    [
+     56.0,
+     80.0
+    ]
+   ],
+   "qid": 3525,
+   "query": "A girl doing a selfie video in her night dress",
+   "source_video_id": "YIUaJzjNPuo",
+   "vid": "YIUaJzjNPuo_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/ebCzdax-fjA_360.0_510.0.mp4",
+   "pair": [
+    [
+     50.0,
+     74.0
+    ],
+    [
+     76.0,
+     84.0
+    ]
+   ],
+   "qid": 4320,
+   "query": "Three people are riding in the back of a van.",
+   "source_video_id": "ebCzdax-fjA",
+   "vid": "ebCzdax-fjA_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/PWdPLZvdO_I_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     48.0,
+     54.0
+    ]
+   ],
+   "qid": 4839,
+   "query": "People hiking a rocky mountain trail",
+   "source_video_id": "PWdPLZvdO_I",
+   "vid": "PWdPLZvdO_I_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/W4FSEuEgG-E_660.0_810.0.mp4",
+   "pair": [
+    [
+     28.0,
+     38.0
+    ],
+    [
+     40.0,
+     44.0
+    ]
+   ],
+   "qid": 7061,
+   "query": "Blonde woman holds up a big white box.",
+   "source_video_id": "W4FSEuEgG-E",
+   "vid": "W4FSEuEgG-E_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/yqYhbpOrC1Q_210.0_360.0.mp4",
+   "pair": [
+    [
+     108.0,
+     110.0
+    ],
+    [
+     116.0,
+     122.0
+    ]
+   ],
+   "qid": 9820,
+   "query": "Two men in button up suits chat while in the back of an SUV.",
+   "source_video_id": "yqYhbpOrC1Q",
+   "vid": "yqYhbpOrC1Q_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/SwIB-QlxNCo_60.0_210.0.mp4",
+   "pair": [
+    [
+     124.0,
+     132.0
+    ],
+    [
+     134.0,
+     150.0
+    ]
+   ],
+   "qid": 6778,
+   "query": "The Black Canyon National Park can be seen from a high altitude featuring tall and sheer cliff edges.",
+   "source_video_id": "SwIB-QlxNCo",
+   "vid": "SwIB-QlxNCo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/LhzuoCF1ieo_60.0_210.0.mp4",
+   "pair": [
+    [
+     138.0,
+     140.0
+    ],
+    [
+     148.0,
+     150.0
+    ]
+   ],
+   "qid": 1632,
+   "query": "A gut interviewing two girls for a TV program",
+   "source_video_id": "LhzuoCF1ieo",
+   "vid": "LhzuoCF1ieo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/N1fXNtRIHJM_360.0_510.0.mp4",
+   "pair": [
+    [
+     32.0,
+     88.0
+    ],
+    [
+     98.0,
+     112.0
+    ]
+   ],
+   "qid": 3532,
+   "query": "Indian tourist showing some beautiful scene from broth valley",
+   "source_video_id": "N1fXNtRIHJM",
+   "vid": "N1fXNtRIHJM_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/CkWOpyrAXdw_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     84.0
+    ],
+    [
+     86.0,
+     150.0
+    ]
+   ],
+   "qid": 2669,
+   "query": "Indian girl making Cauliflower in Indian style",
+   "source_video_id": "CkWOpyrAXdw",
+   "vid": "CkWOpyrAXdw_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "6/63qdAAxHSwU_210.0_360.0.mp4",
+   "pair": [
+    [
+     2.0,
+     4.0
+    ],
+    [
+     8.0,
+     24.0
+    ]
+   ],
+   "qid": 9842,
+   "query": "Two men are walking next to a river.",
+   "source_video_id": "63qdAAxHSwU",
+   "vid": "63qdAAxHSwU_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "4/4-0FTFa0WjM_60.0_210.0.mp4",
+   "pair": [
+    [
+     112.0,
+     130.0
+    ],
+    [
+     148.0,
+     150.0
+    ]
+   ],
+   "qid": 4847,
+   "query": "Family opens Christmas presents together.",
+   "source_video_id": "4-0FTFa0WjM",
+   "vid": "4-0FTFa0WjM_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "8/8v4IP_PI8AE_60.0_210.0.mp4",
+   "pair": [
+    [
+     64.0,
+     92.0
+    ],
+    [
+     94.0,
+     96.0
+    ]
+   ],
+   "qid": 3279,
+   "query": "A black woman wears gold sunglasses while in a airport lobby.",
+   "source_video_id": "8v4IP_PI8AE",
+   "vid": "8v4IP_PI8AE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/PMm8xTk8ofI_360.0_510.0.mp4",
+   "pair": [
+    [
+     120.0,
+     126.0
+    ],
+    [
+     128.0,
+     136.0
+    ]
+   ],
+   "qid": 453,
+   "query": "Boy stands in the corner of the room.",
+   "source_video_id": "PMm8xTk8ofI",
+   "vid": "PMm8xTk8ofI_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/EUTccoeKVZg_360.0_510.0.mp4",
+   "pair": [
+    [
+     20.0,
+     22.0
+    ],
+    [
+     26.0,
+     28.0
+    ]
+   ],
+   "qid": 124,
+   "query": "A woman holds up her phone near her face with fluffing her hair with her hand.",
+   "source_video_id": "EUTccoeKVZg",
+   "vid": "EUTccoeKVZg_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/ACMKgn5w2HY_210.0_360.0.mp4",
+   "pair": [
+    [
+     32.0,
+     34.0
+    ],
+    [
+     36.0,
+     58.0
+    ]
+   ],
+   "qid": 6625,
+   "query": "A woman in white is showing off the green pool and oceanside view.",
+   "source_video_id": "ACMKgn5w2HY",
+   "vid": "ACMKgn5w2HY_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/a6NmGMEsCWM_360.0_510.0.mp4",
+   "pair": [
+    [
+     28.0,
+     46.0
+    ],
+    [
+     48.0,
+     58.0
+    ]
+   ],
+   "qid": 1254,
+   "query": "Students showing some of the buildings at their school.",
+   "source_video_id": "a6NmGMEsCWM",
+   "vid": "a6NmGMEsCWM_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/NUsG9BgSes0_360.0_510.0.mp4",
+   "pair": [
+    [
+     56.0,
+     76.0
+    ],
+    [
+     96.0,
+     150.0
+    ]
+   ],
+   "qid": 5342,
+   "query": "An Asian woman wearing a Boston t-shirt is in her home talking.",
+   "source_video_id": "NUsG9BgSes0",
+   "vid": "NUsG9BgSes0_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/kgwvIEF1A9E_60.0_210.0.mp4",
+   "pair": [
+    [
+     28.0,
+     38.0
+    ],
+    [
+     140.0,
+     150.0
+    ]
+   ],
+   "qid": 9369,
+   "query": "People are protesting in Armenia against government",
+   "source_video_id": "kgwvIEF1A9E",
+   "vid": "kgwvIEF1A9E_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/jYAfivk0mKI_210.0_360.0.mp4",
+   "pair": [
+    [
+     94.0,
+     114.0
+    ],
+    [
+     120.0,
+     122.0
+    ]
+   ],
+   "qid": 4151,
+   "query": "Blonde woman eating a yogurt based dish",
+   "source_video_id": "jYAfivk0mKI",
+   "vid": "jYAfivk0mKI_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/L8IkH3DPsVo_60.0_210.0.mp4",
+   "pair": [
+    [
+     64.0,
+     132.0
+    ],
+    [
+     134.0,
+     150.0
+    ]
+   ],
+   "qid": 2136,
+   "query": "Couple enjoying at pukka shell beach Philippines",
+   "source_video_id": "L8IkH3DPsVo",
+   "vid": "L8IkH3DPsVo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/j0wGIBt61n0_510.0_660.0.mp4",
+   "pair": [
+    [
+     86.0,
+     96.0
+    ],
+    [
+     98.0,
+     112.0
+    ]
+   ],
+   "qid": 8385,
+   "query": "A woman is preparing a bowl of instant noodles and showing the packaging of it.",
+   "source_video_id": "j0wGIBt61n0",
+   "vid": "j0wGIBt61n0_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/A5PIgmXGIdI_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     34.0
+    ],
+    [
+     112.0,
+     120.0
+    ]
+   ],
+   "qid": 1395,
+   "query": "A man shows us what a car can do.",
+   "source_video_id": "A5PIgmXGIdI",
+   "vid": "A5PIgmXGIdI_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_9vleIcuQd0_210.0_360.0.mp4",
+   "pair": [
+    [
+     86.0,
+     134.0
+    ],
+    [
+     140.0,
+     148.0
+    ]
+   ],
+   "qid": 5748,
+   "query": "Blonde woman holds the camera up to the mirror while talking,",
+   "source_video_id": "_9vleIcuQd0",
+   "vid": "_9vleIcuQd0_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/M2LGcH3S_ok_210.0_360.0.mp4",
+   "pair": [
+    [
+     72.0,
+     80.0
+    ],
+    [
+     86.0,
+     94.0
+    ]
+   ],
+   "qid": 9993,
+   "query": "Internal documetns being displayed with bullets",
+   "source_video_id": "M2LGcH3S_ok",
+   "vid": "M2LGcH3S_ok_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/HpO-sV7TSSk_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     48.0
+    ],
+    [
+     60.0,
+     150.0
+    ]
+   ],
+   "qid": 5532,
+   "query": "A couple is sharing their travel highlights",
+   "source_video_id": "HpO-sV7TSSk",
+   "vid": "HpO-sV7TSSk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/geklhsKfw7I_60.0_210.0.mp4",
+   "pair": [
+    [
+     106.0,
+     130.0
+    ],
+    [
+     132.0,
+     136.0
+    ]
+   ],
+   "qid": 255,
+   "query": "Girls having fun out side shop",
+   "source_video_id": "geklhsKfw7I",
+   "vid": "geklhsKfw7I_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/Ifgq2XU0G_s_360.0_510.0.mp4",
+   "pair": [
+    [
+     90.0,
+     96.0
+    ],
+    [
+     146.0,
+     150.0
+    ]
+   ],
+   "qid": 3264,
+   "query": "Cursive writing is shown over the videos.",
+   "source_video_id": "Ifgq2XU0G_s",
+   "vid": "Ifgq2XU0G_s_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FaF3OJ5e_vE_210.0_360.0.mp4",
+   "pair": [
+    [
+     86.0,
+     92.0
+    ],
+    [
+     94.0,
+     150.0
+    ]
+   ],
+   "qid": 2537,
+   "query": "Woman in white shirt talks with a smaller video of her in a blue top plays in the bottom right corner.",
+   "source_video_id": "FaF3OJ5e_vE",
+   "vid": "FaF3OJ5e_vE_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/N8dPpthy7z4_210.0_360.0.mp4",
+   "pair": [
+    [
+     24.0,
+     34.0
+    ],
+    [
+     44.0,
+     76.0
+    ]
+   ],
+   "qid": 9690,
+   "query": "Man in blue suit talks in front of a castle.",
+   "source_video_id": "N8dPpthy7z4",
+   "vid": "N8dPpthy7z4_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/t9podLZljz0_360.0_510.0.mp4",
+   "pair": [
+    [
+     4.0,
+     42.0
+    ],
+    [
+     78.0,
+     96.0
+    ]
+   ],
+   "qid": 9548,
+   "query": "Cars are moving in the distant fog with their headlights on.",
+   "source_video_id": "t9podLZljz0",
+   "vid": "t9podLZljz0_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/HkLfNhgP0TM_60.0_210.0.mp4",
+   "pair": [
+    [
+     122.0,
+     126.0
+    ],
+    [
+     128.0,
+     132.0
+    ]
+   ],
+   "qid": 1211,
+   "query": "Man carries baby seat from a building into a car.",
+   "source_video_id": "HkLfNhgP0TM",
+   "vid": "HkLfNhgP0TM_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/ShVIW46xP7g_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     118.0,
+     132.0
+    ]
+   ],
+   "qid": 10234,
+   "query": "Employees are wearing safety vests working in a warehouse.",
+   "source_video_id": "ShVIW46xP7g",
+   "vid": "ShVIW46xP7g_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/h6sCcWcLU7A_510.0_660.0.mp4",
+   "pair": [
+    [
+     32.0,
+     60.0
+    ],
+    [
+     66.0,
+     72.0
+    ]
+   ],
+   "qid": 7046,
+   "query": "Woman gives a speech with a mic.",
+   "source_video_id": "h6sCcWcLU7A",
+   "vid": "h6sCcWcLU7A_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/nrIoV2MDhN0_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     12.0,
+     26.0
+    ]
+   ],
+   "qid": 3026,
+   "query": "A person wearing a white mask and read hood walking along a street and through a mall.",
+   "source_video_id": "nrIoV2MDhN0",
+   "vid": "nrIoV2MDhN0_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/H15bUc-1LJo_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     2.0
+    ],
+    [
+     4.0,
+     12.0
+    ]
+   ],
+   "qid": 8263,
+   "query": "Baby is strapped in a carrier riding a elevator.",
+   "source_video_id": "H15bUc-1LJo",
+   "vid": "H15bUc-1LJo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/NcRo-rLqXp4_360.0_510.0.mp4",
+   "pair": [
+    [
+     10.0,
+     12.0
+    ],
+    [
+     144.0,
+     150.0
+    ]
+   ],
+   "qid": 4295,
+   "query": "Vlogger shows off the food they ate at various restaurants.",
+   "source_video_id": "NcRo-rLqXp4",
+   "vid": "NcRo-rLqXp4_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "v/VUV77-5ERxA_210.0_360.0.mp4",
+   "pair": [
+    [
+     104.0,
+     106.0
+    ],
+    [
+     108.0,
+     150.0
+    ]
+   ],
+   "qid": 2450,
+   "query": "Uniformed soldier walks around in a circle while men do push ups.",
+   "source_video_id": "VUV77-5ERxA",
+   "vid": "VUV77-5ERxA_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/bImK3gPEvc4_60.0_210.0.mp4",
+   "pair": [
+    [
+     70.0,
+     76.0
+    ],
+    [
+     80.0,
+     96.0
+    ]
+   ],
+   "qid": 10173,
+   "query": "Biden speaks between two American flags.",
+   "source_video_id": "bImK3gPEvc4",
+   "vid": "bImK3gPEvc4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/eeeYIo6nxcA_510.0_660.0.mp4",
+   "pair": [
+    [
+     120.0,
+     124.0
+    ],
+    [
+     146.0,
+     150.0
+    ]
+   ],
+   "qid": 8824,
+   "query": "A couple are talking and showing the food and drink they had in the restaurant.",
+   "source_video_id": "eeeYIo6nxcA",
+   "vid": "eeeYIo6nxcA_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/iWBU-K5dbhE_210.0_360.0.mp4",
+   "pair": [
+    [
+     14.0,
+     24.0
+    ],
+    [
+     28.0,
+     34.0
+    ]
+   ],
+   "qid": 9969,
+   "query": "Gunfire and explosions show the horrors of war.",
+   "source_video_id": "iWBU-K5dbhE",
+   "vid": "iWBU-K5dbhE_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FbUT42sj_os_210.0_360.0.mp4",
+   "pair": [
+    [
+     12.0,
+     52.0
+    ],
+    [
+     56.0,
+     62.0
+    ]
+   ],
+   "qid": 3164,
+   "query": "Man in black shirt talks in a gyro restaurant.",
+   "source_video_id": "FbUT42sj_os",
+   "vid": "FbUT42sj_os_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/EE0NcEec_mo_210.0_360.0.mp4",
+   "pair": [
+    [
+     16.0,
+     24.0
+    ],
+    [
+     100.0,
+     108.0
+    ]
+   ],
+   "qid": 918,
+   "query": "Man in black hat is driving a van.",
+   "source_video_id": "EE0NcEec_mo",
+   "vid": "EE0NcEec_mo_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/uSAGSbauHBs_510.0_660.0.mp4",
+   "pair": [
+    [
+     92.0,
+     124.0
+    ],
+    [
+     138.0,
+     150.0
+    ]
+   ],
+   "qid": 8661,
+   "query": "A guy with grey tank top is showing around his work place.",
+   "source_video_id": "uSAGSbauHBs",
+   "vid": "uSAGSbauHBs_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/ruYn5dOkIyI_360.0_510.0.mp4",
+   "pair": [
+    [
+     40.0,
+     64.0
+    ],
+    [
+     120.0,
+     140.0
+    ]
+   ],
+   "qid": 1596,
+   "query": "Two girls walk across a balance beam repeatedly.",
+   "source_video_id": "ruYn5dOkIyI",
+   "vid": "ruYn5dOkIyI_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "v/v9bV5ERmcCk_210.0_360.0.mp4",
+   "pair": [
+    [
+     48.0,
+     58.0
+    ],
+    [
+     84.0,
+     150.0
+    ]
+   ],
+   "qid": 6546,
+   "query": "A man in black t-shirt is talking in front of the camera while drinking hot chocolate",
+   "source_video_id": "v9bV5ERmcCk",
+   "vid": "v9bV5ERmcCk_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/K5PTawokTA4_60.0_210.0.mp4",
+   "pair": [
+    [
+     34.0,
+     70.0
+    ],
+    [
+     114.0,
+     130.0
+    ]
+   ],
+   "qid": 8084,
+   "query": "Teen girl with white floral top walks down the street.",
+   "source_video_id": "K5PTawokTA4",
+   "vid": "K5PTawokTA4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/BSEfaooDUEE_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     30.0
+    ],
+    [
+     38.0,
+     102.0
+    ]
+   ],
+   "qid": 2643,
+   "query": "Woman with black top drives with her boyfriend in the passenger seat.",
+   "source_video_id": "BSEfaooDUEE",
+   "vid": "BSEfaooDUEE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/aePha0zWX7c_360.0_510.0.mp4",
+   "pair": [
+    [
+     52.0,
+     56.0
+    ],
+    [
+     60.0,
+     76.0
+    ]
+   ],
+   "qid": 7825,
+   "query": "Man and woman ride in a green cart.",
+   "source_video_id": "aePha0zWX7c",
+   "vid": "aePha0zWX7c_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/eRqYUTA5JJo_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     2.0
+    ],
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "qid": 9703,
+   "query": "Woman talks into a blue microphone.",
+   "source_video_id": "eRqYUTA5JJo",
+   "vid": "eRqYUTA5JJo_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/TJERhGzxRK8_360.0_510.0.mp4",
+   "pair": [
+    [
+     54.0,
+     56.0
+    ],
+    [
+     58.0,
+     60.0
+    ]
+   ],
+   "qid": 1956,
+   "query": "a woman is narrating while showing different scenes of the town such as seals, beach  in tayrona national park",
+   "source_video_id": "TJERhGzxRK8",
+   "vid": "TJERhGzxRK8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/UCCqLmaF6n0_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     40.0
+    ],
+    [
+     46.0,
+     60.0
+    ]
+   ],
+   "qid": 938,
+   "query": "Woman holds a watermelon with a straw in it.",
+   "source_video_id": "UCCqLmaF6n0",
+   "vid": "UCCqLmaF6n0_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/SFR7tydO10k_360.0_510.0.mp4",
+   "pair": [
+    [
+     34.0,
+     40.0
+    ],
+    [
+     44.0,
+     52.0
+    ]
+   ],
+   "qid": 10104,
+   "query": "Man wearing white is standing in a grave site.",
+   "source_video_id": "SFR7tydO10k",
+   "vid": "SFR7tydO10k_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/wFPaHOAoGzI_210.0_360.0.mp4",
+   "pair": [
+    [
+     82.0,
+     88.0
+    ],
+    [
+     130.0,
+     132.0
+    ]
+   ],
+   "qid": 1536,
+   "query": "A woman is talking while applying makeup on face.",
+   "source_video_id": "wFPaHOAoGzI",
+   "vid": "wFPaHOAoGzI_210.0_360.0"
+  },
+  {
+   "duration": 140,
+   "mirror_path": "y/Y2GVVC_cD_E_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     74.0
+    ],
+    [
+     76.0,
+     128.0
+    ]
+   ],
+   "qid": 3325,
+   "query": "A guy been interviewed at outdoors",
+   "source_video_id": "Y2GVVC_cD_E",
+   "vid": "Y2GVVC_cD_E_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/w1UC0rFTPcM_60.0_210.0.mp4",
+   "pair": [
+    [
+     46.0,
+     48.0
+    ],
+    [
+     136.0,
+     140.0
+    ]
+   ],
+   "qid": 2232,
+   "query": "Human nature to compare things",
+   "source_video_id": "w1UC0rFTPcM",
+   "vid": "w1UC0rFTPcM_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "v/VRoXu96WlbM_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     40.0
+    ],
+    [
+     48.0,
+     76.0
+    ]
+   ],
+   "qid": 1717,
+   "query": "Young girl apply some makeup on her doll",
+   "source_video_id": "VRoXu96WlbM",
+   "vid": "VRoXu96WlbM_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_ufoIeYZYjw_210.0_360.0.mp4",
+   "pair": [
+    [
+     104.0,
+     112.0
+    ],
+    [
+     118.0,
+     140.0
+    ]
+   ],
+   "qid": 4707,
+   "query": "Vlogger goes on a tour of the pier.",
+   "source_video_id": "_ufoIeYZYjw",
+   "vid": "_ufoIeYZYjw_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/DrLO4lnx6l0_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     36.0
+    ],
+    [
+     92.0,
+     150.0
+    ]
+   ],
+   "qid": 9209,
+   "query": "Flooding after massive rainfall in Hyderabad India",
+   "source_video_id": "DrLO4lnx6l0",
+   "vid": "DrLO4lnx6l0_60.0_210.0"
+  },
+  {
+   "duration": 124,
+   "mirror_path": "m/mEqAtcljxHc_210.0_360.0.mp4",
+   "pair": [
+    [
+     8.0,
+     28.0
+    ],
+    [
+     56.0,
+     62.0
+    ]
+   ],
+   "qid": 10242,
+   "query": "Cricket team in red congratulates each other.",
+   "source_video_id": "mEqAtcljxHc",
+   "vid": "mEqAtcljxHc_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "1/13U4xVzZFQ8_210.0_360.0.mp4",
+   "pair": [
+    [
+     38.0,
+     42.0
+    ],
+    [
+     56.0,
+     66.0
+    ]
+   ],
+   "qid": 8216,
+   "query": "Women lie on the ground together.",
+   "source_video_id": "13U4xVzZFQ8",
+   "vid": "13U4xVzZFQ8_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/XzxRMH7G8Lk_60.0_210.0.mp4",
+   "pair": [
+    [
+     94.0,
+     124.0
+    ],
+    [
+     132.0,
+     136.0
+    ]
+   ],
+   "qid": 5097,
+   "query": "Man with gray pants is kneeling next to a large lizard.",
+   "source_video_id": "XzxRMH7G8Lk",
+   "vid": "XzxRMH7G8Lk_60.0_210.0"
+  },
+  {
+   "duration": 128,
+   "mirror_path": "n/n5alejF5k7c_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     6.0
+    ],
+    [
+     8.0,
+     28.0
+    ]
+   ],
+   "qid": 9376,
+   "query": "BLM protestor chanting there slogans",
+   "source_video_id": "n5alejF5k7c",
+   "vid": "n5alejF5k7c_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/QN-ft-c0WZQ_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     28.0
+    ],
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "qid": 9849,
+   "query": "A press conference is being held at the office of the Rockland County with a grey haired man speaking.",
+   "source_video_id": "QN-ft-c0WZQ",
+   "vid": "QN-ft-c0WZQ_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/kE-LxJdtTT0_360.0_510.0.mp4",
+   "pair": [
+    [
+     74.0,
+     86.0
+    ],
+    [
+     90.0,
+     106.0
+    ]
+   ],
+   "qid": 10099,
+   "query": "Woman is wearing a beige headwrap.",
+   "source_video_id": "kE-LxJdtTT0",
+   "vid": "kE-LxJdtTT0_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/Cj0xhVcR2Bk_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     26.0
+    ],
+    [
+     28.0,
+     44.0
+    ]
+   ],
+   "qid": 4072,
+   "query": "Girl sharing tips to make video from iPhone",
+   "source_video_id": "Cj0xhVcR2Bk",
+   "vid": "Cj0xhVcR2Bk_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/wUgPzvcKK5c_60.0_210.0.mp4",
+   "pair": [
+    [
+     88.0,
+     124.0
+    ],
+    [
+     140.0,
+     146.0
+    ]
+   ],
+   "qid": 5915,
+   "query": "A man films himself while standing in front of a beach.",
+   "source_video_id": "wUgPzvcKK5c",
+   "vid": "wUgPzvcKK5c_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/E9drfsoiGb4_210.0_360.0.mp4",
+   "pair": [
+    [
+     8.0,
+     34.0
+    ],
+    [
+     36.0,
+     38.0
+    ]
+   ],
+   "qid": 245,
+   "query": "Man is unloading food to the cashier.",
+   "source_video_id": "E9drfsoiGb4",
+   "vid": "E9drfsoiGb4_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/OckQzacSi4w_60.0_210.0.mp4",
+   "pair": [
+    [
+     62.0,
+     84.0
+    ],
+    [
+     86.0,
+     98.0
+    ]
+   ],
+   "qid": 3076,
+   "query": "Black woman walks on a dirt road.",
+   "source_video_id": "OckQzacSi4w",
+   "vid": "OckQzacSi4w_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/kv3NheAKyb0_60.0_210.0.mp4",
+   "pair": [
+    [
+     12.0,
+     16.0
+    ],
+    [
+     126.0,
+     150.0
+    ]
+   ],
+   "qid": 1689,
+   "query": "Girl in blue jacket sits in a white table.",
+   "source_video_id": "kv3NheAKyb0",
+   "vid": "kv3NheAKyb0_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/cjgqrfJacWA_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     74.0
+    ],
+    [
+     78.0,
+     88.0
+    ]
+   ],
+   "qid": 3980,
+   "query": "Woman points to the food on her kitchen counter.",
+   "source_video_id": "cjgqrfJacWA",
+   "vid": "cjgqrfJacWA_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/yJLmek6euTA_60.0_210.0.mp4",
+   "pair": [
+    [
+     12.0,
+     48.0
+    ],
+    [
+     60.0,
+     64.0
+    ]
+   ],
+   "qid": 1450,
+   "query": "Beautiful Chinese puppet show at some auditorium",
+   "source_video_id": "yJLmek6euTA",
+   "vid": "yJLmek6euTA_60.0_210.0"
+  },
+  {
+   "duration": 144,
+   "mirror_path": "x/XjkiAOp0BMY_660.0_810.0.mp4",
+   "pair": [
+    [
+     0.0,
+     18.0
+    ],
+    [
+     26.0,
+     28.0
+    ]
+   ],
+   "qid": 8609,
+   "query": "A woman is wearing a pink top, white shorts and showing off her whole outfit.",
+   "source_video_id": "XjkiAOp0BMY",
+   "vid": "XjkiAOp0BMY_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "4/4HeSJ7tMo48_210.0_360.0.mp4",
+   "pair": [
+    [
+     74.0,
+     76.0
+    ],
+    [
+     120.0,
+     150.0
+    ]
+   ],
+   "qid": 4327,
+   "query": "Man without vest in gray stands in rocks with crazy camera moves.",
+   "source_video_id": "4HeSJ7tMo48",
+   "vid": "4HeSJ7tMo48_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/A0JmK8Dwv3Q_360.0_510.0.mp4",
+   "pair": [
+    [
+     38.0,
+     74.0
+    ],
+    [
+     78.0,
+     86.0
+    ]
+   ],
+   "qid": 4041,
+   "query": "A man in a red tank top is smoking from a bong.",
+   "source_video_id": "A0JmK8Dwv3Q",
+   "vid": "A0JmK8Dwv3Q_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/RH9FHjHgiJI_60.0_210.0.mp4",
+   "pair": [
+    [
+     8.0,
+     10.0
+    ],
+    [
+     12.0,
+     18.0
+    ]
+   ],
+   "qid": 6511,
+   "query": "A woman is walking through the streets of a busy city while carrying her baby in her shoulder.",
+   "source_video_id": "RH9FHjHgiJI",
+   "vid": "RH9FHjHgiJI_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "2/2iW3ei-5fpE_60.0_210.0.mp4",
+   "pair": [
+    [
+     10.0,
+     12.0
+    ],
+    [
+     16.0,
+     36.0
+    ]
+   ],
+   "qid": 3378,
+   "query": "A woman in red T-shirt is talking behind a huge stair case.",
+   "source_video_id": "2iW3ei-5fpE",
+   "vid": "2iW3ei-5fpE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xUeRLu1o0v4_60.0_210.0.mp4",
+   "pair": [
+    [
+     88.0,
+     92.0
+    ],
+    [
+     120.0,
+     124.0
+    ]
+   ],
+   "qid": 228,
+   "query": "Man saws trunks of bamboo.",
+   "source_video_id": "xUeRLu1o0v4",
+   "vid": "xUeRLu1o0v4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/AW6IgzeMjpE_360.0_510.0.mp4",
+   "pair": [
+    [
+     50.0,
+     66.0
+    ],
+    [
+     72.0,
+     88.0
+    ]
+   ],
+   "qid": 9660,
+   "query": "A female journalist is sitting and interviewing the president of Azerbaijan.",
+   "source_video_id": "AW6IgzeMjpE",
+   "vid": "AW6IgzeMjpE_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/Z2hmY5JrQmo_60.0_210.0.mp4",
+   "pair": [
+    [
+     66.0,
+     84.0
+    ],
+    [
+     86.0,
+     106.0
+    ]
+   ],
+   "qid": 3260,
+   "query": "Tourist family checking out of airt port",
+   "source_video_id": "Z2hmY5JrQmo",
+   "vid": "Z2hmY5JrQmo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/Piw-9dOC8YQ_60.0_210.0.mp4",
+   "pair": [
+    [
+     106.0,
+     116.0
+    ],
+    [
+     138.0,
+     142.0
+    ]
+   ],
+   "qid": 3663,
+   "query": "Woman in blue top sits in front of a computer.",
+   "source_video_id": "Piw-9dOC8YQ",
+   "vid": "Piw-9dOC8YQ_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/kY4Jm68gg38_210.0_360.0.mp4",
+   "pair": [
+    [
+     48.0,
+     104.0
+    ],
+    [
+     112.0,
+     118.0
+    ]
+   ],
+   "qid": 4630,
+   "query": "A woman is biting and tasting different macarons and showing the insides of them.",
+   "source_video_id": "kY4Jm68gg38",
+   "vid": "kY4Jm68gg38_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/UDEfgewcr5E_210.0_360.0.mp4",
+   "pair": [
+    [
+     22.0,
+     26.0
+    ],
+    [
+     122.0,
+     126.0
+    ]
+   ],
+   "qid": 2200,
+   "query": "Man in black t shirt speaks into a professional mic stepup.",
+   "source_video_id": "UDEfgewcr5E",
+   "vid": "UDEfgewcr5E_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/lEmQV__Hauc_210.0_360.0.mp4",
+   "pair": [
+    [
+     98.0,
+     100.0
+    ],
+    [
+     108.0,
+     110.0
+    ]
+   ],
+   "qid": 4098,
+   "query": "The blonde girl in the grey sweater is drinking from her clear plastic cup.",
+   "source_video_id": "lEmQV__Hauc",
+   "vid": "lEmQV__Hauc_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/XrGXgtBnfoc_60.0_210.0.mp4",
+   "pair": [
+    [
+     106.0,
+     110.0
+    ],
+    [
+     138.0,
+     144.0
+    ]
+   ],
+   "qid": 9522,
+   "query": "People give press conferences with a American flag to the left.",
+   "source_video_id": "XrGXgtBnfoc",
+   "vid": "XrGXgtBnfoc_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/ZxHh_2YdmT4_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     4.0
+    ],
+    [
+     14.0,
+     18.0
+    ]
+   ],
+   "qid": 4499,
+   "query": "Couple Vlog they're Trip to  Thailand",
+   "source_video_id": "ZxHh_2YdmT4",
+   "vid": "ZxHh_2YdmT4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "v/VYco9EldD0Q_360.0_510.0.mp4",
+   "pair": [
+    [
+     72.0,
+     80.0
+    ],
+    [
+     124.0,
+     130.0
+    ]
+   ],
+   "qid": 6412,
+   "query": "The little kids ride around in a toy jeep.",
+   "source_video_id": "VYco9EldD0Q",
+   "vid": "VYco9EldD0Q_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "8/8xJSEwLPhN8_210.0_360.0.mp4",
+   "pair": [
+    [
+     66.0,
+     74.0
+    ],
+    [
+     76.0,
+     108.0
+    ]
+   ],
+   "qid": 2221,
+   "query": "A couple swimming in Blue Lagoon sea",
+   "source_video_id": "8xJSEwLPhN8",
+   "vid": "8xJSEwLPhN8_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/x6IuCndPqkU_360.0_510.0.mp4",
+   "pair": [
+    [
+     64.0,
+     88.0
+    ],
+    [
+     96.0,
+     102.0
+    ]
+   ],
+   "qid": 4287,
+   "query": "Indian woman inside a car with her seat belt on, talking to the camera while his husband drives.",
+   "source_video_id": "x6IuCndPqkU",
+   "vid": "x6IuCndPqkU_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/P1iT-STRbYo_60.0_210.0.mp4",
+   "pair": [
+    [
+     86.0,
+     98.0
+    ],
+    [
+     108.0,
+     110.0
+    ]
+   ],
+   "qid": 765,
+   "query": "Vlogger tours a European cathedral.",
+   "source_video_id": "P1iT-STRbYo",
+   "vid": "P1iT-STRbYo_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/zVwsEVwS8Kw_60.0_210.0.mp4",
+   "pair": [
+    [
+     102.0,
+     104.0
+    ],
+    [
+     108.0,
+     150.0
+    ]
+   ],
+   "qid": 3389,
+   "query": "Videographer gives a front eye view of the hotel room.",
+   "source_video_id": "zVwsEVwS8Kw",
+   "vid": "zVwsEVwS8Kw_60.0_210.0"
+  },
+  {
+   "duration": 130,
+   "mirror_path": "d/DxIDKZHW3-E_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     104.0
+    ],
+    [
+     106.0,
+     130.0
+    ]
+   ],
+   "qid": 533,
+   "query": "A massage  about mantel health",
+   "source_video_id": "DxIDKZHW3-E",
+   "vid": "DxIDKZHW3-E_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "7/7PKEbzSNwts_210.0_360.0.mp4",
+   "pair": [
+    [
+     112.0,
+     116.0
+    ],
+    [
+     126.0,
+     150.0
+    ]
+   ],
+   "qid": 1564,
+   "query": "A lady talking about the make up items she bought",
+   "source_video_id": "7PKEbzSNwts",
+   "vid": "7PKEbzSNwts_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/koupdIrQ4Xg_360.0_510.0.mp4",
+   "pair": [
+    [
+     20.0,
+     28.0
+    ],
+    [
+     34.0,
+     42.0
+    ]
+   ],
+   "qid": 8204,
+   "query": "Women dance dressed up before they go to the party.",
+   "source_video_id": "koupdIrQ4Xg",
+   "vid": "koupdIrQ4Xg_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/iD6VPW7oJ_I_360.0_510.0.mp4",
+   "pair": [
+    [
+     92.0,
+     100.0
+    ],
+    [
+     118.0,
+     124.0
+    ]
+   ],
+   "qid": 7747,
+   "query": "Different foods are ordered in restaurants.",
+   "source_video_id": "iD6VPW7oJ_I",
+   "vid": "iD6VPW7oJ_I_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "0/0zDV_cVzPiI_60.0_210.0.mp4",
+   "pair": [
+    [
+     90.0,
+     108.0
+    ],
+    [
+     124.0,
+     142.0
+    ]
+   ],
+   "qid": 4266,
+   "query": "An Asian girl wearing a white face mask with a heart on it walking on the street",
+   "source_video_id": "0zDV_cVzPiI",
+   "vid": "0zDV_cVzPiI_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xtaVwcSitCo_210.0_360.0.mp4",
+   "pair": [
+    [
+     94.0,
+     96.0
+    ],
+    [
+     100.0,
+     108.0
+    ]
+   ],
+   "qid": 635,
+   "query": "Man and woman are wearing black jackets outside.",
+   "source_video_id": "xtaVwcSitCo",
+   "vid": "xtaVwcSitCo_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/T9ptpjvuIP8_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     24.0
+    ],
+    [
+     26.0,
+     44.0
+    ]
+   ],
+   "qid": 6162,
+   "query": "A couple try to tell the story of their failed cruise but are interrupted by each other and their child",
+   "source_video_id": "T9ptpjvuIP8",
+   "vid": "T9ptpjvuIP8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/sa-O_S2jzCw_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     4.0
+    ],
+    [
+     12.0,
+     26.0
+    ]
+   ],
+   "qid": 5679,
+   "query": "Scenes of mountains and hills are shown from a car.",
+   "source_video_id": "sa-O_S2jzCw",
+   "vid": "sa-O_S2jzCw_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/DHHHHFojz3E_60.0_210.0.mp4",
+   "pair": [
+    [
+     116.0,
+     126.0
+    ],
+    [
+     144.0,
+     148.0
+    ]
+   ],
+   "qid": 3007,
+   "query": "The people give a tour of their hotel room.",
+   "source_video_id": "DHHHHFojz3E",
+   "vid": "DHHHHFojz3E_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/eGBKPpkSoM0_210.0_360.0.mp4",
+   "pair": [
+    [
+     88.0,
+     92.0
+    ],
+    [
+     96.0,
+     110.0
+    ]
+   ],
+   "qid": 5568,
+   "query": "A woman applies makeup while sitting in a car.",
+   "source_video_id": "eGBKPpkSoM0",
+   "vid": "eGBKPpkSoM0_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/iQ0io56PejM_360.0_510.0.mp4",
+   "pair": [
+    [
+     36.0,
+     44.0
+    ],
+    [
+     144.0,
+     150.0
+    ]
+   ],
+   "qid": 5209,
+   "query": "Teams play in ping pong tournament.",
+   "source_video_id": "iQ0io56PejM",
+   "vid": "iQ0io56PejM_360.0_510.0"
+  },
+  {
+   "duration": 120,
+   "mirror_path": "c/c8j3h7fuYsY_60.0_210.0.mp4",
+   "pair": [
+    [
+     10.0,
+     36.0
+    ],
+    [
+     46.0,
+     48.0
+    ]
+   ],
+   "qid": 9510,
+   "query": "A large yellow building complex is in the background as tear gas is launched towards it dispursing the crwods there.",
+   "source_video_id": "c8j3h7fuYsY",
+   "vid": "c8j3h7fuYsY_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/BanSEQnGfFg_60.0_210.0.mp4",
+   "pair": [
+    [
+     68.0,
+     96.0
+    ],
+    [
+     98.0,
+     134.0
+    ]
+   ],
+   "qid": 2322,
+   "query": "Young woman goes to the airport \"club\" while her friends wait \"economy style\"",
+   "source_video_id": "BanSEQnGfFg",
+   "vid": "BanSEQnGfFg_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/WINZiMUH7Lk_360.0_510.0.mp4",
+   "pair": [
+    [
+     54.0,
+     56.0
+    ],
+    [
+     132.0,
+     134.0
+    ]
+   ],
+   "qid": 2214,
+   "query": "Cute conversation between me and my doughter",
+   "source_video_id": "WINZiMUH7Lk",
+   "vid": "WINZiMUH7Lk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "7/7sf0ZL5KNZ8_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     76.0
+    ],
+    [
+     90.0,
+     132.0
+    ]
+   ],
+   "qid": 9251,
+   "query": "A reporter is showing the yellow interior of a large airplane and interviewing people inside of it.",
+   "source_video_id": "7sf0ZL5KNZ8",
+   "vid": "7sf0ZL5KNZ8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/AWoPkPjhxSo_210.0_360.0.mp4",
+   "pair": [
+    [
+     66.0,
+     72.0
+    ],
+    [
+     76.0,
+     84.0
+    ]
+   ],
+   "qid": 3472,
+   "query": "A woman in a stripped top and a cap is talking on different backgrounds.",
+   "source_video_id": "AWoPkPjhxSo",
+   "vid": "AWoPkPjhxSo_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "4/4G9S-eoLgX4_60.0_210.0.mp4",
+   "pair": [
+    [
+     72.0,
+     102.0
+    ],
+    [
+     104.0,
+     146.0
+    ]
+   ],
+   "qid": 10309,
+   "query": "Google maps of the desert is shown with red circles.",
+   "source_video_id": "4G9S-eoLgX4",
+   "vid": "4G9S-eoLgX4_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/rsNuM2HcRh8_360.0_510.0.mp4",
+   "pair": [
+    [
+     0.0,
+     96.0
+    ],
+    [
+     98.0,
+     118.0
+    ]
+   ],
+   "qid": 3858,
+   "query": "School kids singing at a school",
+   "source_video_id": "rsNuM2HcRh8",
+   "vid": "rsNuM2HcRh8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/wk2CeU_DcBo_360.0_510.0.mp4",
+   "pair": [
+    [
+     8.0,
+     54.0
+    ],
+    [
+     58.0,
+     98.0
+    ]
+   ],
+   "qid": 4393,
+   "query": "Man and woman walk down the street together.",
+   "source_video_id": "wk2CeU_DcBo",
+   "vid": "wk2CeU_DcBo_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "3/3UPP_WRL86c_210.0_360.0.mp4",
+   "pair": [
+    [
+     58.0,
+     80.0
+    ],
+    [
+     92.0,
+     104.0
+    ]
+   ],
+   "qid": 4510,
+   "query": "The view from a train window.",
+   "source_video_id": "3UPP_WRL86c",
+   "vid": "3UPP_WRL86c_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/R_ZGwbK0aXE_210.0_360.0.mp4",
+   "pair": [
+    [
+     110.0,
+     116.0
+    ],
+    [
+     118.0,
+     128.0
+    ]
+   ],
+   "qid": 1070,
+   "query": "People are riding on motorcycles.",
+   "source_video_id": "R_ZGwbK0aXE",
+   "vid": "R_ZGwbK0aXE_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/UFWQKrcbhjI_60.0_210.0.mp4",
+   "pair": [
+    [
+     100.0,
+     110.0
+    ],
+    [
+     112.0,
+     118.0
+    ]
+   ],
+   "qid": 5587,
+   "query": "A man is checking out a small animal burrowing in the grass.",
+   "source_video_id": "UFWQKrcbhjI",
+   "vid": "UFWQKrcbhjI_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/OvxqaVabXiE_60.0_210.0.mp4",
+   "pair": [
+    [
+     12.0,
+     42.0
+    ],
+    [
+     96.0,
+     108.0
+    ]
+   ],
+   "qid": 6742,
+   "query": "Woman is showing attraction in the city from first person point of view.",
+   "source_video_id": "OvxqaVabXiE",
+   "vid": "OvxqaVabXiE_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "6/6IO6lBl332U_210.0_360.0.mp4",
+   "pair": [
+    [
+     78.0,
+     86.0
+    ],
+    [
+     104.0,
+     120.0
+    ]
+   ],
+   "qid": 2921,
+   "query": "A girl's showing her beauty products",
+   "source_video_id": "6IO6lBl332U",
+   "vid": "6IO6lBl332U_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "y/yuj1y5__jXg_360.0_510.0.mp4",
+   "pair": [
+    [
+     70.0,
+     100.0
+    ],
+    [
+     132.0,
+     142.0
+    ]
+   ],
+   "qid": 3035,
+   "query": "Masked man drives while his friend wears a mask under his chin.",
+   "source_video_id": "yuj1y5__jXg",
+   "vid": "yuj1y5__jXg_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/mbdj8xfSIKo_360.0_510.0.mp4",
+   "pair": [
+    [
+     112.0,
+     132.0
+    ],
+    [
+     136.0,
+     150.0
+    ]
+   ],
+   "qid": 6448,
+   "query": "A woman shows off ornate tapestries.",
+   "source_video_id": "mbdj8xfSIKo",
+   "vid": "mbdj8xfSIKo_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/NM0rYteX0DU_210.0_360.0.mp4",
+   "pair": [
+    [
+     94.0,
+     108.0
+    ],
+    [
+     110.0,
+     114.0
+    ]
+   ],
+   "qid": 8188,
+   "query": "Kid walks around a backyard.",
+   "source_video_id": "NM0rYteX0DU",
+   "vid": "NM0rYteX0DU_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/B7bTx5l-N8I_60.0_210.0.mp4",
+   "pair": [
+    [
+     60.0,
+     78.0
+    ],
+    [
+     80.0,
+     84.0
+    ]
+   ],
+   "qid": 9979,
+   "query": "Man in maroon robe has a golden building over his shoulder.",
+   "source_video_id": "B7bTx5l-N8I",
+   "vid": "B7bTx5l-N8I_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/seGgZtmWh9E_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     38.0
+    ],
+    [
+     40.0,
+     52.0
+    ]
+   ],
+   "qid": 3828,
+   "query": "Girls unwrapping their Christmas gifts",
+   "source_video_id": "seGgZtmWh9E",
+   "vid": "seGgZtmWh9E_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/eE1m539s9RE_360.0_510.0.mp4",
+   "pair": [
+    [
+     78.0,
+     84.0
+    ],
+    [
+     92.0,
+     102.0
+    ]
+   ],
+   "qid": 7848,
+   "query": "Woman writes in her book.",
+   "source_video_id": "eE1m539s9RE",
+   "vid": "eE1m539s9RE_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/QHFy-nWNJYk_360.0_510.0.mp4",
+   "pair": [
+    [
+     14.0,
+     24.0
+    ],
+    [
+     26.0,
+     42.0
+    ]
+   ],
+   "qid": 7834,
+   "query": "Tourists are stopping to look at the red rocky plateaus and outcrops.",
+   "source_video_id": "QHFy-nWNJYk",
+   "vid": "QHFy-nWNJYk_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/DDiq5C34KL4_360.0_510.0.mp4",
+   "pair": [
+    [
+     70.0,
+     72.0
+    ],
+    [
+     100.0,
+     102.0
+    ]
+   ],
+   "qid": 1938,
+   "query": "Places to visit in Oban ,Scotland",
+   "source_video_id": "DDiq5C34KL4",
+   "vid": "DDiq5C34KL4_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/bEmdM0Peb_o_510.0_660.0.mp4",
+   "pair": [
+    [
+     126.0,
+     136.0
+    ],
+    [
+     140.0,
+     150.0
+    ]
+   ],
+   "qid": 7343,
+   "query": "Man holds a vhs when playing with the kids.",
+   "source_video_id": "bEmdM0Peb_o",
+   "vid": "bEmdM0Peb_o_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/smUAWKLhWnA_210.0_360.0.mp4",
+   "pair": [
+    [
+     24.0,
+     36.0
+    ],
+    [
+     60.0,
+     76.0
+    ]
+   ],
+   "qid": 2173,
+   "query": "Man with backpack walks down a city street.",
+   "source_video_id": "smUAWKLhWnA",
+   "vid": "smUAWKLhWnA_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/MkdG8OXExIo_510.0_660.0.mp4",
+   "pair": [
+    [
+     112.0,
+     114.0
+    ],
+    [
+     122.0,
+     146.0
+    ]
+   ],
+   "qid": 7001,
+   "query": "A person examines the cups on the counter and notices how scratched they are.",
+   "source_video_id": "MkdG8OXExIo",
+   "vid": "MkdG8OXExIo_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/OiueSrtEfvs_60.0_210.0.mp4",
+   "pair": [
+    [
+     24.0,
+     28.0
+    ],
+    [
+     106.0,
+     108.0
+    ]
+   ],
+   "qid": 4704,
+   "query": "Woman in white top rides a bike.",
+   "source_video_id": "OiueSrtEfvs",
+   "vid": "OiueSrtEfvs_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/DLSkojSiAPs_360.0_510.0.mp4",
+   "pair": [
+    [
+     34.0,
+     72.0
+    ],
+    [
+     78.0,
+     98.0
+    ]
+   ],
+   "qid": 2780,
+   "query": "A girl in aviator style sunglasses and a black sweater walking down a street with a friend.",
+   "source_video_id": "DLSkojSiAPs",
+   "vid": "DLSkojSiAPs_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/q4WEUoz2wHc_360.0_510.0.mp4",
+   "pair": [
+    [
+     48.0,
+     50.0
+    ],
+    [
+     134.0,
+     144.0
+    ]
+   ],
+   "qid": 5764,
+   "query": "A large group of people have their phones up.",
+   "source_video_id": "q4WEUoz2wHc",
+   "vid": "q4WEUoz2wHc_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xQ5SY0ZDXZs_360.0_510.0.mp4",
+   "pair": [
+    [
+     24.0,
+     132.0
+    ],
+    [
+     138.0,
+     150.0
+    ]
+   ],
+   "qid": 2441,
+   "query": "Drivers view of a motorcycle is in motion.",
+   "source_video_id": "xQ5SY0ZDXZs",
+   "vid": "xQ5SY0ZDXZs_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/pWtzuphf8nc_360.0_510.0.mp4",
+   "pair": [
+    [
+     60.0,
+     70.0
+    ],
+    [
+     72.0,
+     98.0
+    ]
+   ],
+   "qid": 2862,
+   "query": "A woman in glasses and grey sweater is talking in her bedroom.",
+   "source_video_id": "pWtzuphf8nc",
+   "vid": "pWtzuphf8nc_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/IdpHJK90VDw_510.0_660.0.mp4",
+   "pair": [
+    [
+     82.0,
+     84.0
+    ],
+    [
+     106.0,
+     124.0
+    ]
+   ],
+   "qid": 7002,
+   "query": "Man stands behind the woman at the table.",
+   "source_video_id": "IdpHJK90VDw",
+   "vid": "IdpHJK90VDw_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "l/lnlwkeOq25k_60.0_210.0.mp4",
+   "pair": [
+    [
+     54.0,
+     58.0
+    ],
+    [
+     84.0,
+     90.0
+    ]
+   ],
+   "qid": 9266,
+   "query": "Devastating scenes of flooding after heavy rain fall",
+   "source_video_id": "lnlwkeOq25k",
+   "vid": "lnlwkeOq25k_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/E75GN8GXDP4_210.0_360.0.mp4",
+   "pair": [
+    [
+     12.0,
+     20.0
+    ],
+    [
+     24.0,
+     32.0
+    ]
+   ],
+   "qid": 2202,
+   "query": "The old statues have butterflies on them.",
+   "source_video_id": "E75GN8GXDP4",
+   "vid": "E75GN8GXDP4_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/Ud_RsVt_9Rs_60.0_210.0.mp4",
+   "pair": [
+    [
+     48.0,
+     94.0
+    ],
+    [
+     98.0,
+     150.0
+    ]
+   ],
+   "qid": 9558,
+   "query": "Man gives a speech behind a red podium.",
+   "source_video_id": "Ud_RsVt_9Rs",
+   "vid": "Ud_RsVt_9Rs_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "3/3PTyasnWk68_60.0_210.0.mp4",
+   "pair": [
+    [
+     40.0,
+     46.0
+    ],
+    [
+     106.0,
+     108.0
+    ]
+   ],
+   "qid": 2046,
+   "query": "a woman with stripe shirt is being driven to the airport, boards a plane then arrives at destination and checks in at hotel",
+   "source_video_id": "3PTyasnWk68",
+   "vid": "3PTyasnWk68_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/KJ2il8oTpKY_360.0_510.0.mp4",
+   "pair": [
+    [
+     40.0,
+     44.0
+    ],
+    [
+     94.0,
+     96.0
+    ]
+   ],
+   "qid": 4237,
+   "query": "Display of different foods in Dubai",
+   "source_video_id": "KJ2il8oTpKY",
+   "vid": "KJ2il8oTpKY_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/MNmYbLZ9Z_U_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     22.0
+    ],
+    [
+     24.0,
+     46.0
+    ]
+   ],
+   "qid": 2755,
+   "query": "A man talking about trucks in his parked truck",
+   "source_video_id": "MNmYbLZ9Z_U",
+   "vid": "MNmYbLZ9Z_U_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "p/PS5rtWdxn3A_510.0_660.0.mp4",
+   "pair": [
+    [
+     0.0,
+     128.0
+    ],
+    [
+     130.0,
+     150.0
+    ]
+   ],
+   "qid": 8341,
+   "query": "A group of girls are playing a searching game while camping in the wild.",
+   "source_video_id": "PS5rtWdxn3A",
+   "vid": "PS5rtWdxn3A_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "0/0q1jKhD8UZ0_60.0_210.0.mp4",
+   "pair": [
+    [
+     38.0,
+     46.0
+    ],
+    [
+     60.0,
+     80.0
+    ]
+   ],
+   "qid": 10269,
+   "query": "Man walks around a factory with a worker in a safety vest before interviewing him.",
+   "source_video_id": "0q1jKhD8UZ0",
+   "vid": "0q1jKhD8UZ0_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/CPdeKuaTMoU_360.0_510.0.mp4",
+   "pair": [
+    [
+     132.0,
+     134.0
+    ],
+    [
+     140.0,
+     150.0
+    ]
+   ],
+   "qid": 4705,
+   "query": "Man with leather jacket eats ice cream.",
+   "source_video_id": "CPdeKuaTMoU",
+   "vid": "CPdeKuaTMoU_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "t/T60_zAvnAsU_210.0_360.0.mp4",
+   "pair": [
+    [
+     42.0,
+     74.0
+    ],
+    [
+     84.0,
+     86.0
+    ]
+   ],
+   "qid": 4691,
+   "query": "A historical looking city located on an island is coming into view.",
+   "source_video_id": "T60_zAvnAsU",
+   "vid": "T60_zAvnAsU_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/ny_1mBy6anU_60.0_210.0.mp4",
+   "pair": [
+    [
+     28.0,
+     32.0
+    ],
+    [
+     36.0,
+     62.0
+    ]
+   ],
+   "qid": 9712,
+   "query": "Different Wells Fargo banks and atms are shown.",
+   "source_video_id": "ny_1mBy6anU",
+   "vid": "ny_1mBy6anU_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/raTrFwJMoJo_360.0_510.0.mp4",
+   "pair": [
+    [
+     102.0,
+     108.0
+    ],
+    [
+     112.0,
+     150.0
+    ]
+   ],
+   "qid": 4647,
+   "query": "Blonde woman wears a jean jacket when standing by the trees.",
+   "source_video_id": "raTrFwJMoJo",
+   "vid": "raTrFwJMoJo_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "3/3r7kOP_nYNo_360.0_510.0.mp4",
+   "pair": [
+    [
+     64.0,
+     90.0
+    ],
+    [
+     102.0,
+     106.0
+    ]
+   ],
+   "qid": 700,
+   "query": "Women in masks stand outside a building together.",
+   "source_video_id": "3r7kOP_nYNo",
+   "vid": "3r7kOP_nYNo_360.0_510.0"
+  },
+  {
+   "duration": 130,
+   "mirror_path": "h/HpLaAf1xhRA_60.0_210.0.mp4",
+   "pair": [
+    [
+     24.0,
+     28.0
+    ],
+    [
+     64.0,
+     74.0
+    ]
+   ],
+   "qid": 9779,
+   "query": "People are injured in the back of trucks.",
+   "source_video_id": "HpLaAf1xhRA",
+   "vid": "HpLaAf1xhRA_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "-/-dB_W38mCRM_360.0_510.0.mp4",
+   "pair": [
+    [
+     10.0,
+     16.0
+    ],
+    [
+     42.0,
+     50.0
+    ]
+   ],
+   "qid": 10210,
+   "query": "Different tweets are shown in black and white.",
+   "source_video_id": "-dB_W38mCRM",
+   "vid": "-dB_W38mCRM_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/Uw8hpJfV-uQ_210.0_360.0.mp4",
+   "pair": [
+    [
+     36.0,
+     46.0
+    ],
+    [
+     48.0,
+     86.0
+    ]
+   ],
+   "qid": 4512,
+   "query": "Woman wears mirror sunglasses in her plane seat.",
+   "source_video_id": "Uw8hpJfV-uQ",
+   "vid": "Uw8hpJfV-uQ_210.0_360.0"
+  },
+  {
+   "duration": 134,
+   "mirror_path": "6/6JnES9tDKy8_210.0_360.0.mp4",
+   "pair": [
+    [
+     66.0,
+     80.0
+    ],
+    [
+     128.0,
+     132.0
+    ]
+   ],
+   "qid": 9657,
+   "query": "Repeated animation showing the globe in red and white.",
+   "source_video_id": "6JnES9tDKy8",
+   "vid": "6JnES9tDKy8_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/KRHEqswrh9I_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     36.0
+    ],
+    [
+     64.0,
+     66.0
+    ]
+   ],
+   "qid": 2469,
+   "query": "Girl having some healthy breakfast",
+   "source_video_id": "KRHEqswrh9I",
+   "vid": "KRHEqswrh9I_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "7/74jtgDnsEBU_360.0_510.0.mp4",
+   "pair": [
+    [
+     56.0,
+     104.0
+    ],
+    [
+     106.0,
+     150.0
+    ]
+   ],
+   "qid": 2386,
+   "query": "Shirtless man is wearing a comically large hat by a pool.",
+   "source_video_id": "74jtgDnsEBU",
+   "vid": "74jtgDnsEBU_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/fZfaa1rJUjM_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     26.0
+    ],
+    [
+     30.0,
+     44.0
+    ]
+   ],
+   "qid": 6552,
+   "query": "A woman and an old man are talking to each other in front of her camera",
+   "source_video_id": "fZfaa1rJUjM",
+   "vid": "fZfaa1rJUjM_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/Iu7nF2VLF3c_210.0_360.0.mp4",
+   "pair": [
+    [
+     58.0,
+     66.0
+    ],
+    [
+     78.0,
+     84.0
+    ]
+   ],
+   "qid": 3070,
+   "query": "Different works of art are shown around Los Angeles.",
+   "source_video_id": "Iu7nF2VLF3c",
+   "vid": "Iu7nF2VLF3c_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/qBe1PUrRHUo_360.0_510.0.mp4",
+   "pair": [
+    [
+     26.0,
+     36.0
+    ],
+    [
+     86.0,
+     108.0
+    ]
+   ],
+   "qid": 3603,
+   "query": "Woman fixes her hair at different times.",
+   "source_video_id": "qBe1PUrRHUo",
+   "vid": "qBe1PUrRHUo_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/hoalP6K54Tk_210.0_360.0.mp4",
+   "pair": [
+    [
+     60.0,
+     62.0
+    ],
+    [
+     84.0,
+     108.0
+    ]
+   ],
+   "qid": 4892,
+   "query": "Young woman drinking a smoothie from a very large cup",
+   "source_video_id": "hoalP6K54Tk",
+   "vid": "hoalP6K54Tk_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/UPwSDYkpzlk_210.0_360.0.mp4",
+   "pair": [
+    [
+     38.0,
+     42.0
+    ],
+    [
+     54.0,
+     74.0
+    ]
+   ],
+   "qid": 1123,
+   "query": "An Asian woman touching her head while talking",
+   "source_video_id": "UPwSDYkpzlk",
+   "vid": "UPwSDYkpzlk_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/GizQlpAvD8s_60.0_210.0.mp4",
+   "pair": [
+    [
+     62.0,
+     68.0
+    ],
+    [
+     72.0,
+     84.0
+    ]
+   ],
+   "qid": 10131,
+   "query": "Barack Obama is giving a speech in front of two american flags.",
+   "source_video_id": "GizQlpAvD8s",
+   "vid": "GizQlpAvD8s_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "d/DTrwYYi25Dc_60.0_210.0.mp4",
+   "pair": [
+    [
+     114.0,
+     130.0
+    ],
+    [
+     136.0,
+     140.0
+    ]
+   ],
+   "qid": 6885,
+   "query": "A woman stands before a mirror and discusses her pink outfit.",
+   "source_video_id": "DTrwYYi25Dc",
+   "vid": "DTrwYYi25Dc_60.0_210.0"
+  },
+  {
+   "duration": 134,
+   "mirror_path": "y/yutpAXhjMlI_60.0_210.0.mp4",
+   "pair": [
+    [
+     66.0,
+     80.0
+    ],
+    [
+     84.0,
+     86.0
+    ]
+   ],
+   "qid": 10046,
+   "query": "Man shows the video of police from his phone.",
+   "source_video_id": "yutpAXhjMlI",
+   "vid": "yutpAXhjMlI_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "z/zTf-3BOLi8w_210.0_360.0.mp4",
+   "pair": [
+    [
+     70.0,
+     86.0
+    ],
+    [
+     90.0,
+     102.0
+    ]
+   ],
+   "qid": 10150,
+   "query": "Black and white photo of a man indicating we are listening to his audio.",
+   "source_video_id": "zTf-3BOLi8w",
+   "vid": "zTf-3BOLi8w_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "s/sDpLUiHK_jE_360.0_510.0.mp4",
+   "pair": [
+    [
+     48.0,
+     50.0
+    ],
+    [
+     52.0,
+     74.0
+    ]
+   ],
+   "qid": 4256,
+   "query": "A couple on a bamboo boat",
+   "source_video_id": "sDpLUiHK_jE",
+   "vid": "sDpLUiHK_jE_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "o/OR7oOU8S7Jc_60.0_210.0.mp4",
+   "pair": [
+    [
+     54.0,
+     66.0
+    ],
+    [
+     70.0,
+     74.0
+    ]
+   ],
+   "qid": 8131,
+   "query": "Ribs are prepared for eating.",
+   "source_video_id": "OR7oOU8S7Jc",
+   "vid": "OR7oOU8S7Jc_60.0_210.0"
+  },
+  {
+   "duration": 148,
+   "mirror_path": "n/nJUP36AmrSM_660.0_810.0.mp4",
+   "pair": [
+    [
+     48.0,
+     80.0
+    ],
+    [
+     86.0,
+     122.0
+    ]
+   ],
+   "qid": 8295,
+   "query": "A woman in black hoodie is talking in front of the camera while she is sitting",
+   "source_video_id": "nJUP36AmrSM",
+   "vid": "nJUP36AmrSM_660.0_810.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "h/HZBdPoVFViw_210.0_360.0.mp4",
+   "pair": [
+    [
+     102.0,
+     114.0
+    ],
+    [
+     122.0,
+     136.0
+    ]
+   ],
+   "qid": 2374,
+   "query": "Woman talks to the camera from the tallest floor of a building at night.",
+   "source_video_id": "HZBdPoVFViw",
+   "vid": "HZBdPoVFViw_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "q/qHSeudOaXwk_60.0_210.0.mp4",
+   "pair": [
+    [
+     86.0,
+     96.0
+    ],
+    [
+     102.0,
+     114.0
+    ]
+   ],
+   "qid": 5856,
+   "query": "Woman holds up a paper folder.",
+   "source_video_id": "qHSeudOaXwk",
+   "vid": "qHSeudOaXwk_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "f/FWy5ZcDu_i8_210.0_360.0.mp4",
+   "pair": [
+    [
+     30.0,
+     40.0
+    ],
+    [
+     46.0,
+     74.0
+    ]
+   ],
+   "qid": 10226,
+   "query": "A black man with a flat top is talking outside of a red building with black metal framing.",
+   "source_video_id": "FWy5ZcDu_i8",
+   "vid": "FWy5ZcDu_i8_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/abRmll8VM9k_360.0_510.0.mp4",
+   "pair": [
+    [
+     48.0,
+     60.0
+    ],
+    [
+     128.0,
+     150.0
+    ]
+   ],
+   "qid": 491,
+   "query": "A woman is sharing her daily routines",
+   "source_video_id": "abRmll8VM9k",
+   "vid": "abRmll8VM9k_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/Ehpo8gXg27I_360.0_510.0.mp4",
+   "pair": [
+    [
+     48.0,
+     66.0
+    ],
+    [
+     134.0,
+     150.0
+    ]
+   ],
+   "qid": 1360,
+   "query": "A few cars are in a parking lot.",
+   "source_video_id": "Ehpo8gXg27I",
+   "vid": "Ehpo8gXg27I_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/kMuq1MNhP00_60.0_210.0.mp4",
+   "pair": [
+    [
+     4.0,
+     20.0
+    ],
+    [
+     68.0,
+     120.0
+    ]
+   ],
+   "qid": 4066,
+   "query": "A kid playing with his toys",
+   "source_video_id": "kMuq1MNhP00",
+   "vid": "kMuq1MNhP00_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "n/nkmFFjRrqHM_60.0_210.0.mp4",
+   "pair": [
+    [
+     8.0,
+     12.0
+    ],
+    [
+     14.0,
+     20.0
+    ]
+   ],
+   "qid": 4648,
+   "query": "Large group of people sit in fields.",
+   "source_video_id": "nkmFFjRrqHM",
+   "vid": "nkmFFjRrqHM_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "b/BE1aCPDTGaQ_210.0_360.0.mp4",
+   "pair": [
+    [
+     52.0,
+     60.0
+    ],
+    [
+     120.0,
+     132.0
+    ]
+   ],
+   "qid": 9349,
+   "query": "A man in grey sweater is fixing the roof and a woman in red sweater is talking in front of a camera",
+   "source_video_id": "BE1aCPDTGaQ",
+   "vid": "BE1aCPDTGaQ_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xRClGm0DmzU_210.0_360.0.mp4",
+   "pair": [
+    [
+     104.0,
+     124.0
+    ],
+    [
+     132.0,
+     146.0
+    ]
+   ],
+   "qid": 1548,
+   "query": "The girl is riding a train while wearing a pink wool hat.",
+   "source_video_id": "xRClGm0DmzU",
+   "vid": "xRClGm0DmzU_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "g/Gwdizqh16JY_210.0_360.0.mp4",
+   "pair": [
+    [
+     64.0,
+     70.0
+    ],
+    [
+     74.0,
+     88.0
+    ]
+   ],
+   "qid": 10254,
+   "query": "A cop is sitting for a interview in uniform.",
+   "source_video_id": "Gwdizqh16JY",
+   "vid": "Gwdizqh16JY_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "k/KQyJtq52Jcw_510.0_660.0.mp4",
+   "pair": [
+    [
+     48.0,
+     52.0
+    ],
+    [
+     72.0,
+     120.0
+    ]
+   ],
+   "qid": 8671,
+   "query": "Multiple kids with white tops are playing in back garden.",
+   "source_video_id": "KQyJtq52Jcw",
+   "vid": "KQyJtq52Jcw_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "j/JHiLEkV8l_8_210.0_360.0.mp4",
+   "pair": [
+    [
+     34.0,
+     36.0
+    ],
+    [
+     40.0,
+     80.0
+    ]
+   ],
+   "qid": 1755,
+   "query": "Two men cut up and spray paint a gym floor.",
+   "source_video_id": "JHiLEkV8l_8",
+   "vid": "JHiLEkV8l_8_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "w/WEpnzfufxJQ_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     22.0
+    ],
+    [
+     76.0,
+     94.0
+    ]
+   ],
+   "qid": 5378,
+   "query": "Masked man walks down the street at night.",
+   "source_video_id": "WEpnzfufxJQ",
+   "vid": "WEpnzfufxJQ_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "e/efCSWDWjm6g_60.0_210.0.mp4",
+   "pair": [
+    [
+     0.0,
+     20.0
+    ],
+    [
+     44.0,
+     64.0
+    ]
+   ],
+   "qid": 1855,
+   "query": "Profile shots of a man in pink shirt driving his car in rural areas.",
+   "source_video_id": "efCSWDWjm6g",
+   "vid": "efCSWDWjm6g_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "a/aG3duH53XDs_210.0_360.0.mp4",
+   "pair": [
+    [
+     108.0,
+     120.0
+    ],
+    [
+     134.0,
+     146.0
+    ]
+   ],
+   "qid": 4413,
+   "query": "Woman walks around town with purple mirrored sunglasses.",
+   "source_video_id": "aG3duH53XDs",
+   "vid": "aG3duH53XDs_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "x/xVJMPmmW7rE_510.0_660.0.mp4",
+   "pair": [
+    [
+     40.0,
+     54.0
+    ],
+    [
+     116.0,
+     120.0
+    ]
+   ],
+   "qid": 9061,
+   "query": "Man in red top hangs out around a waterfall.",
+   "source_video_id": "xVJMPmmW7rE",
+   "vid": "xVJMPmmW7rE_510.0_660.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "i/iuMlh75-tzs_210.0_360.0.mp4",
+   "pair": [
+    [
+     0.0,
+     36.0
+    ],
+    [
+     66.0,
+     68.0
+    ]
+   ],
+   "qid": 237,
+   "query": "Woman is working out to the mirror.",
+   "source_video_id": "iuMlh75-tzs",
+   "vid": "iuMlh75-tzs_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "r/rZQjpKRsPMQ_60.0_210.0.mp4",
+   "pair": [
+    [
+     46.0,
+     56.0
+    ],
+    [
+     62.0,
+     68.0
+    ]
+   ],
+   "qid": 9664,
+   "query": "People hold different protest signs.",
+   "source_video_id": "rZQjpKRsPMQ",
+   "vid": "rZQjpKRsPMQ_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "u/uoVRb7a58GU_210.0_360.0.mp4",
+   "pair": [
+    [
+     104.0,
+     118.0
+    ],
+    [
+     120.0,
+     150.0
+    ]
+   ],
+   "qid": 3584,
+   "query": "Man leans his head out a truck window.",
+   "source_video_id": "uoVRb7a58GU",
+   "vid": "uoVRb7a58GU_210.0_360.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "c/cLvULsyPH4E_60.0_210.0.mp4",
+   "pair": [
+    [
+     50.0,
+     56.0
+    ],
+    [
+     60.0,
+     84.0
+    ]
+   ],
+   "qid": 210,
+   "query": "Mother does her daughter's hair and makeup.",
+   "source_video_id": "cLvULsyPH4E",
+   "vid": "cLvULsyPH4E_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "2/2D67JzF1Vpk_60.0_210.0.mp4",
+   "pair": [
+    [
+     54.0,
+     60.0
+    ],
+    [
+     62.0,
+     76.0
+    ]
+   ],
+   "qid": 4181,
+   "query": "Man stands in front of a wall with butterflies on the wall.",
+   "source_video_id": "2D67JzF1Vpk",
+   "vid": "2D67JzF1Vpk_60.0_210.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "_/_KxhUp5EzZ8_360.0_510.0.mp4",
+   "pair": [
+    [
+     18.0,
+     24.0
+    ],
+    [
+     78.0,
+     80.0
+    ]
+   ],
+   "qid": 2226,
+   "query": "My travel bag packing during Covid19",
+   "source_video_id": "_KxhUp5EzZ8",
+   "vid": "_KxhUp5EzZ8_360.0_510.0"
+  },
+  {
+   "duration": 150,
+   "mirror_path": "m/mpVKDcu6R5Y_210.0_360.0.mp4",
+   "pair": [
+    [
+     18.0,
+     20.0
+    ],
+    [
+     24.0,
+     46.0
+    ]
+   ],
+   "qid": 2326,
+   "query": "The girls scream with excitement as they leave the airport.",
+   "source_video_id": "mpVKDcu6R5Y",
+   "vid": "mpVKDcu6R5Y_210.0_360.0"
+  }
+ ]
+}

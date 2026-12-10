@@ -1,0 +1,1685 @@
+{
+ "episodes": {
+  "076b1538eb921cd01f79161fe13a6cab5b4fb19ca5d28e20b0202916649f0f44": {
+   "reply": "later",
+   "shown": [
+    8.0,
+    23.9
+   ],
+   "support": [
+    22.0,
+    150.0
+   ],
+   "vid": "8_RYMkPdpE8_60.0_210.0"
+  },
+  "07807879414ac496f2fea1cabcc7baaf988e91aab680dd3702ce9276734a998e": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "mr9kK0_7x08_210.0_360.0"
+  },
+  "0847778eddf31dd4ae3b501ed2bbbb463413c16fc279ef0833f7f6f68f4405d3": {
+   "reply": "overlap",
+   "shown": [
+    104.6,
+    132.8
+   ],
+   "support": [
+    76.0,
+    150.0
+   ],
+   "vid": "YhntzRB6TwM_210.0_360.0"
+  },
+  "09a5896ba2c884824de280dcb965d078d0b0dc180ce47cdee3f52bd24ce6ff43": {
+   "reply": "later",
+   "shown": [
+    86.0,
+    94.0
+   ],
+   "support": [
+    94.0,
+    150.0
+   ],
+   "vid": "jyHSYDfqPnU_360.0_510.0"
+  },
+  "0d4d2c9aee3847ae129cba3bb1f7f4b1ef2c3c27a0cb331d02aa7fbadda1a631": {
+   "reply": "later",
+   "shown": [
+    6.0,
+    23.0
+   ],
+   "support": [
+    22.0,
+    150.0
+   ],
+   "vid": "cpkXphR7tVo_660.0_810.0"
+  },
+  "1050384d987eb4d165601368244f9d4ec21928962fce7a0d9799b8136ba73ac4": {
+   "reply": "overlap",
+   "shown": [
+    63.0,
+    84.0
+   ],
+   "support": [
+    42.0,
+    106.0
+   ],
+   "vid": "FdMI99a1TZE_210.0_360.0"
+  },
+  "144d0ed54319a685eaedb2c75fc7ccbec212af14b69d5611197f14fb85aae7e4": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    63.9
+   ],
+   "support": [
+    0.0,
+    128.0
+   ],
+   "vid": "BVRBR8LSk9w_510.0_660.0"
+  },
+  "15b2d6808b87110c76302e74f192802382d9647a4d8f22c0da65e2be7010ca1b": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    26.9
+   ],
+   "support": [
+    26.0,
+    150.0
+   ],
+   "vid": "uE1ciE0PCIU_60.0_210.0"
+  },
+  "174f64b677d925375479f31bd5f568147ee987822c9bdae3e918e3f1b3a4d7af": {
+   "reply": "later",
+   "shown": [
+    94.6,
+    108.2
+   ],
+   "support": [
+    108.0,
+    150.0
+   ],
+   "vid": "Mi7P9r1R6RA_360.0_510.0"
+  },
+  "17b0186724081409956e6b29f2ac4150b9bf1fa4312f0750153e5c67f2813837": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    9.8
+   ],
+   "support": [
+    0.0,
+    20.0
+   ],
+   "vid": "9A_pVLuhN4Q_60.0_210.0"
+  },
+  "1945f36e0dae2b2cb0ff648a8e9373082bb5055d6a6cece73be7b8a1a48bb6eb": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    82.6
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "HL60CCu_R44_60.0_210.0"
+  },
+  "1e9ac2a1175c7b30fe09b05fc437a69f9e8f7d9a31f6b3ed25d8e2daa287df01": {
+   "reply": "earlier",
+   "shown": [
+    47.6,
+    53.8
+   ],
+   "support": [
+    0.0,
+    48.0
+   ],
+   "vid": "l5kIbQRjJHk_60.0_210.0"
+  },
+  "1f231ec796870af94014213179ad07316079198920fa3b0088d30a14d188c764": {
+   "reply": "overlap",
+   "shown": [
+    116.0,
+    130.0
+   ],
+   "support": [
+    102.0,
+    144.0
+   ],
+   "vid": "L9cUEhaXnK4_60.0_210.0"
+  },
+  "1f4f0e41b4eab11e34fa4732002768779535d2133a01bf8833aa7b0a0c39b3c2": {
+   "reply": "overlap",
+   "shown": [
+    70.0,
+    80.0
+   ],
+   "support": [
+    60.0,
+    90.0
+   ],
+   "vid": "X326z_D4OyE_360.0_510.0"
+  },
+  "213aefb635bf48c9521294f15a9d2b2730dba0d0c1595c32baf996e4f88da4e3": {
+   "reply": "overlap",
+   "shown": [
+    104.6,
+    132.8
+   ],
+   "support": [
+    76.0,
+    150.0
+   ],
+   "vid": "YhntzRB6TwM_210.0_360.0"
+  },
+  "229ab9e4118e43f8ef59ef97552d7547bd296ce87295ae2136682cd2aa4dc333": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    21.0
+   ],
+   "support": [
+    0.0,
+    42.0
+   ],
+   "vid": "6gmGISTKDPw_210.0_360.0"
+  },
+  "24002a4cce563bca388f2025990f311f33c83559a093f5d14f813447cce30fd6": {
+   "reply": "overlap",
+   "shown": [
+    97.0,
+    116.0
+   ],
+   "support": [
+    78.0,
+    136.0
+   ],
+   "vid": "8yHwJ3f7Fi4_510.0_660.0"
+  },
+  "2505d8333d42b06c491c7dd21875cdb939587aa407c64282cd102d584d3dff2a": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    23.0
+   ],
+   "support": [
+    0.0,
+    46.0
+   ],
+   "vid": "idvZpkYWOMQ_60.0_210.0"
+  },
+  "251e2d9492528d58ae7fce906aecba10e72e8206b043e8c5ca93d4b681334f81": {
+   "reply": "later",
+   "shown": [
+    28.0,
+    46.0
+   ],
+   "support": [
+    46.0,
+    150.0
+   ],
+   "vid": "JlWjckrziyw_210.0_360.0"
+  },
+  "2934431c38a7f56dda05d9fbf88f48f87f5300f8fc1a667ac5d6a665768aed8f": {
+   "reply": "earlier",
+   "shown": [
+    129.6,
+    143.8
+   ],
+   "support": [
+    0.0,
+    130.0
+   ],
+   "vid": "atDm_Gamcqo_60.0_210.0"
+  },
+  "29abf21b6b327ddff0f6cae2900c1e951416233a5d60cea35488c1270b96db14": {
+   "reply": "later",
+   "shown": [
+    34.6,
+    48.2
+   ],
+   "support": [
+    48.0,
+    150.0
+   ],
+   "vid": "yDu6jiOdj80_210.0_360.0"
+  },
+  "2c68fcefeb738da5234b8e0e675430b476d5ad325090f537ded67ed7c8a7a262": {
+   "reply": "overlap",
+   "shown": [
+    63.0,
+    84.0
+   ],
+   "support": [
+    42.0,
+    106.0
+   ],
+   "vid": "FdMI99a1TZE_210.0_360.0"
+  },
+  "2cbac759d5d99313e9af91c9c4334c15eebaf12c91231db78d92300e444d411b": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    9.8
+   ],
+   "support": [
+    8.0,
+    140.0
+   ],
+   "vid": "9A_pVLuhN4Q_60.0_210.0"
+  },
+  "31076a469a5d2d8f8656450b425129f22d8bce091100fcf667d52c3e5cd6654c": {
+   "reply": "overlap",
+   "shown": [
+    104.6,
+    139.2
+   ],
+   "support": [
+    70.0,
+    150.0
+   ],
+   "vid": "jdhIgsf5X5o_210.0_360.0"
+  },
+  "3168273354dfc6776f434f6b10768ac3fd530d912524f4b74b3209bf47373edc": {
+   "reply": "later",
+   "shown": [
+    68.0,
+    93.0
+   ],
+   "support": [
+    92.0,
+    150.0
+   ],
+   "vid": "_OiTj9QUt_g_60.0_210.0"
+  },
+  "31ee3dd0ffdbf4647c074b02e46b94b3f5defc1ceeb1aa89d6dc72fae011008a": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    29.8
+   ],
+   "support": [
+    28.0,
+    150.0
+   ],
+   "vid": "z12l9AAZhXc_360.0_510.0"
+  },
+  "344b6b855a8c489c05aa289d2f4bfcf87285d4c996c18dbfedfce86134fe1b74": {
+   "reply": "overlap",
+   "shown": [
+    69.0,
+    78.0
+   ],
+   "support": [
+    60.0,
+    88.0
+   ],
+   "vid": "dsmZngVgytA_60.0_210.0"
+  },
+  "38745a8f2687467c95691978613bd3d4c9a549e4813ea97741aefd764aa5f7fc": {
+   "reply": "overlap",
+   "shown": [
+    94.0,
+    150.0
+   ],
+   "support": [
+    38.0,
+    150.0
+   ],
+   "vid": "2boYI6YVkCs_210.0_360.0"
+  },
+  "3a021100821810aac71736e87b8ceaf2d62bf3c81a1f5801576981f2fc4fe218": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    42.0
+   ],
+   "support": [
+    0.0,
+    84.0
+   ],
+   "vid": "t83PFfp4TFA_210.0_360.0"
+  },
+  "41a7a8bc660ba65c7ce9337955019c3e8a9733d7d725c5f73105bca7db38bef1": {
+   "reply": "later",
+   "shown": [
+    49.6,
+    67.2
+   ],
+   "support": [
+    66.0,
+    150.0
+   ],
+   "vid": "hYGAJNV6eYY_360.0_510.0"
+  },
+  "424bf6b51da4617cde0effe26ac19e31af43c41612e378acc8d235fc5ab0ffda": {
+   "reply": "later",
+   "shown": [
+    94.6,
+    108.2
+   ],
+   "support": [
+    108.0,
+    150.0
+   ],
+   "vid": "Mi7P9r1R6RA_360.0_510.0"
+  },
+  "438f4b89500dbb34d1391a6d12a93693290c7ffdd996002043f6ae186bff2e38": {
+   "reply": "earlier",
+   "shown": [
+    89.3,
+    125.6
+   ],
+   "support": [
+    0.0,
+    90.0
+   ],
+   "vid": "PAnfDGUj0JI_60.0_210.0"
+  },
+  "4448461d6c930539ecd8eaf5bdbc6e29a04194c478ca43f4e3fd068c13cbd252": {
+   "reply": "later",
+   "shown": [
+    8.0,
+    23.9
+   ],
+   "support": [
+    22.0,
+    150.0
+   ],
+   "vid": "8_RYMkPdpE8_60.0_210.0"
+  },
+  "45715a8dc036ca414863e6f4ec92be97fdaad7cabb3b747c6a9c545e0cb77b8d": {
+   "reply": "overlap",
+   "shown": [
+    129.6,
+    143.8
+   ],
+   "support": [
+    114.0,
+    150.0
+   ],
+   "vid": "atDm_Gamcqo_60.0_210.0"
+  },
+  "45b53a1617fb3299bcb2101dbfa5ee39b11ee07d48ae462f5c30e5c69211b09c": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    35.0
+   ],
+   "support": [
+    0.0,
+    70.0
+   ],
+   "vid": "_e8_yuedv6w_210.0_360.0"
+  },
+  "475f137b3ec9f551da2634a98a886271bd1f83b728e73cf079cee4cbc8bea17a": {
+   "reply": "overlap",
+   "shown": [
+    38.6,
+    67.2
+   ],
+   "support": [
+    10.0,
+    96.0
+   ],
+   "vid": "EjV6yAxwyyI_510.0_660.0"
+  },
+  "49ecd68d86ce4de3e04abd6e992c8e5a728c3b154d710948af3d78713380d6d8": {
+   "reply": "overlap",
+   "shown": [
+    3.0,
+    14.0
+   ],
+   "support": [
+    0.0,
+    26.0
+   ],
+   "vid": "2vFzBa_WKNg_510.0_660.0"
+  },
+  "4a9f0d1d09ab8fa9099787414c3d0919b800ebdc32cbffebf535499fb78e6285": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    42.9
+   ],
+   "support": [
+    0.0,
+    86.0
+   ],
+   "vid": "A6U90Hon6bE_60.0_210.0"
+  },
+  "4cf6ed70e15cde23acea375512f49e9a4d24bdfb81254e5d7569340da6903866": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    49.6
+   ],
+   "support": [
+    48.0,
+    150.0
+   ],
+   "vid": "OtMUZzca89Q_360.0_510.0"
+  },
+  "5007ab653e6e743bbe175cc8bceb1a3c667bfcb45544230d2464f02258878066": {
+   "reply": "later",
+   "shown": [
+    34.2,
+    67.8
+   ],
+   "support": [
+    66.0,
+    150.0
+   ],
+   "vid": "ez8kypBrMVE_60.0_210.0"
+  },
+  "51ea81dff14152c3ec65aebd1919c7339d24f07f6753fe75bc6dee5d989d340a": {
+   "reply": "overlap",
+   "shown": [
+    68.0,
+    93.0
+   ],
+   "support": [
+    42.0,
+    118.0
+   ],
+   "vid": "_OiTj9QUt_g_60.0_210.0"
+  },
+  "5391fb30e352ff1bfbcd67319665ba9534ebd950d2bd4a491233de5e5703758f": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    120.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "bP5KfdFJzC4_60.0_210.0"
+  },
+  "56811a74889c18870b7e9551d75db1ca3228b25adcd99a02cb2daafcd7c3518a": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    30.0
+   ],
+   "support": [
+    0.0,
+    60.0
+   ],
+   "vid": "Uphs5-SxtXg_60.0_210.0"
+  },
+  "58237530e13a0850ff22aeaf99685df3950d1755486002341ae9efb75e42b0b3": {
+   "reply": "later",
+   "shown": [
+    98.0,
+    113.0
+   ],
+   "support": [
+    112.0,
+    150.0
+   ],
+   "vid": "B1RpWUrs06U_60.0_210.0"
+  },
+  "5934b7669d55e4d3bddbffe48c9d25866c4365f1760a0dd4d72c36764ec9202c": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    25.0
+   ],
+   "support": [
+    24.0,
+    150.0
+   ],
+   "vid": "SyMt-tik9q0_510.0_660.0"
+  },
+  "597123329ec67f4dd56ec48634bb970e89b30fbd35f6865cbed4919b2f9ef361": {
+   "reply": "overlap",
+   "shown": [
+    94.0,
+    150.0
+   ],
+   "support": [
+    38.0,
+    150.0
+   ],
+   "vid": "2boYI6YVkCs_210.0_360.0"
+  },
+  "598ce2f55839fc9f8e8fea79f969d66e73e80b10d1df7445494e3855c6b6b221": {
+   "reply": "later",
+   "shown": [
+    42.0,
+    76.0
+   ],
+   "support": [
+    76.0,
+    150.0
+   ],
+   "vid": "tb6Br2F4KQM_510.0_660.0"
+  },
+  "5a82878df282daf8fc3d5a7ef4a216cac7970ec1dd3f807b7c374d8df0426ae1": {
+   "reply": "later",
+   "shown": [
+    109.6,
+    138.2
+   ],
+   "support": [
+    138.0,
+    150.0
+   ],
+   "vid": "iB1iaveR00c_210.0_360.0"
+  },
+  "5dc329d4bd9a2df92b71b08d5863e5e8e5b00676c256640297b402e656860858": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    24.9
+   ],
+   "support": [
+    0.0,
+    50.0
+   ],
+   "vid": "9kF-Rw5PrDY_60.0_210.0"
+  },
+  "5e2452ca69d1fecd738c6dd2f32951a7393937e5c136e0d771b6c8de0ef94fbe": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    23.0
+   ],
+   "support": [
+    0.0,
+    46.0
+   ],
+   "vid": "idvZpkYWOMQ_60.0_210.0"
+  },
+  "5ea1de4c87914ea2adfc8819e6c19fec714f012fcacb7811c3d97fddcfe0a34f": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    24.9
+   ],
+   "support": [
+    0.0,
+    50.0
+   ],
+   "vid": "9kF-Rw5PrDY_60.0_210.0"
+  },
+  "60bbebe0c0e6ebbe63ff7958072f4e3f7ba787375f7e537569cc7b3e819bd80e": {
+   "reply": "overlap",
+   "shown": [
+    96.0,
+    148.0
+   ],
+   "support": [
+    44.0,
+    150.0
+   ],
+   "vid": "A_MFAuOwK5k_210.0_360.0"
+  },
+  "60dc82ae856da42c88e3a10bca99177681ecb624c3303a7e40b2f4e413bcd1fe": {
+   "reply": "overlap",
+   "shown": [
+    10.0,
+    25.0
+   ],
+   "support": [
+    0.0,
+    40.0
+   ],
+   "vid": "6OV8g7JkMvg_360.0_510.0"
+  },
+  "62bc6394a8fc7036f7395090db843817906bccd4415c5f4b38f4caf864115a0e": {
+   "reply": "overlap",
+   "shown": [
+    104.6,
+    139.2
+   ],
+   "support": [
+    70.0,
+    150.0
+   ],
+   "vid": "jdhIgsf5X5o_210.0_360.0"
+  },
+  "63583c1241d52463c1c1dc874a4740ec0b34cf4deaecc359157e116001d08e02": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    126.9
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "N5g7D9Qk7WI_360.0_510.0"
+  },
+  "646283d21a281ef423f922d94211bfc5fab79309d7aafb338682100bb8b6e3bb": {
+   "reply": "earlier",
+   "shown": [
+    134.6,
+    150.0
+   ],
+   "support": [
+    0.0,
+    136.0
+   ],
+   "vid": "EwItjBAwCbQ_210.0_360.0"
+  },
+  "67655fc5c6408deb3391524c7a853e767332be5bb6688b005083e5a9a7c5c00e": {
+   "reply": "earlier",
+   "shown": [
+    128.4,
+    150.0
+   ],
+   "support": [
+    0.0,
+    130.0
+   ],
+   "vid": "cJ8kzdeoevg_210.0_360.0"
+  },
+  "68e13256200360bdef2e385bade191c7f69b807e5dd5894b6a8c5d2e45b944c5": {
+   "reply": "later",
+   "shown": [
+    15.0,
+    30.0
+   ],
+   "support": [
+    30.0,
+    150.0
+   ],
+   "vid": "-l-ZfQfRs3I_60.0_210.0"
+  },
+  "6a70278404b5f0c7e4fea8ba84633e7423814ad1670c6f3f320be3e9953ad87c": {
+   "reply": "later",
+   "shown": [
+    105.0,
+    125.0
+   ],
+   "support": [
+    124.0,
+    150.0
+   ],
+   "vid": "0Yf4z13YlrY_60.0_210.0"
+  },
+  "6c9ac7b328ad4c588d3d1f24d2eaba801a44290b57cc6733c63e59ea4a3d067e": {
+   "reply": "overlap",
+   "shown": [
+    134.6,
+    150.0
+   ],
+   "support": [
+    118.0,
+    150.0
+   ],
+   "vid": "EwItjBAwCbQ_210.0_360.0"
+  },
+  "6d6bfa85f4cb8dca96e9d1bf4f88e0f293cd836c153e07ae622dbee758611331": {
+   "reply": "earlier",
+   "shown": [
+    20.0,
+    30.0
+   ],
+   "support": [
+    0.0,
+    20.0
+   ],
+   "vid": "hWr2e0vQaLA_210.0_360.0"
+  },
+  "6ef39336e3539a37dc423ca696bfee94680c1c02a14302179378c0c5d2b04239": {
+   "reply": "overlap",
+   "shown": [
+    105.0,
+    125.0
+   ],
+   "support": [
+    84.0,
+    146.0
+   ],
+   "vid": "0Yf4z13YlrY_60.0_210.0"
+  },
+  "702433686592a91f11401ff7707e65d4dbdf0471a757ad2414c497e9b7b60dd4": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    63.9
+   ],
+   "support": [
+    0.0,
+    128.0
+   ],
+   "vid": "BVRBR8LSk9w_510.0_660.0"
+  },
+  "79fc4a05f46636d01c795c15f40f3a1862cec537d6c70c3d4c2a0bfdb15aa973": {
+   "reply": "earlier",
+   "shown": [
+    20.0,
+    30.0
+   ],
+   "support": [
+    0.0,
+    20.0
+   ],
+   "vid": "hWr2e0vQaLA_210.0_360.0"
+  },
+  "7b6d0e67f920286aec62c5ba0e09b58e6a0082d5d1c12480853e08f0f3b59303": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "KWBfQjuwp4E_60.0_210.0"
+  },
+  "7b9f7b0edaf90e654a29101749589cdc28a6b1513e503e5ed6ced8fbde3ae177": {
+   "reply": "later",
+   "shown": [
+    30.0,
+    45.0
+   ],
+   "support": [
+    44.0,
+    150.0
+   ],
+   "vid": "FlIZP8D0_gQ_210.0_360.0"
+  },
+  "7becdd2d0f3393697ab8f3b9f88cd387d8a2916544ef6c161766181be4767c85": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    120.0
+   ],
+   "support": [
+    120.0,
+    150.0
+   ],
+   "vid": "bP5KfdFJzC4_60.0_210.0"
+  },
+  "85eade375808aac24caba6649bb71798995ba24da76a05156bf93dd4b842fef9": {
+   "reply": "later",
+   "shown": [
+    60.0,
+    75.0
+   ],
+   "support": [
+    74.0,
+    150.0
+   ],
+   "vid": "ioWAoEVYaP0_360.0_510.0"
+  },
+  "86afcc78881e648d1675428b131c266ad7c0eeaf8dfa9c7663fe1136b692566f": {
+   "reply": "later",
+   "shown": [
+    12.0,
+    30.0
+   ],
+   "support": [
+    30.0,
+    150.0
+   ],
+   "vid": "6Mzo1y19iTU_60.0_210.0"
+  },
+  "8850c934aa24d959be69c6ca48bd9b27728abd8286bbb1b6e34d1c9cf8bad9e8": {
+   "reply": "later",
+   "shown": [
+    8.0,
+    26.0
+   ],
+   "support": [
+    26.0,
+    150.0
+   ],
+   "vid": "KSfxcXTfXDg_210.0_360.0"
+  },
+  "89c619f794629f44ba11a058155b044ca9c22f36ae090c51d2edaa2b128b2b90": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    42.0
+   ],
+   "support": [
+    0.0,
+    84.0
+   ],
+   "vid": "t83PFfp4TFA_210.0_360.0"
+  },
+  "8a13ae4c4b1712b943e57d887bb563bcee1e8106629773b0630370bac53f9906": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    26.9
+   ],
+   "support": [
+    0.0,
+    54.0
+   ],
+   "vid": "uE1ciE0PCIU_60.0_210.0"
+  },
+  "8abe5d475a01a7bdd8cc1b6e96a870a74e9c4d648fbc2c2d0ca8e6e5d2b76709": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    43.0
+   ],
+   "support": [
+    0.0,
+    86.0
+   ],
+   "vid": "_t21xx94wZw_60.0_210.0"
+  },
+  "942da4e79e563c47211ed394331b0d7b17ad089b8e2bc73691234384b117eafc": {
+   "reply": "overlap",
+   "shown": [
+    120.0,
+    130.0
+   ],
+   "support": [
+    110.0,
+    140.0
+   ],
+   "vid": "x1m7B8s1sQ0_60.0_210.0"
+  },
+  "953b2f17d0e769c8773b4528bf3a18488ae99be91e649d27a5af906d97ff6e47": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    124.0
+   ],
+   "support": [
+    124.0,
+    150.0
+   ],
+   "vid": "at9Nxpb2MNQ_60.0_210.0"
+  },
+  "958e4ed8e80ea4ff23f33b9a9182ff8fb76016055cf03a28551aacca4ea5b495": {
+   "reply": "overlap",
+   "shown": [
+    78.0,
+    123.0
+   ],
+   "support": [
+    32.0,
+    150.0
+   ],
+   "vid": "GrxpxImALZo_60.0_210.0"
+  },
+  "965f4a7b0dd659894f772d7e668622c3adb42bb62bb51151c9f6c2dcedd89abd": {
+   "reply": "later",
+   "shown": [
+    30.0,
+    45.0
+   ],
+   "support": [
+    44.0,
+    150.0
+   ],
+   "vid": "FlIZP8D0_gQ_210.0_360.0"
+  },
+  "968b5f2acd36be8dfb8c9a62338abeb3493dd840a60ff029fc4e33cd7ee710dd": {
+   "reply": "later",
+   "shown": [
+    84.6,
+    93.2
+   ],
+   "support": [
+    92.0,
+    150.0
+   ],
+   "vid": "eSPaNVYEWn8_60.0_210.0"
+  },
+  "97c50258b96392cdd5a93047aa05a6ddef66375122bbe11cc8dd81bc32d03ca8": {
+   "reply": "overlap",
+   "shown": [
+    72.0,
+    94.0
+   ],
+   "support": [
+    50.0,
+    116.0
+   ],
+   "vid": "xHypiQpL2yQ_360.0_510.0"
+  },
+  "98d59f151a94b57a561b2c90d3427f5d8b0b7e783a45cfb112a22240a1530185": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    29.8
+   ],
+   "support": [
+    28.0,
+    150.0
+   ],
+   "vid": "z12l9AAZhXc_360.0_510.0"
+  },
+  "9b0f19a96bfd206c74499af04b0348c5646fe066dc1bb5dd8b2a73e663c5bf7a": {
+   "reply": "overlap",
+   "shown": [
+    120.0,
+    145.0
+   ],
+   "support": [
+    94.0,
+    150.0
+   ],
+   "vid": "_i9qWLsZToY_60.0_210.0"
+  },
+  "9e58ec5c9063cdaa97b5cd9b3378ce6fb38fa565753ef57aee4e6d2559a4ccde": {
+   "reply": "overlap",
+   "shown": [
+    128.4,
+    150.0
+   ],
+   "support": [
+    106.0,
+    150.0
+   ],
+   "vid": "cJ8kzdeoevg_210.0_360.0"
+  },
+  "9effd9b27712d9713e2d4054bd8c1d5072251f4e5634145c7085d8bff56dd6b2": {
+   "reply": "later",
+   "shown": [
+    23.0,
+    30.0
+   ],
+   "support": [
+    30.0,
+    150.0
+   ],
+   "vid": "WBkLObX2Fdo_60.0_210.0"
+  },
+  "9f13049c332da7c328dc31c964fc725b473f66f859f602fbba6ca42551e99289": {
+   "reply": "overlap",
+   "shown": [
+    23.0,
+    30.0
+   ],
+   "support": [
+    16.0,
+    38.0
+   ],
+   "vid": "WBkLObX2Fdo_60.0_210.0"
+  },
+  "a037c28056668743e11958195c19072adb4b2d763c9d1e2337dcd14e887bcf36": {
+   "reply": "later",
+   "shown": [
+    120.0,
+    130.0
+   ],
+   "support": [
+    130.0,
+    150.0
+   ],
+   "vid": "x1m7B8s1sQ0_60.0_210.0"
+  },
+  "a1565e7117c4a5fcfbad0e0e6a9ed7a747751da11c230fcc91007c041711ce10": {
+   "reply": "later",
+   "shown": [
+    49.6,
+    67.2
+   ],
+   "support": [
+    66.0,
+    150.0
+   ],
+   "vid": "hYGAJNV6eYY_360.0_510.0"
+  },
+  "a4ae9157c447cbbbc4fa77b28194a153e3fef8a7e9a6f21ecbd86cf2871aacc3": {
+   "reply": "later",
+   "shown": [
+    116.0,
+    130.0
+   ],
+   "support": [
+    130.0,
+    150.0
+   ],
+   "vid": "L9cUEhaXnK4_60.0_210.0"
+  },
+  "a67f27c336e28c571be113ab6c6e02cff2d0d4bb1e0c072126c5ca2f38d0ecc9": {
+   "reply": "overlap",
+   "shown": [
+    42.0,
+    76.0
+   ],
+   "support": [
+    8.0,
+    110.0
+   ],
+   "vid": "tb6Br2F4KQM_510.0_660.0"
+  },
+  "a8127e968e9afaf48dc0455cf2c01853262ab423d2e6beafdb7b8dc84f5442fb": {
+   "reply": "later",
+   "shown": [
+    69.0,
+    78.0
+   ],
+   "support": [
+    78.0,
+    150.0
+   ],
+   "vid": "dsmZngVgytA_60.0_210.0"
+  },
+  "a818db9549b08dd9030a265d27b68ef8719c9b58592a16cc4b9c03bc994fbaf3": {
+   "reply": "overlap",
+   "shown": [
+    74.3,
+    128.9
+   ],
+   "support": [
+    18.0,
+    150.0
+   ],
+   "vid": "cL8ouoEZtKM_60.0_210.0"
+  },
+  "af3b0ff8c78765c63853b293ba45d18cc6970e796f49169043caf5b37a0f208c": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    82.6
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "HL60CCu_R44_60.0_210.0"
+  },
+  "afa60b1976248fe19ab3c8a3c20045d30dc3b9e2e1fd81b0db8205a915d5e22f": {
+   "reply": "overlap",
+   "shown": [
+    38.6,
+    67.2
+   ],
+   "support": [
+    10.0,
+    96.0
+   ],
+   "vid": "EjV6yAxwyyI_510.0_660.0"
+  },
+  "afc947f3d63f1c6c0c7f7d03d6e3f4e5fb81d6423d290c2f016fa12258d9de5c": {
+   "reply": "overlap",
+   "shown": [
+    89.3,
+    125.6
+   ],
+   "support": [
+    52.0,
+    144.0
+   ],
+   "vid": "PAnfDGUj0JI_60.0_210.0"
+  },
+  "afcc8700c232d810c351aa9d373b4ebe6145f26c5fcc82fc42a41ac69e461d2e": {
+   "reply": "earlier",
+   "shown": [
+    74.8,
+    96.2
+   ],
+   "support": [
+    0.0,
+    76.0
+   ],
+   "vid": "n_NdBRz6Z1E_210.0_360.0"
+  },
+  "b0dc7e4be56746393234fd623f2880bda1d1293fa5a729c6f3ee2cbba615c79b": {
+   "reply": "earlier",
+   "shown": [
+    97.0,
+    116.0
+   ],
+   "support": [
+    0.0,
+    98.0
+   ],
+   "vid": "8yHwJ3f7Fi4_510.0_660.0"
+  },
+  "b1b70df8faa77f09f7fc530add90324586de62673658432ad50202a230b1fc89": {
+   "reply": "later",
+   "shown": [
+    84.6,
+    93.2
+   ],
+   "support": [
+    92.0,
+    150.0
+   ],
+   "vid": "eSPaNVYEWn8_60.0_210.0"
+  },
+  "b1d636a2f17fe26a5cce11b16f2147f8f793f3a03e4f407404b09eef501965f6": {
+   "reply": "later",
+   "shown": [
+    70.0,
+    80.0
+   ],
+   "support": [
+    80.0,
+    150.0
+   ],
+   "vid": "X326z_D4OyE_360.0_510.0"
+  },
+  "b3f1716d1aaabc424edd1f3b9a58d5c84b0bdc936874f829a57ba8128fc17859": {
+   "reply": "later",
+   "shown": [
+    23.0,
+    34.0
+   ],
+   "support": [
+    34.0,
+    150.0
+   ],
+   "vid": "5BGa1HJslJA_60.0_210.0"
+  },
+  "b50c2a9a3bd1d02b87843cb2f3831b56ee73698ba32b35c5a14f4eeb6fbdc90d": {
+   "reply": "overlap",
+   "shown": [
+    78.0,
+    123.0
+   ],
+   "support": [
+    32.0,
+    150.0
+   ],
+   "vid": "GrxpxImALZo_60.0_210.0"
+  },
+  "b5860af422ea328dd40376c6293bf0aaa6d6511552415631b966b2eac900413b": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "mr9kK0_7x08_210.0_360.0"
+  },
+  "b9162ac087fec95d297fb0f6eee31057be8bc25449428c7471e3e25ce855f2b2": {
+   "reply": "earlier",
+   "shown": [
+    96.0,
+    130.0
+   ],
+   "support": [
+    0.0,
+    96.0
+   ],
+   "vid": "_0u5I0OJP6U_210.0_360.0"
+  },
+  "bcddfbeb7bcf155debbca3d73398dae93222b86bea4b8562e1222a97a779ce88": {
+   "reply": "overlap",
+   "shown": [
+    98.0,
+    113.0
+   ],
+   "support": [
+    82.0,
+    128.0
+   ],
+   "vid": "B1RpWUrs06U_60.0_210.0"
+  },
+  "c025c2b55ea096d1181dd77703fca099ae8fdb4973a86fa17981acaaef45d7cf": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    43.0
+   ],
+   "support": [
+    42.0,
+    150.0
+   ],
+   "vid": "_t21xx94wZw_60.0_210.0"
+  },
+  "c0495c0666d14439d3e7ad0868b15e08eb424b08d169cfbc3f8b204be601d630": {
+   "reply": "earlier",
+   "shown": [
+    52.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    52.0
+   ],
+   "vid": "E6yFTWlChmE_510.0_660.0"
+  },
+  "c09b01fd0708558bc8d826021ea9b46f01dc33e4e94a5ee95f36d6efc9f755b5": {
+   "reply": "overlap",
+   "shown": [
+    10.0,
+    25.0
+   ],
+   "support": [
+    0.0,
+    40.0
+   ],
+   "vid": "6OV8g7JkMvg_360.0_510.0"
+  },
+  "c10e89f04a24f22b4285e90bf2d6562eae5021c433dd13f5fcf8e0cc8dee3b69": {
+   "reply": "overlap",
+   "shown": [
+    96.0,
+    130.0
+   ],
+   "support": [
+    62.0,
+    130.0
+   ],
+   "vid": "_0u5I0OJP6U_210.0_360.0"
+  },
+  "c142aceed050596a35baa681dbc545e70d3cab1d2c63079e55ed70e88748e380": {
+   "reply": "overlap",
+   "shown": [
+    120.0,
+    145.0
+   ],
+   "support": [
+    94.0,
+    150.0
+   ],
+   "vid": "_i9qWLsZToY_60.0_210.0"
+  },
+  "c1b595ad7fbe77657ff460de2d760a6aba880c910c2edbb24d6c968fbf928bc7": {
+   "reply": "later",
+   "shown": [
+    3.0,
+    14.0
+   ],
+   "support": [
+    14.0,
+    150.0
+   ],
+   "vid": "2vFzBa_WKNg_510.0_660.0"
+  },
+  "c35df58213d65fcb102bc1e192c6dbc4e699877f77ca0192b5cecec8274da362": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "KWBfQjuwp4E_60.0_210.0"
+  },
+  "c470a14885fbe52ea0fbb2006feab213683914035069f15bb6b1e2d383f3a2fe": {
+   "reply": "overlap",
+   "shown": [
+    74.3,
+    128.9
+   ],
+   "support": [
+    18.0,
+    150.0
+   ],
+   "vid": "cL8ouoEZtKM_60.0_210.0"
+  },
+  "c6e26ae6a514103fec1286cad20d202aa535a723b8c3016ea047934a93efe869": {
+   "reply": "earlier",
+   "shown": [
+    120.0,
+    130.0
+   ],
+   "support": [
+    0.0,
+    120.0
+   ],
+   "vid": "CXTWqVz5rhY_210.0_360.0"
+  },
+  "c70c93dfdff9c6c6d55817168c3e3f4dafada4d175b4a8a13e2ac9b7c76f9d96": {
+   "reply": "overlap",
+   "shown": [
+    8.0,
+    26.0
+   ],
+   "support": [
+    0.0,
+    44.0
+   ],
+   "vid": "KSfxcXTfXDg_210.0_360.0"
+  },
+  "c84084f0a34fdab90b42ba1dc9be17d4a32be520ef301b687742e5abe341756a": {
+   "reply": "overlap",
+   "shown": [
+    34.6,
+    48.2
+   ],
+   "support": [
+    20.0,
+    62.0
+   ],
+   "vid": "yDu6jiOdj80_210.0_360.0"
+  },
+  "c8f0a534ea538aadec27779b5347f8925dc856296323d4df0771fb2fd7cd43e7": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    42.9
+   ],
+   "support": [
+    42.0,
+    150.0
+   ],
+   "vid": "A6U90Hon6bE_60.0_210.0"
+  },
+  "c9865d83a4947307aacb42f6ad7669adc61ca24594e806696e9e00286933f934": {
+   "reply": "earlier",
+   "shown": [
+    120.0,
+    130.0
+   ],
+   "support": [
+    0.0,
+    120.0
+   ],
+   "vid": "CXTWqVz5rhY_210.0_360.0"
+  },
+  "ca345221f79c792695bccc110b4e6f1882fc90295f610e0c35b3f4ae764c7228": {
+   "reply": "overlap",
+   "shown": [
+    36.0,
+    54.0
+   ],
+   "support": [
+    18.0,
+    72.0
+   ],
+   "vid": "fOU0-2bBRnU_360.0_510.0"
+  },
+  "ce8c2f153088c1b17a821c7e386bb5e5fcd591cb2b355427c5e9ebd35372fc87": {
+   "reply": "later",
+   "shown": [
+    36.0,
+    54.0
+   ],
+   "support": [
+    54.0,
+    150.0
+   ],
+   "vid": "fOU0-2bBRnU_360.0_510.0"
+  },
+  "cff523a9a9b199bcd778c13d8c950f0535e236f722f36117d28c7690cded0f94": {
+   "reply": "overlap",
+   "shown": [
+    109.6,
+    138.2
+   ],
+   "support": [
+    80.0,
+    150.0
+   ],
+   "vid": "iB1iaveR00c_210.0_360.0"
+  },
+  "d7b712eb2a9af0a09b23817c18c0a31ea4fd72425285de8e6d9be6fd49693dae": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    35.0
+   ],
+   "support": [
+    34.0,
+    150.0
+   ],
+   "vid": "_e8_yuedv6w_210.0_360.0"
+  },
+  "dc74560a42895f4e11e178d7d1ce6ced04e5d20ee717165da2814e4d8e762f2f": {
+   "reply": "overlap",
+   "shown": [
+    15.0,
+    30.0
+   ],
+   "support": [
+    0.0,
+    46.0
+   ],
+   "vid": "-l-ZfQfRs3I_60.0_210.0"
+  },
+  "dc8e45d1a3dfaf09e13a8422f96abe66a3bfa18667fc87a72d95a76d4db12184": {
+   "reply": "overlap",
+   "shown": [
+    74.8,
+    96.2
+   ],
+   "support": [
+    52.0,
+    118.0
+   ],
+   "vid": "n_NdBRz6Z1E_210.0_360.0"
+  },
+  "dd56fb6bc89b159dbb668d99b798814ed1634f720878c5cd6a946068e8379f8e": {
+   "reply": "overlap",
+   "shown": [
+    28.0,
+    46.0
+   ],
+   "support": [
+    10.0,
+    64.0
+   ],
+   "vid": "JlWjckrziyw_210.0_360.0"
+  },
+  "e2c15f9ad6a64a5f00a0a1e70caa60b76680db54e6b5ce3c22c0b13b940e9bc9": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    21.0
+   ],
+   "support": [
+    0.0,
+    42.0
+   ],
+   "vid": "6gmGISTKDPw_210.0_360.0"
+  },
+  "e2fe76e1e13fd9ed468fa83965a8f578746e67c63453c05f734a96f4110be50b": {
+   "reply": "overlap",
+   "shown": [
+    60.0,
+    75.0
+   ],
+   "support": [
+    44.0,
+    90.0
+   ],
+   "vid": "ioWAoEVYaP0_360.0_510.0"
+  },
+  "e4cb7362fda1bd7c7b310c7c8c944f3190f7aea254c4a864f4b64bb303a204f7": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    124.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "at9Nxpb2MNQ_60.0_210.0"
+  },
+  "e5b0c2e3014983d1edeb24c39eecb409211dd6c0d7a0afcb4b89da4d03743edb": {
+   "reply": "later",
+   "shown": [
+    12.0,
+    30.0
+   ],
+   "support": [
+    30.0,
+    150.0
+   ],
+   "vid": "6Mzo1y19iTU_60.0_210.0"
+  },
+  "e7e486d292e2de04fcc646db23f2aaa48db42bd18a36f561be53de1f9afaf59e": {
+   "reply": "overlap",
+   "shown": [
+    47.6,
+    53.8
+   ],
+   "support": [
+    40.0,
+    60.0
+   ],
+   "vid": "l5kIbQRjJHk_60.0_210.0"
+  },
+  "e8c5977cb945a839a63bcc0f81c4710a898905315aa40b43511688b9777a22d9": {
+   "reply": "overlap",
+   "shown": [
+    96.0,
+    148.0
+   ],
+   "support": [
+    44.0,
+    150.0
+   ],
+   "vid": "A_MFAuOwK5k_210.0_360.0"
+  },
+  "eb290adbd45f052baf1bec382bead6d16f3bc5dd2b876236572179118daaaf4f": {
+   "reply": "later",
+   "shown": [
+    72.0,
+    94.0
+   ],
+   "support": [
+    94.0,
+    150.0
+   ],
+   "vid": "xHypiQpL2yQ_360.0_510.0"
+  },
+  "ec269797a62615a6389f51d3a6addc577d4ffa4cb8216506fc97d417a4a23fb2": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    49.6
+   ],
+   "support": [
+    0.0,
+    100.0
+   ],
+   "vid": "OtMUZzca89Q_360.0_510.0"
+  },
+  "ed8a3fa71c48347e3cfbf5f9992aa2195597a5cda3208964ae35adc65c499132": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    126.9
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "N5g7D9Qk7WI_360.0_510.0"
+  },
+  "ef8226820f94e6334886b614a762a3471045e4d3bac778e40bf8e78522b59f60": {
+   "reply": "overlap",
+   "shown": [
+    54.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "j9NNAmqweOA_60.0_210.0"
+  },
+  "f1d56d67f466930bb04141790a9687c133143fbe3adcfa9c060d5fd2451c3e3e": {
+   "reply": "overlap",
+   "shown": [
+    54.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "j9NNAmqweOA_60.0_210.0"
+  },
+  "f28354d9f029e2e541c3ca0b5942f7b5046b2e08124dd5a990071b18b8f7971a": {
+   "reply": "overlap",
+   "shown": [
+    86.0,
+    94.0
+   ],
+   "support": [
+    78.0,
+    102.0
+   ],
+   "vid": "jyHSYDfqPnU_360.0_510.0"
+  },
+  "f428cddd15fdca5237b10215334ec37afb10cea848790847a85edc13275dd62f": {
+   "reply": "overlap",
+   "shown": [
+    6.0,
+    23.0
+   ],
+   "support": [
+    0.0,
+    40.0
+   ],
+   "vid": "cpkXphR7tVo_660.0_810.0"
+  },
+  "f700ee290a9c61df522b3bb0ce93284a3c99654b1d1fa8502e3e88063a91ce49": {
+   "reply": "overlap",
+   "shown": [
+    0.0,
+    30.0
+   ],
+   "support": [
+    0.0,
+    60.0
+   ],
+   "vid": "Uphs5-SxtXg_60.0_210.0"
+  },
+  "f742e17f6a8c694ab624e526c48f3eee526f7e5ab4cf6ce62dfff2ca74b5d948": {
+   "reply": "overlap",
+   "shown": [
+    23.0,
+    34.0
+   ],
+   "support": [
+    12.0,
+    46.0
+   ],
+   "vid": "5BGa1HJslJA_60.0_210.0"
+  },
+  "f87ffeb456768048e77c4d5c9baaaf64a31baa29c1d676c7758b6d7d3736fc5c": {
+   "reply": "overlap",
+   "shown": [
+    34.2,
+    67.8
+   ],
+   "support": [
+    0.0,
+    102.0
+   ],
+   "vid": "ez8kypBrMVE_60.0_210.0"
+  },
+  "f8b93790ebf990c072df50424ce0dbc45d0f1b0819dd992593078c9ec05ec6e4": {
+   "reply": "overlap",
+   "shown": [
+    52.0,
+    150.0
+   ],
+   "support": [
+    0.0,
+    150.0
+   ],
+   "vid": "E6yFTWlChmE_510.0_660.0"
+  },
+  "ff474a25b48302771a6c2e749eaa76d34b450818cb21179b4ef2aab833fc60c4": {
+   "reply": "later",
+   "shown": [
+    0.0,
+    25.0
+   ],
+   "support": [
+    24.0,
+    150.0
+   ],
+   "vid": "SyMt-tik9q0_510.0_660.0"
+  }
+ },
+ "first_sha256": "102280251d2a657d2ab88fa72ba36e7e02a64a59c5da622b9f52ff53df108495"
+}

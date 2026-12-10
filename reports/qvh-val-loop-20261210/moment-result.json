@@ -1,0 +1,12 @@
+{
+ "crop_calls": 140,
+ "episodes": 140,
+ "failures": [],
+ "hits": {
+  "always_search": 36,
+  "filter": 35,
+  "original": 24,
+  "recover_if_empty": 35
+ },
+ "initial_calls": 70
+}

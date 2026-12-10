@@ -1,0 +1,85 @@
+{
+ "beside_always_search": {
+  "difference": 14,
+  "harms": 14,
+  "interval95": [
+   1.0,
+   27.0
+  ],
+  "mcnemar_exact_p": 0.04355852192384191,
+  "rescues": 28
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 401,
+  "unit": "source video"
+ },
+ "crop_sha256": "cb4f6d38319f2500f6787a8a6e505c55a0a9d2a0dd415e7ed9f59e1ae468bc3c",
+ "episodes": 140,
+ "every_vs_always_search": {
+  "difference": 18,
+  "harms": 14,
+  "interval95": [
+   5.0,
+   31.0
+  ],
+  "mcnemar_exact_p": 0.011351591436778108,
+  "rescues": 32
+ },
+ "first_vs_original": {
+  "difference": 13,
+  "harms": 10,
+  "interval95": [
+   3.0,
+   23.0
+  ],
+  "mcnemar_exact_p": 0.03508203336969018,
+  "rescues": 23
+ },
+ "missing_first": 0,
+ "moment_detr": {
+  "always_search": 36,
+  "filter": 35,
+  "original": 24,
+  "recover_if_empty": 35
+ },
+ "primary": {
+  "difference": 15,
+  "harms": 14,
+  "interval95": [
+   2.0,
+   28.0
+  ],
+  "mcnemar_exact_p": 0.03153949735315109,
+  "rescues": 29
+ },
+ "replies": {
+  "earlier": 13,
+  "later": 46,
+  "missing": 0,
+  "overlap": 81
+ },
+ "replies_sha256": "0afb87ce779cbba894be17c2999b66aab1609324a151be10aeec97ea0778f408",
+ "rules": {
+  "direction": {
+   "hits": 50,
+   "mean_iou": 0.33667911978367104,
+   "median_span": 21.0
+  },
+  "every": {
+   "hits": 54,
+   "mean_iou": 0.3337131042061209,
+   "median_span": 17.6
+  },
+  "first": {
+   "hits": 37,
+   "mean_iou": 0.25954986933939367,
+   "median_span": 21.799999999999997
+  }
+ },
+ "search_changed": {
+  "right_to_wrong": 0,
+  "wrong_to_right": 13
+ },
+ "sources": 70
+}
