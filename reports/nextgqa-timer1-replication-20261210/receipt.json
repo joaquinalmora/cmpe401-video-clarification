@@ -1,0 +1,47 @@
+{
+  "protocol": "docs/nextgqa-vlm-20261124.md",
+  "fake": false,
+  "models": {
+    "timer1_7b": "Boshenxx/Time-R1-7B"
+  },
+  "revisions": {
+    "timer1_7b": "9cdff40f6253b306e7dc59af12ba1701ebce479a"
+  },
+  "configs": [
+    "2:p1"
+  ],
+  "vision_fp32": false,
+  "frame_size": [
+    224,
+    168
+  ],
+  "max_frames": 128,
+  "converted": [
+    "2733959191",
+    "3050287321",
+    "2876084443",
+    "2547320060",
+    "2794873229",
+    "3042965654"
+  ],
+  "time_check": {
+    "timer1_7b": {
+      "fps": 2.0,
+      "second_per_grid_ts": [
+        1.0
+      ]
+    }
+  },
+  "videos": 200,
+  "questions": 200,
+  "wall_seconds": 2669.4,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "python": "3.13.16"
+}

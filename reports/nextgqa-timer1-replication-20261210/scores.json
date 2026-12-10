@@ -1,0 +1,37 @@
+{
+  "methods": {
+    "timer1_7b": {
+      "questions": 200,
+      "missing": [],
+      "mean_iou": 0.3366237889244053,
+      "iou_at_0.3": 0.52,
+      "iou_at_0.5": 0.275,
+      "mean_iop": 0.3920890409898019,
+      "iop_at_0.5": 0.345,
+      "answer_accuracy": 0.865,
+      "grounded_accuracy": 0.295
+    },
+    "middle_half": {
+      "questions": 200,
+      "missing": [],
+      "mean_iou": 0.2042785288983991,
+      "iou_at_0.3": 0.26,
+      "iou_at_0.5": 0.115,
+      "mean_iop": 0.24749079716837066,
+      "iop_at_0.5": 0.14,
+      "answer_accuracy": 0.225,
+      "grounded_accuracy": 0.03
+    }
+  },
+  "comparisons": {
+    "timer1_7b-middle_half": {
+      "mean_iou_difference": 0.13234526002600613,
+      "resamples": 10000,
+      "ci95": [
+        0.0920824097126503,
+        0.17323050225823144
+      ],
+      "p_one_sided": 0.0
+    }
+  }
+}
