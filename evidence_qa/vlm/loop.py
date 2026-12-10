@@ -53,20 +53,20 @@ def media(cohort, out):
     return manifest
 
 
-def build(stage, jobs, username, out):
+def build(stage, jobs, username, out, dataset=DATASET, slug='timer1-loop'):
     if any(set(job) != {'case', 'vid', 'query', 'region'} for job in jobs):
         raise SystemExit('Kernel jobs carry only case, clip, query and region')
     template = (HERE / 'loop_kernel_template.py').read_text()
-    for name, value in [('JOBS', jobs), ('STAGE', stage), ('DATASET', DATASET)]:
+    for name, value in [('JOBS', jobs), ('STAGE', stage), ('DATASET', dataset)]:
         line = f'{name} = None'
         if template.count(line) != 1:
             raise SystemExit(f'Template must contain one {line!r} line')
         template = template.replace(line, f'{name} = {value!r}', 1)
     out.mkdir(parents=True, exist_ok=False)
     (out / 'kernel.py').write_text(template)
-    meta = dict(id=f'{username}/cmpe401-timer1-loop-{stage}', title=f'cmpe401-timer1-loop-{stage}', code_file='kernel.py',
+    meta = dict(id=f'{username}/cmpe401-{slug}-{stage}', title=f'cmpe401-{slug}-{stage}', code_file='kernel.py',
                 language='python', kernel_type='script', is_private=True, enable_gpu=True, enable_internet=True,
-                dataset_sources=[f'{username}/{DATASET}'], competition_sources=[], kernel_sources=[])
+                dataset_sources=[f'{username}/{dataset}'], competition_sources=[], kernel_sources=[])
     write(out / 'kernel-metadata.json', meta)
     write(out / 'jobs.json', jobs)
 
@@ -181,7 +181,9 @@ def main():
     ap.add_argument('--first', type=Path, help='predictions.json from the first-result kernel')
     ap.add_argument('--replies', type=Path, help='replies.json from the replies stage')
     ap.add_argument('--crop', type=Path, help='predictions.json from the crop kernel')
-    ap.add_argument('--cohort', type=Path, help='JSON overriding the cohort file paths (E2E)')
+    ap.add_argument('--cohort', type=Path, help='JSON overriding the cohort file paths')
+    ap.add_argument('--dataset', default=DATASET, help='Kaggle dataset slug holding the clips')
+    ap.add_argument('--slug', default='timer1-loop', help='kernel name stem')
     args = ap.parse_args()
     cohort = {**COHORT, **(json.loads(args.cohort.read_text()) if args.cohort else {})}
     if args.stage == 'media':
@@ -189,7 +191,7 @@ def main():
         write(args.out / 'dataset-metadata.json', dict(title=DATASET, id=f'{args.username}/{DATASET}', licenses=[dict(name='other')]))
         print(len(manifest), 'clips')
     elif args.stage == 'build-first':
-        build('first', first_jobs(cohort), args.username, args.out)
+        build('first', first_jobs(cohort), args.username, args.out, args.dataset, args.slug)
     elif args.stage == 'replies':
         first = json.loads(args.first.read_text())
         if first['stage'] != 'first':
@@ -199,7 +201,7 @@ def main():
         print(json.dumps(dict(replies_sha256=sha(args.out / 'replies.json'))))
     elif args.stage == 'build-crop':
         locked = json.loads(args.replies.read_text())['episodes']
-        build('crop', crop_jobs(cohort, locked), args.username, args.out)
+        build('crop', crop_jobs(cohort, locked), args.username, args.out, args.dataset, args.slug)
     else:
         locked = json.loads(args.replies.read_text())
         crop = json.loads(args.crop.read_text())
