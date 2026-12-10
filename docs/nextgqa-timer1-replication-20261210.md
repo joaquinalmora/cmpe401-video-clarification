@@ -19,3 +19,10 @@ Scored with the frozen `evidence_qa/grounding/score.py`; a missing prediction sc
 - **Secondary, descriptive:** Time-R1's mean IoU, IoU ≥ 0.5, answer accuracy and grounded accuracy (correct answer and IoP ≥ 0.5), set beside the second cohort's 0.320, 30.0%, 79.5% and 28.5%.
 
 The CLIP heads are not rerun: their features would need a separate local extraction, and the paper's claim against the fixed guess is the one this checks. The result is reported whichever way it comes out, and if Time-R1 does worse here the paper says so.
+
+## Addendum: the learned heads (written December 10, after the Time-R1 result above and before any head is run on this cohort)
+
+The owner asked to extend the replication to the paper's other co-primary comparison. The frozen November 21 heads (`outputs/grounding-20261121/models/{full,text,prior}.pt`, file hashes as recorded in `reports/nextgqa-vlm-20261124/freeze.json`) are run unchanged on this cohort: the clips are extracted locally with the pinned `evidence_qa/public/extract_media.py`, features are computed with the unchanged `evidence_qa/grounding/features.py`, and spans come from `evidence_qa/grounding/train.py predict`. The heads use CLIP's zero-shot answers, as before.
+
+- **Primary of this addendum:** Time-R1 mean IoU minus the full head, paired bootstrap as above. It replicates if the lower bound is above zero, and it is reported next to November's +0.102 (95% CI +0.062 to +0.142). The first comparison has already been scored, so the two are not Holm-corrected together; each is reported as a single test.
+- **Secondary:** the text-and-time and prior-only heads, and the full head minus the text-and-time head (November: +0.008, 95% CI −0.024 to +0.039), descriptive.
