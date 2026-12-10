@@ -15,10 +15,10 @@ VIDEO_MAP = ROOT / 'outputs/grounding-test-20261121/inputs/map_vid_vidorID.json'
 LETTERS = 'ABCDE'
 
 
-def examples():
-    questions = json.loads((TRAIN / 'questions.json').read_text())
-    keys = {f"{k['video_id']}-{k['qid']}": k for k in json.loads((TRAIN / 'keys.json').read_text())}
-    paths = json.loads(VIDEO_MAP.read_text())
+def examples(train=TRAIN, video_map=VIDEO_MAP):
+    questions = json.loads((train / 'questions.json').read_text())
+    keys = {f"{k['video_id']}-{k['qid']}": k for k in json.loads((train / 'keys.json').read_text())}
+    paths = json.loads(video_map.read_text())
     rows = []
     for vid, items in questions.items():
         for q in items:
@@ -37,9 +37,11 @@ def main():
     ap.add_argument('--slug', required=True)
     ap.add_argument('--out', type=Path, required=True)
     ap.add_argument('--kernel-args', default='')
+    ap.add_argument('--train', type=Path, default=TRAIN, help='folder with questions.json and keys.json')
+    ap.add_argument('--video-map', type=Path, default=VIDEO_MAP)
     ap.add_argument('--smoke', action='store_true', help='20 examples: the first 19 and one from the longest video')
     args = ap.parse_args()
-    rows, longest = examples()
+    rows, longest = examples(args.train, args.video_map)
     if args.smoke:
         longest = {k: v for k, v in longest.items() if k not in ('order', 'length')}
         rows = rows[:19] + [longest]

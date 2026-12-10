@@ -14,8 +14,14 @@ command -v ffmpeg >/dev/null || (apt-get update -qq && apt-get install -y -qq ff
 V=repo/evidence_qa/vlm
 case "$JOB" in
   train)
-    rm -rf train-build
-    python $V/lora_build.py --username none --slug lora --out train-build
+    # Rebuild the training set from the pinned public NExT-GQA files (identical to outputs/grounding-20261121/train).
+    B=https://raw.githubusercontent.com/doc-doc/NExT-GQA/63772e0256ad9e34b83d6a108f1ba2041b924607/datasets/nextgqa
+    mkdir -p ann
+    for f in val.csv gsub_val.json map_vid_vidorID.json; do [ -f "ann/$f" ] || curl -sfL -o "ann/$f" "$B/$f"; done
+    rm -rf train-set train-build
+    python repo/evidence_qa/grounding/dataset.py ann/val.csv ann/gsub_val.json train-set --mode all \
+      --videos repo/reports/nextgqa-timer1-lora-20261210/train-manifest.json
+    python $V/lora_build.py --username none --slug lora --out train-build --train train-set --video-map ann/map_vid_vidorID.json
     python train-build/kernel.py --out "$W/train" ;;
   test)
     R=repo/reports/nextgqa-timer1-lora-20261210
