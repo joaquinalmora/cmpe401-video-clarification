@@ -1,8 +1,8 @@
 # Preserved human study — recovery checkpoint
 
-This guide applies only to explicitly requested participant review/export analysis. General project continuation starts at [the course handoff](../../HANDOFF.md) and [roadmap](roadmap.md).
+This guide applies only to explicitly requested participant review/export analysis. General project continuation starts at the course handoff and [roadmap](roadmap.md).
 
-`human-comparison-v3` is prepared: three practice and eighteen study cases, six per direct/gap/learned condition. No actual v3 export has been supplied or ingested; browser-only progress may exist. Actual human benefit is unmeasured. The aggregate analyzer **is implemented and tested**; [synthetic analysis verification](../reports/human-v3-analysis-qa-20261018.json). Human participation is optional for model/simulator claims.
+`human-comparison-v3` is prepared: three practice and eighteen study cases, six per direct/gap/learned condition. No actual v3 export has been supplied or ingested; browser-only progress may exist. Actual human benefit is unmeasured. The aggregate analyzer **is implemented and tested**; synthetic analysis verification. Human participation is optional for model/simulator claims.
 
 ## Resume safely
 
@@ -39,4 +39,4 @@ Report question count, choices, unresolved responses and recorded visible-page t
 
 ## Verification history
 
-Preparation, identity/media audits and isolated QA are indexed by `reports/human-comparison-v3/verification.json`. The October 10 playback repair replaced broken media symlinks with verified matching files; it did not rebuild the payload or access participant storage. Details remain in the [archived course handoff](../../HANDOFF-HISTORY-2026-10-21.md) and ignored `outputs/human-comparison-v3/media-repair-20261010T032003Z/`. Reuse valid checks for unchanged code; [repeat browser QA](human-review-guide.md#repeat-browser-verification) only after relevant changes or a concrete unresolved issue.
+Preparation, identity/media audits and isolated QA are indexed by `reports/human-comparison-v3/verification.json`. The October 10 playback repair replaced broken media symlinks with verified matching files; it did not rebuild the payload or access participant storage. Details remain in the archived course handoff and ignored `outputs/human-comparison-v3/media-repair-20261010T032003Z/`. Reuse valid checks for unchanged code; [repeat browser QA](human-review-guide.md#repeat-browser-verification) only after relevant changes or a concrete unresolved issue.

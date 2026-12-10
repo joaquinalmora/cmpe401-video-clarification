@@ -1,6 +1,6 @@
 # Video project: deliverable checklist
 
-Self-defined project, 40% of the course grade, due December 13, 2026. Solo, with the scope and trained component approved by the professor. The rubric gives the report 20 points, the video 15 and the repository 5 ([report plan](report-plan.md)). Open actions, owners and deadlines are in the [course handoff](../../HANDOFF.md#submission-to-do).
+Self-defined project, 40% of the course grade, due December 13, 2026. Solo, with the scope and trained component approved by the professor. The rubric gives the report 20 points, the video 15 and the repository 5 ([report plan](report-plan.md)). Open actions, owners and deadlines are in the course handoff.
 
 | Deliverable | Current version | Remaining |
 | --- | --- | --- |

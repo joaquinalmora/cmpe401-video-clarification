@@ -42,8 +42,8 @@ Astra reviewed the fixed research design/executor before launch and independentl
 
 - [Fixed research protocol](../../docs/reranker-pilot-20261019.md) and [scientific execution freeze](../../docs/reranker-nested-execution-20261019.md).
 - [Verification and immutable evidence hashes](verification.json); [synthetic nested CLI E2E](synthetic-e2e.json).
-- [Result](../../outputs/reranker-nested-20261019/experiment/result.json), [all paired predictions](../../outputs/reranker-nested-20261019/experiment/predictions.json), [alpha selection](../../outputs/reranker-nested-20261019/experiment/selection.json), [all104 fit memberships](../../outputs/reranker-nested-20261019/experiment/fit-trace.json), [folds](../../outputs/reranker-nested-20261019/experiment/folds.json).
-- [Eight outer models](../../outputs/reranker-nested-20261019/experiment/models/), [frozen source snapshots](../../outputs/reranker-nested-20261019/source-snapshot/), [runtime versions](../../outputs/reranker-nested-20261019/experiment/runtime.json).
-- [Scientific resource receipt](../../outputs/reranker-nested-20261019/experiment/control.json), [combined ending](../../outputs/reranker-nested-20261019/scientific-ending.json), [new ledger](../../outputs/reranker-nested-20261019/ledger/state.json).
+- Result, all paired predictions, alpha selection, all104 fit memberships, folds.
+- Eight outer models, frozen source snapshots, runtime versions.
+- Scientific resource receipt, combined ending, new ledger.
 
 Engineering reproduction: `.venv/bin/python -B tests/e2e_reranker_nested.py` uses only tiny synthetic sources and recreates all104 fits/eight models and held-out-independence/negative-gate/serialization checks. All62 required project checks passed. The real scientific activation is consumed: do not rerun the historical command, overwrite outputs or reset budgets. An independently authorized future reproduction needs a fresh output/activation while preserving the same frozen scientific recipe and excluding all closed final sets.

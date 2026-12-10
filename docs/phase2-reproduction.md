@@ -47,7 +47,7 @@ The October 17 draft narrows one unverified related-work detail. The original Oc
 
 ## Shared support and source export
 
-The core project path and historical phase-two layout are distinguished in [the shared reproduction contract](../../SHARED-REPRODUCTION.md). Phase-two launchers require the parent orchestration source and some sibling time-series helpers/environment; the publication candidate includes those common sources. Old ledgers/claims/caches remain excluded, and old launch commands are not generic future-run instructions.
+The core project path and historical phase-two layout are distinguished in the shared reproduction contract. Phase-two launchers require the parent orchestration source and some sibling time-series helpers/environment; the publication candidate includes those common sources. Old ledgers/claims/caches remain excluded, and old launch commands are not generic future-run instructions.
 
 ## October 23 current review paper
 
@@ -61,7 +61,7 @@ The [revised October 23 paper](../output/pdf/selective-clarification-review-2026
 
 The [current six-page paper](../output/pdf/selective-clarification-review-20261023-intent.pdf), [source](paper/selective-clarification-20261023-intent.tex) and [visual/build receipt](../reports/paper-review-intent-20261023.json) include the completed audit and negative matched-learning result. Build this source twice with the same LaTeX flags above in a fresh directory, then inspect all pages. It uses standard 10-point double-column article layout; no exact course template was supplied. The [329-word narration](presentation-script.md) is a draft, not a recorded presentation. Earlier sources/PDFs remain historical artifacts.
 
-The audit used the pinned model environment plus the accepted Python 3.12.15 / psutil 7.2.2 supervisor from the sibling time-series environment, numerical threads 2, and the [shared reproduction contract](../../SHARED-REPRODUCTION.md). Normal Terminal supplied public-media network access; the agent worker's earlier DNS refusal did not consume an activation. Learning subsequently used only verified local caches and denied worker network access. The [audit](../reports/intent-audit-20261023/summary.md), [learning summary](../reports/intent-learning-20261023/summary.md) and [prospective protocol](intent-learning-execution-20261023.md) record exact recipe, immutable budgets and limits. Activations are consumed. Do not replay historical real commands or fit again in this evidence checkout.
+The audit used the pinned model environment plus the accepted Python 3.12.15 / psutil 7.2.2 supervisor from the sibling time-series environment, numerical threads 2, and the shared reproduction contract. Normal Terminal supplied public-media network access; the agent worker's earlier DNS refusal did not consume an activation. Learning subsequently used only verified local caches and denied worker network access. The [audit](../reports/intent-audit-20261023/summary.md), [learning summary](../reports/intent-learning-20261023/summary.md) and [prospective protocol](intent-learning-execution-20261023.md) record exact recipe, immutable budgets and limits. Activations are consumed. Do not replay historical real commands or fit again in this evidence checkout.
 
 With ignored local audit/learning outputs retained, the following cached verification uses Python's standard library and performs no model calls, fitting or media access. Run from the video project root:
 

@@ -6,7 +6,7 @@ For the separate fixed quality/cost comparison, follow [routing preparation and 
 
 ## Try the generated fixture
 
-For a new source copy, follow the [standalone quickstart](quickstart.md). It needs six lightweight packages and no sibling scientific environment or model `.venv`. From an already configured implementation checkout, the existing [shared controller environment](../../SHARED-REPRODUCTION.md) remains usable:
+For a new source copy, follow the [standalone quickstart](quickstart.md). It needs six lightweight packages and no sibling scientific environment or model `.venv`. From an already configured implementation checkout, the existing shared controller environment remains usable:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 ../time-series-benchmark/.venv/bin/python -B \

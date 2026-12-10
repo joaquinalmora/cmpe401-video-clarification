@@ -25,4 +25,4 @@ Worker time was **107.371seconds**, peak sampled process-tree RSS **415.826MB**,
 
 This cohort solved the previous study's missing directional support and unattainable fixed gate: all three responses were represented and the remaining-error target was attainable. The negative outcome therefore limits this particular adapter/optimization/selection recipe on annotation-conditioned intended-occurrence disambiguation. It does not rule out every feedback architecture, establish a performance ceiling, or demonstrate human benefit. More time alone does not justify retuning this recipe on the same development outcomes.
 
-[Verification](verification.json) · [Independent Astra reconstruction](independent-review.json) · [Prospective protocol](../../docs/intent-learning-execution-20261023.md) · [Support/control audit](../intent-audit-20261023/summary.md) · [Current handoff](../../../HANDOFF.md)
+[Verification](verification.json) · [Independent Astra reconstruction](independent-review.json) · [Prospective protocol](../../docs/intent-learning-execution-20261023.md) · [Support/control audit](../intent-audit-20261023/summary.md) · Current handoff
