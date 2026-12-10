@@ -26,4 +26,4 @@ Slides: [Finding the moment](../output/pdf/finding-the-moment-presentation-20261
 
 **6.** It still fails in clear ways. Of its 159 correct answers, 102 did not point at the evidence, the exact gap NExT-GQA was built to expose. Its spans are about twice as long as the real evidence, and temporal questions are harder for every method. Along the way, a bug compressed every video's timeline 24-fold; a logged check caught it on development data, before any test.
 
-**7.** So: feedback helps when the right moment was already found. CLIP frame features showed no measurable evidence signal, and a model that sees time did much better. I tried that model inside the search loop, but on videos the old model was trained on, so the next step is a fair test on new videos. Thank you.
+**7.** So: feedback helps when the right moment was already found. CLIP frame features showed no measurable evidence signal, and a model that sees time did much better. Inside the search loop, on 70 videos the old model never trained on, it found 50 of 140 intended moments against 35. Thank you.
