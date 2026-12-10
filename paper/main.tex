@@ -2,13 +2,16 @@
 \usepackage[margin=0.75in,columnsep=0.25in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{times,amsmath,amssymb,booktabs,graphicx,microtype,xcolor,fancyhdr,flushend}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,positioning}
+\pgfplotsset{compat=1.18}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Finding the Moment: Feedback-Directed Video Search and Evidence Grounding},pdfauthor={Joaquin Almora}}
 \raggedbottom
-\setlength{\textfloatsep}{10pt}
+\setlength{\textfloatsep}{8pt}
 \setlength{\intextsep}{9pt}
 \pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\footnotesize CMPE 401 self-defined project | Draft, 24 November 2026}
+\fancyfoot[L]{\footnotesize CMPE 401 self-defined project | December 2026}
 \fancyfoot[R]{\footnotesize\thepage}
 \title{Finding the Moment: Feedback-Directed Video Search\\and Evidence Grounding}
 \author{Joaquin Almora\\University of British Columbia}
@@ -18,23 +21,23 @@
 \thispagestyle{fancy}
 
 \begin{abstract}
-Video search is only useful if it finds \emph{where} something happens. We study two parts of that problem. First, we built a local interactive video-search system in which one short reply (``earlier'', ``later'') either selects among the moments already retrieved or triggers one bounded new search. On a fixed 70-video, 140-intent comparison, filtering existing moments and searching only when none fit both reach 83/140 correct; always searching reaches 79, rescuing 5 results and breaking 9. Second, we asked whether the system's retrieval features can locate the evidence for a question at all. On NExT-GQA, frame-level CLIP features could not: trained grounding heads gained nothing measurable from the frames over question text and timing (+0.008 mean IoU, 95\% CI $-0.024$ to $+0.039$, 200 test questions). A modern video-language model changed that. Time-R1-7B, used without NExT-GQA grounding labels, reached 0.320 mean IoU and 79.5\% answer accuracy on 200 new test questions, against 0.219 for our best learned head and 0.166 for a fixed guess; both pre-registered comparisons hold after correction for multiple testing. Every test set was scored once, after its method was frozen.
+Video search is only useful if it finds \emph{where} something happens. We study two parts of that problem. First, we built a local interactive video-search system in which one short reply (``earlier'', ``later'') either selects among the moments already retrieved or triggers one bounded new search. On a fixed 70-video, 140-intent comparison with reused training videos and simulated replies, filtering existing moments and searching only when none fit both reach 83/140 correct; always searching reaches 79, rescuing 5 results and breaking 9. Second, we asked whether the system's retrieval features can locate the evidence for a question at all. On NExT-GQA, frame-level CLIP features added no measurable signal: trained grounding heads gained nothing detectable from the frames over question text and timing (+0.008 mean IoU, 95\% CI $-0.024$ to $+0.039$, 200 test questions). A modern video-language model changed that. Time-R1-7B, used without NExT-GQA grounding labels, reached 0.320 mean IoU, 79.5\% answer accuracy and 28.5\% grounded accuracy on 200 new test questions, against 0.219 for our best learned head and 0.166 for a fixed guess; both comparisons specified before testing hold after correction for multiple testing, and on a third cohort of 200 new test questions Time-R1 again beat the fixed guess (0.337 against 0.204). Every test set was scored once, after its method was frozen.
 \end{abstract}
 
 \section{Introduction}
 A video-search result is a claim about what a query means and where its event happens. When the claim is wrong, the user can say so, but a reply only helps if the system can act on it. If the right moment is among the alternatives already retrieved, a reply can select it. If it is not, choosing a different rank cannot recover it, and the system must spend compute to search again. This project builds a system around that distinction and measures it.
 
-Building the system exposed a deeper question. Every retrieval component in it relies on CLIP~\cite{radford2021} image and text features, sampled frame by frame. Answering a question about a video and \emph{locating the evidence} for that answer are different abilities, and NExT-GQA~\cite{xiao2024} was built to separate them. We therefore tested, on held-out data, whether CLIP-based methods can locate evidence for causal and temporal questions, and whether a modern video-language model does better.
+Building the system exposed a deeper question. Every retrieval component in it relies on CLIP (Contrastive Language--Image Pre-training)~\cite{radford2021} image and text features, sampled frame by frame. Answering a question about a video and \emph{locating the evidence} for that answer are different abilities, and NExT-GQA~\cite{xiao2024} was built to separate them. We therefore tested, on held-out data, whether CLIP-based methods can locate evidence for causal and temporal questions, and whether a modern video-language model does better.
 
 This paper contributes:
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item a local interactive search system with one reply, at most one bounded re-search, and decision traces that replay without loading any model;
 \item a fixed four-way comparison of reply-handling rules on 140 intents, which shows when cheap filtering is enough and when searching again helps or harms;
-\item a sequence of held-out grounding evaluations on NExT-GQA, each pre-registered, independently reviewed and scored once: zero-shot CLIP, three learned grounding heads, and two open video-language models.
+\item a sequence of held-out grounding evaluations on NExT-GQA, each with its protocol committed before its test cohort was built and scored once: three learned grounding heads and two open video-language models, against zero-shot CLIP and fixed baselines.
 \end{itemize}
 
 \section{Related Work}
-\paragraph{Moment retrieval.} QVHighlights pairs natural-language queries with annotated video moments, and Moment-DETR predicts moments with a transformer encoder--decoder~\cite{lei2021}. Our system uses the released CLIP-only Moment-DETR checkpoint as its localizer; we did not train it or CLIP.
+\paragraph{Moment retrieval.} QVHighlights pairs natural-language queries with annotated video moments, and Moment-DETR predicts moments with a transformer encoder--decoder~\cite{lei2021}. Our system uses the released CLIP-only Moment-DETR checkpoint as its localizer; we did not train it or CLIP\@.
 
 \paragraph{Interactive refinement.} Refining an imprecise video query through interaction is established~\cite{mishra2026}, and relevance feedback has been studied for deciding whether query-relevant content exists at all~\cite{dong2024}. We do not claim interaction itself is new. Our focus is a narrower operational question: after one categorical reply, when should a system rerank, and when should it search again?
 
@@ -64,37 +67,46 @@ Always search & Search once after every categorical reply.\\
 
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.91\columnwidth}{\centering\small
-Video + query $\rightarrow$ localizer $\rightarrow$ ranked moments, top one shown\\[2pt]
-$\downarrow$ one reply (earlier / later / overlaps / unsure)\\[2pt]
-compatible originals $\quad\vert\quad$ one bounded crop search\\[2pt]
-$\downarrow$\\[2pt]
-selected moment, ``none found'', failure or cancellation\\[2pt]
-$\downarrow$\\[2pt]
-hash-chained trace $\rightarrow$ model-free replay}}
-\caption{The interactive pipeline. Targets are used only by the offline simulator and scorer, never by the localizer or the decision engine.}
+\begin{tikzpicture}[font=\footnotesize, node distance=2.4mm,
+  box/.style={draw, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=6mm, text width=#1},
+  box/.default=0.82\columnwidth,
+  arr/.style={-{Stealth[length=1.6mm]}, semithick}]
+\node[box] (in) {Video and query $\rightarrow$ localizer (Moment-DETR on CLIP features)\\ranked moments $C$; top moment $s$ shown};
+\node[box, below=of in] (reply) {One reply: earlier, later, overlaps or unsure};
+\node[box=0.37\columnwidth, below=of reply, xshift=-0.215\columnwidth] (filter) {Choose among\\compatible originals $A_r$};
+\node[box=0.37\columnwidth, below=of reply, xshift=0.215\columnwidth] (crop) {At most one search\\of the cropped region};
+\node[box, below=of filter.south, anchor=north, xshift=0.215\columnwidth] (out) {Selected moment, ``none found'', failure or cancellation};
+\node[box, below=of out] (trace) {Hash-chained trace $\rightarrow$ replay without any model};
+\draw[arr] (in) -- (reply);
+\draw[arr] (reply.south -| filter.north) -- (filter.north);
+\draw[arr] (reply.south -| crop.north) -- (crop.north);
+\draw[arr] (filter.south) -- (filter.south |- out.north);
+\draw[arr] (crop.south) -- (crop.south |- out.north);
+\draw[arr] (out) -- (trace);
+\end{tikzpicture}
+\caption{The interactive pipeline. The reply-handling rule in Table~\ref{tab:policies} decides which branch runs. Targets are used only by the offline simulator and scorer, never by the localizer or the decision engine.}
 \label{fig:runtime}
 \end{figure}
 
 The implementation separates a pure decision engine, which records every legal transition, from a model adapter that decodes video and runs the networks (Figure~\ref{fig:runtime}). A local web interface plays the shown moment, takes one reply and exports a trace. Each trace is a hash chain of predictions and actions; a standard-library Python replayer verifies it and recomputes the selected moment without NumPy, Torch or any model. Workers run under time and memory limits with a shared lock, so one heavy job runs at a time. Every request is bound to hashes of the video, the checkpoint and the searched region, so a cached feature or a foreign crop cannot silently enter a session. A failed or cancelled search is recorded as such; the engine never invents a selected moment.
 
 \subsection{Routing comparison}
-The comparison reuses 70 videos and 140 intended moments (two per video) from an earlier training cohort, so it measures the rules on familiar data, not generalization. Each video's first prediction was locked before any target was read. A simulator then derived each intent's reply from its target, and all replies and crop regions were locked before any re-search ran. A result counts as correct at IoU $\geq 0.5$ with the target.
+The comparison reuses 70 videos and 140 intended moments (two per video) from an earlier training cohort, so it measures the rules on familiar data, not generalization. Each video's first prediction was locked before any target was read. A simulator then derived each intent's reply from its target, and all replies and crop regions were locked before any re-search ran. A result counts as correct at temporal intersection over union (IoU) $\geq 0.5$ with the target.
 
 \subsection{Grounding evaluation on NExT-GQA}
-Each NExT-GQA question has five answer choices and one or more labeled evidence intervals. We score a predicted span $p$ against each labeled span $t$ and keep the best:
+Each NExT-GQA question has five answer choices and one or more labeled evidence intervals. We score a predicted span $p$ against each labeled span $t$ by IoU and by intersection over prediction (IoP), and keep the best:
 \begin{equation}
 \mathrm{IoU}=\tfrac{|p\cap t|}{|p\cup t|},\qquad \mathrm{IoP}=\tfrac{|p\cap t|}{|p|}.
 \end{equation}
-\emph{Grounded accuracy} requires a correct answer and IoP $\geq 0.5$, following NExT-GQA. A missing or invalid prediction scores zero.
+\emph{Grounded accuracy} requires a correct answer and IoP $\geq 0.5$, following NExT-GQA\@. A missing or invalid prediction scores zero.
 
-\paragraph{Data discipline.} Development used NExT-GQA validation videos only. Each study fixed its protocol, had it reviewed independently, froze its models and settings in a commit, and only then built a test cohort from the official test split: the first eligible question of each of 200 eligible test videos in file order. The second study used the \emph{next} 200 test videos, disjoint from the first. Comparisons use a paired bootstrap over questions (10{,}000 resamples), and a claim requires the lower 95\% bound above zero.
+\paragraph{Data discipline.} Development used NExT-GQA validation videos only. Each study fixed its protocol, froze its models and settings in a commit, and only then built a test cohort from the official test split: the first eligible question of each of 200 eligible test videos in file order. The second study used the \emph{next} 200 test videos, disjoint from the first, and a third cohort of the following 200 repeated the Time-R1 test with nothing changed. Comparisons use a paired bootstrap over questions (10{,}000 resamples, seed 401), and a claim requires the lower 95\% bound above zero. Where a study has two co-primary comparisons, their one-sided bootstrap $p$-values are adjusted with Holm's procedure~\cite{holm1979}.
 
 \paragraph{Methods compared.}
-\emph{Zero-shot CLIP} scores 4\,s windows against question--answer prompts and returns the best window. \emph{Learned heads} read frozen CLIP ViT-B/32 features at one frame per second and predict, for each second, whether it is evidence. The full head sees frame, question and answer embeddings and time; a text-and-time head drops the frames; a prior-only head sees only time. Each head projects its per-second inputs to a hidden width, applies two 1-D temporal convolutions of kernel 5 and outputs one logit per second, trained with binary cross-entropy against seconds that overlap a labeled span. They trained on 3,033 questions from 519 validation videos. Grouped five-fold cross-validation by video chose the hidden width (64 or 128), weight decay, epochs (5--40) and a decoding threshold $\tau$: the predicted span is the contiguous run around the most likely second whose probability stays above $\tau$ times the maximum. Because they use validation labels, they are not comparable with weakly supervised NExT-GQA results. \emph{Video-language models}: Qwen2.5-VL-7B-Instruct and Time-R1-7B run on two free 16\,GB T4 GPUs in float16, given up to 128 frames at 224$\times$168 pixels and asked for an answer letter and a start and end time in JSON. The prompt states the video's length and lists the lettered choices. Decoding is greedy with at most 256 new tokens; the last JSON object in the reply is used, its span is clipped to the video, and an unparseable reply, an invalid letter or an empty span counts as missing. Because the time step the model receives sets its sense of absolute time, every run logs it. A small development grid (one or two frames per second, two prompt wordings) chose each model's setting; Time-R1 scored higher on development and became the primary model before the test cohort existed. A \emph{fixed guess} always predicts the middle half of the video.
+\emph{Zero-shot CLIP} scores 4\,s windows against question--answer prompts and returns the best window. \emph{Learned heads} read frozen CLIP ViT-B/32 features at one frame per second and predict, for each second, whether it is evidence. The full head sees frame, question and answer embeddings and time; a text-and-time head drops the frames; a prior-only head sees only time. Each head projects its per-second inputs to a hidden width, applies two 1-D temporal convolutions of kernel 5 and outputs one logit per second, trained with binary cross-entropy against seconds that overlap a labeled span (Adam, learning rate $10^{-3}$, seed 401). They trained on 3,033 questions from 519 validation videos. Grouped five-fold cross-validation by video chose the hidden width (64 or 128), weight decay ($10^{-4}$ or $10^{-3}$), epochs (5--40) and a decoding threshold $\tau\in\{0.3,0.5,0.7\}$: the predicted span is the contiguous run around the most likely second whose probability stays above $\tau$ times the maximum. Because they use validation labels, they are not comparable with weakly supervised NExT-GQA results. \emph{Video-language models}: Qwen2.5-VL-7B-Instruct and Time-R1-7B run on two free 16\,GB T4 GPUs in float16, given up to 128 frames at 224$\times$168 pixels and asked for an answer letter and a start and end time in JSON. The prompt states the video's length and lists the lettered choices. Decoding is greedy with at most 256 new tokens; the last JSON object in the reply is used, its span is clipped to the video, and an unparseable reply, an invalid letter or an empty span counts as missing. Because the time step the model receives sets its sense of absolute time, every run logs it. A small development grid (one or two frames per second, two prompt wordings) chose each model's setting; Time-R1 scored higher on development and became the primary model before the test cohort existed. A \emph{fixed guess} always predicts the middle half of the video.
 
 \section{Results}
-\subsection{Routing: compatibility is a weak signal}
+\subsection{Routing: compatibility is a weak signal}\label{sec:routing}
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lrrrr}
@@ -111,10 +123,12 @@ Always search & 79 & 0.488 & 21 & 140\\
 \label{tab:routing}
 \end{table}
 
-One reply nearly doubles correct results, from 43 to 83 (Table~\ref{tab:routing}). Conditional re-search almost never runs, because 139 of 140 replies leave at least one compatible original. That is also its weakness: 56 filtering errors had compatible but wrong originals, and the rule cannot tell. Always searching rescued 5 of those errors but broke 9 correct results, all by preferring a higher-scored crop moment, so it ends 4 lower at twice the retrieval calls. All 560 recorded traces replay in plain Python. The full run made 207 cold retrieval calls with a sampled peak of 1.58\,GB.
+One reply nearly doubles correct results, from 43 to 83 (Table~\ref{tab:routing}). Conditional re-search almost never runs, because 139 of 140 replies leave at least one compatible original. That is also its weakness: 56 filtering errors had compatible but wrong originals, and the rule cannot tell. Always searching rescued 5 of those errors but broke 9 correct results, all by preferring a higher-scored crop moment, so it ends 4 lower with 280 localizer requests against 140 for filtering. All 560 recorded traces replay in plain Python. Across all four rules the run made 207 actual localizer calls (70 initial and 137 crop searches), with a sampled peak memory of 1.58\,GB.
+
+We repeated the comparison with Time-R1-7B as the localizer, under a protocol written before the run. Time-R1 returns one span per query, so a reply either keeps it or, after ``earlier'' or ``later'', triggers one crop search. Its first result was correct for 28 of 140 intents, against 43 for Moment-DETR. Searching after a direction raised this to 36, against 83 for filtering (difference $-47$, 95\% CI $-59$ to $-35$, bootstrap over videos); it fixed 8 results and could break none, since every correct first result drew ``overlap''. Searching after every reply reached 40 (15 fixed, 3 broken). The released Moment-DETR checkpoint was trained on these videos, so this comparison favours it and does not rank the two localizers.
 
 \subsection{CLIP features do not locate evidence}
-A first pilot on 8 validation questions and a 40-video development diagnosis both found that zero-shot CLIP answered well above chance but did not beat a fixed middle-half guess at locating evidence. Training heads on CLIP features tested whether the signal was present but unused. Table~\ref{tab:heads} shows the first held-out test.
+An 8-question validation pilot and a 38-video development diagnosis found that zero-shot CLIP located evidence no better than a fixed guess (development mean IoU 0.134 against 0.205 for the middle half), although it answered 53\% of development questions (chance 20\%). Training heads on CLIP features tested whether the signal was present but unused. Table~\ref{tab:heads} shows the first held-out test.
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{3pt}
@@ -129,11 +143,11 @@ Fixed middle half & 0.186 & 12.5\% & 6.5\%\\
 Zero-shot CLIP & 0.145 & 10.5\% & 15.5\%\\
 \bottomrule
 \end{tabular}
-\caption{First NExT-GQA test cohort. Heads use CLIP's zero-shot answer (38\% accuracy).}
+\caption{First NExT-GQA test cohort. mIoU is mean IoU over questions; grounded accuracy needs a correct answer and IoP $\geq 0.5$. Heads use CLIP's zero-shot answer (38\% accuracy). Moment-DETR (0.158 mIoU) is omitted.}
 \label{tab:heads}
 \end{table}
 
-The learned heads beat the fixed guess, but almost all of that came from learning \emph{when} evidence tends to occur, from timing and question wording. Adding the frames changed mean IoU by $+0.008$ (95\% CI $-0.024$ to $+0.039$), so the pre-registered claim that frames help could not be made. Zero-shot CLIP's short fixed window scores well on IoP but worst on IoU, a reminder to report both.
+The learned heads beat the fixed guess, but almost all of that came from learning \emph{when} evidence tends to occur, from timing and question wording. Adding the frames changed mean IoU by $+0.008$ (95\% CI $-0.024$ to $+0.039$), so the claim that frames help, specified before testing, could not be made. Zero-shot CLIP's short fixed window has the highest mean IoP (0.303, against 0.294 for the full head) but the lowest IoU, a reminder to report both.
 
 \subsection{A video-language model does locate evidence}
 \begin{table*}[t]
@@ -155,7 +169,45 @@ Zero-shot CLIP & 0.154 & 14.5\% & 43.5\% & 16.0\%\\
 \label{tab:vlm}
 \end{table*}
 
-Time-R1 located evidence better than every other method (Table~\ref{tab:vlm}). Against our best learned head it gained $+0.102$ mean IoU (95\% CI $+0.062$ to $+0.142$), and against the fixed guess $+0.154$ ($+0.110$ to $+0.200$). Both co-primary comparisons survive Holm correction ($p<10^{-4}$). It also doubled answer accuracy and tripled the share of spans with IoU $\geq 0.5$ relative to the fixed guess. Time-R1 beat its own base model, Qwen2.5-VL, on development and on test, consistent with its grounding fine-tuning.
+Time-R1 located evidence better than every other method (Table~\ref{tab:vlm}, Figure~\ref{fig:iou}). Against our best learned head it gained $+0.102$ mean IoU (95\% CI $+0.062$ to $+0.142$), and against the fixed guess $+0.154$ ($+0.110$ to $+0.200$). Both co-primary comparisons survive Holm correction (one-sided bootstrap $p<10^{-4}$; no resample of 10{,}000 reversed the sign). It also roughly doubled answer accuracy relative to CLIP's answers (79.5\% against 40.0\%) and tripled the share of spans with IoU $\geq 0.5$ relative to the fixed guess. Time-R1 beat its own base model, Qwen2.5-VL, on development and on test, consistent with its grounding fine-tuning. Rerun once, unchanged, on a third cohort of 200 new test questions, Time-R1 reached 0.337 mean IoU against 0.204 for the fixed guess ($+0.132$, 95\% CI $+0.092$ to $+0.173$), with 86.5\% answer and 29.5\% grounded accuracy, so the result replicates.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=0.6\columnwidth, height=3.5cm, xbar, bar width=4.5pt, bar shift=0pt,
+  xmin=0, xmax=0.4, xtick={0,0.1,0.2,0.3,0.4},
+  xlabel={Mean IoU on 200 test questions}, xlabel style={font=\footnotesize},
+  symbolic y coords={zs,fm,md,tt,fh,qw,tr},
+  ytick={zs,fm,md,tt,fh,qw,tr}, yticklabels={{Zero-shot CLIP},{Fixed middle half},{Moment-DETR},{Text-and-time head},{Full head (CLIP)},{Qwen2.5-VL-7B},{Time-R1-7B}},
+  y tick label style={font=\footnotesize}, x tick label style={font=\footnotesize},
+  axis x line*=bottom, axis y line*=left, xmajorgrids, major grid style={gray!25},
+  enlarge y limits=0.08, clip=false]
+\addplot[fill=black!35, draw=none, error bars/.cd, x dir=both, x explicit, error bar style={black, thin}, error mark options={rotate=90, mark size=1.5pt, black}]
+  coordinates {
+  (0.154,zs) -= (0.034,0) += (0.035,0)
+  (0.166,fm) -= (0.026,0) += (0.026,0)
+  (0.188,md) -= (0.035,0) += (0.036,0)
+  (0.207,tt) -= (0.032,0) += (0.032,0)
+  (0.219,fh) -= (0.033,0) += (0.033,0)
+  (0.270,qw) -= (0.041,0) += (0.042,0)
+  };
+\addplot[fill=black!80, draw=none, error bars/.cd, x dir=both, x explicit, error bar style={black, thin}, error mark options={rotate=90, mark size=1.5pt, black}]
+  coordinates {
+  (0.320,tr) -= (0.039,0) += (0.042,0)
+  };
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.193,zs) {0.154};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.196,fm) {0.166};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.228,md) {0.188};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.243,tt) {0.207};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.256,fh) {0.219};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.316,qw) {0.270};
+\node[anchor=west, font=\scriptsize, inner sep=1pt] at (axis cs:0.366,tr) {0.320};
+\end{axis}
+\end{tikzpicture}
+\caption{Second NExT-GQA test cohort: mean IoU with a 95\% percentile bootstrap interval for each method (10{,}000 resamples of questions, seed 401). The intervals describe each method alone; the paired comparisons in the text are the tests.}
+\label{fig:iou}
+\end{figure}
 
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
@@ -168,36 +220,37 @@ Time-R1-7B mIoU & 0.289 & 0.289 & \textbf{0.310} & 0.306\\
 Qwen2.5-VL-7B mIoU & 0.256 & 0.241 & \textbf{0.281} & 0.267\\
 \bottomrule
 \end{tabular}
-\caption{Development grid after the timing fix. Bold settings were frozen for the test. For reference, the text-and-time head scored 0.243 and the fixed guess 0.193 on the same questions.}
+\caption{Development grid after the timing fix. P1 asks for the answer and then the span; P2 asks the model to find the evidence first. Bold settings were frozen for the test. For reference, the text-and-time head scored 0.243 and the fixed guess 0.193 on the same questions.}
 \label{tab:devgrid}
 \end{table}
 
 On development (Table~\ref{tab:devgrid}), two frames per second beat one for both models, and prompt wording mattered less. A first development run gave both models' answers about 75\% accuracy but spans clustered at the start of each video. The cause was in our code: the processor assumed 24 frames per second for frames passed as arrays, compressing each timeline about 24-fold. A logged time-step check exposed it, and the development grid was rerun in full before anything was chosen.
 
 \subsection{Where the models still fail}
-\paragraph{Question type.} NExT-GQA questions are causal (``why'', ``how'') or temporal (``what happened before/after''). On the second test cohort, Time-R1's mean IoU was 0.339 on 108 causal and 0.298 on 92 temporal questions; the learned full head scored 0.253 and 0.178, and the fixed guess 0.182 and 0.147. Temporal questions are harder for every method, and Time-R1's gain holds on both.
+\paragraph{Question type.} NExT-GQA questions are causal (``why'', ``how'') or temporal (``what happened before/after''). On the second test cohort, Time-R1's mean IoU was 0.339 on 108 causal and 0.298 on 92 temporal questions; the learned full head scored 0.253 and 0.178, and the fixed guess 0.182 and 0.147. Temporal questions are harder for every method, and Time-R1 leads on both types (descriptive; no interval computed).
 
 \paragraph{Span length.} Labeled evidence spans are short: median 4.3\,s in videos of median 34.5\,s. Time-R1's predicted spans had a median of 10.0\,s, about twice the label, which caps its IoU even when it finds the right region; Qwen2.5-VL's median was 5.0\,s and the full head's 12.0\,s.
 
 \paragraph{Answering without grounding.} Time-R1 answered 159 of 200 questions correctly, but for 102 of those 159 its evidence span did not reach IoP $\geq 0.5$. Even the best model often chooses the right answer without pointing at the evidence, the gap NExT-GQA was designed to expose~\cite{xiao2024}. For a search system, the span matters more than the answer letter, so grounded accuracy (28.5\%) is the more honest headline than answer accuracy (79.5\%).
 
 \section{Discussion and Limitations}
-\paragraph{What the two studies say together.} Feedback helps when the right moment is already retrieved, and the routing study shows that a cheap compatibility test cannot tell when it is not. The grounding studies point to the localizer as the bottleneck: frame-level CLIP features did not carry the evidence signal, zero-shot or trained, while a model that sees frames in order with real timestamps did. The natural next step is to use a video-language model as the localizer inside the interactive system.
+\paragraph{What the two studies say together.} Feedback helps when the right moment is already retrieved, and the routing study shows that a cheap compatibility test cannot tell when it is not. The grounding studies suggest that the localizer may be the bottleneck, although NExT-GQA evidence grounding is a different task from the routing study's query search: we found no measurable evidence signal in frame-level CLIP features, zero-shot or trained, while a model that sees frames in order with real timestamps did substantially better. A first attempt with Time-R1 on the routing cohort (Section~\ref{sec:routing}) is confounded by Moment-DETR's training on those videos; the next step is to compare both localizers on videos neither has seen.
 
-\paragraph{Limitations.} The routing comparison reuses training data and simulated replies, so it does not establish effectiveness on new videos or benefit to real users. Each test cohort has 200 questions in file order, not a random sample, and each method ran once with one seed. The learned heads trained on validation labels, while the video-language models saw no NExT-GQA grounding labels, so the comparison mixes supervision regimes; their general training data may include NExT-QA videos, so we do not claim a clean zero-shot result. Frames were reduced to fit a free GPU, and published NExT-GQA numbers use other settings and are not directly comparable.
+\paragraph{Limitations.} The routing comparison reuses training data and simulated replies, Time-R1's training data was not checked for QVHighlights clips, so it does not establish effectiveness on new videos or benefit to real users. Each test cohort has 200 questions in file order, not a random sample, and each method ran once with one seed. The learned heads trained on validation labels, while the video-language models saw no NExT-GQA grounding labels, so the comparison mixes supervision regimes; their general training data may include NExT-QA videos, so we do not claim a clean zero-shot result. Frames were reduced to fit a free GPU, and published NExT-GQA numbers use other settings and are not directly comparable.
 
 \paragraph{Reproducibility.} Every protocol, freeze record, prediction file and receipt is in the project repository, with process tests for each tool. Recorded traces replay without model assets. Re-running inference needs the pinned model checkpoints, the dataset videos and, for the video-language models, a GPU; the Kaggle notebooks used here are built from the repository.
 
 \section{Conclusion}
-We built an interactive video-search system that separates choosing among retrieved moments from searching again, with bounded execution and replayable decisions. On a fixed comparison, one reply nearly doubled correct results, and the cheap rule for when to search again rarely fired and could not catch wrong compatible moments. Held-out NExT-GQA tests then located the limit in the retrieval features: CLIP frame features could not find the evidence for causal and temporal questions, and a modern video-language model could, with 0.320 mean IoU and 79.5\% answer accuracy on 200 untouched test questions.
+We built an interactive video-search system that separates choosing among retrieved moments from searching again, with bounded execution and replayable decisions. On a fixed comparison, one reply nearly doubled correct results, and the cheap rule for when to search again rarely fired and could not catch wrong compatible moments. Held-out NExT-GQA tests then located the limit in the retrieval features: CLIP frame features showed no measurable ability to find the evidence for causal and temporal questions, while a video-language model did substantially better, with 0.320 mean IoU and 79.5\% answer accuracy on 200 untouched test questions, and 0.337 on a further 200.
 
-\begin{thebibliography}{9}\small
-\bibitem{bai2025} S. Bai et al. Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025.
-\bibitem{dong2024} J. Dong et al. Temporal Sentence Grounding with Relevance Feedback in Videos. \emph{NeurIPS}, 2024.
+\begin{thebibliography}{9}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{bai2025} S. Bai et~al.\ Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025.
+\bibitem{dong2024} J. Dong et~al.\ Temporal Sentence Grounding with Relevance Feedback in Videos. \emph{NeurIPS}, 2024.
+\bibitem{holm1979} S. Holm. A Simple Sequentially Rejective Multiple Test Procedure. \emph{Scandinavian Journal of Statistics}, 6(2):65--70, 1979.
 \bibitem{lei2021} J. Lei, T. L. Berg, and M. Bansal. QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries. \emph{NeurIPS}, 2021.
-\bibitem{mishra2026} A. Mishra, K. Niinuma, and A. Gupta. FuzzySeek: Multimodal Refinement of Imprecise Video Queries for Moment Retrieval. \emph{IUI}, 2026.
-\bibitem{radford2021} A. Radford et al. Learning Transferable Visual Models From Natural Language Supervision. \emph{ICML}, 2021.
-\bibitem{wang2025} Y. Wang et al. Time-R1: Post-Training Large Vision Language Model for Temporal Video Grounding. arXiv:2503.13377, 2025.
+\bibitem{mishra2026} A. Mishra, K. Niinuma, and A. Gupta. FuzzySeek: Multimodal Refinement of Imprecise Video Queries for Moment Retrieval. \emph{IUI}, pp.~1658--1674, 2026. doi:10.1145/3742413.3789095.
+\bibitem{radford2021} A. Radford et~al.\ Learning Transferable Visual Models From Natural Language Supervision. \emph{ICML}, 2021.
+\bibitem{wang2025} Y. Wang et~al.\ Time-R1: Post-Training Large Vision Language Model for Temporal Video Grounding. arXiv:2503.13377, 2025.
 \bibitem{xiao2021} J. Xiao, X. Shang, A. Yao, and T.-S. Chua. NExT-QA: Next Phase of Question-Answering to Explaining Temporal Actions. \emph{CVPR}, 2021.
 \bibitem{xiao2024} J. Xiao, A. Yao, Y. Li, and T.-S. Chua. Can I Trust Your Answer? Visually Grounded Video Question Answering. \emph{CVPR}, 2024.
 \end{thebibliography}
