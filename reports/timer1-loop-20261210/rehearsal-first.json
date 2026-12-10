@@ -1,0 +1,15 @@
+{
+  "stage": "first",
+  "jobs": 70,
+  "fake": true,
+  "frame_size": [
+    224,
+    168
+  ],
+  "max_frames": 128,
+  "wall_seconds": 34.1,
+  "timeline": 0,
+  "frames": [
+    128
+  ]
+}

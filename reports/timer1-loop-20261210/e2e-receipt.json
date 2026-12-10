@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "media copied with hash checks",
+    "first kernel: one job per source, no targets embedded",
+    "first kernel runs, parses spans, logs the time step for every call",
+    "replies follow the unchanged relation and crop rules; a missing first result gets no reply",
+    "crop kernel gets regions, never replies or targets",
+    "crop spans map back to the original timeline",
+    "scoring recomputes hits, pairs against Moment-DETR by intent, bootstraps over sources",
+    "exact McNemar p-value"
+  ]
+}
