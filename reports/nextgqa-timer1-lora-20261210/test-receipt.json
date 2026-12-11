@@ -1,0 +1,12 @@
+{
+  "protocol": "docs/nextgqa-timer1-lora-20261210.md",
+  "revision": "9cdff40f6253b306e7dc59af12ba1701ebce479a",
+  "adapter": "/workspace/jobs/train/adapter",
+  "questions": 200,
+  "parsed": {"timer1_base": 200, "timer1_lora": 200},
+  "time_check": {"fps": 2.0, "second_per_grid_ts": [1.0]},
+  "wall_seconds": 862.7,
+  "versions": {"torch": "2.8.0+cu128", "transformers": "5.20.2", "peft": "0.22.0", "gpus": ["NVIDIA A100-SXM4-40GB"]},
+  "predictions_sha256_compact": "e15a39d5724956df0ea0c9a992204c87308ad11fa477b3a933c99608faf7c49e",
+  "note": "Copied from the pod on December 11, 03:27 UTC. The first test launch at 02:22 UTC stopped before any generation because the pod's network failed during the clip download (the evaluator crashed on the first missing clip and wrote nothing); its empty output folder was removed and the test rerun unchanged, with each archive range request retried on network errors. Scored once at 03:28 UTC."
+}
