@@ -1,0 +1,57 @@
+{
+  "methods": {
+    "timer1_7b": {
+      "questions": 200,
+      "missing": [],
+      "mean_iou": 0.3366237889244053,
+      "iou_at_0.3": 0.52,
+      "iou_at_0.5": 0.275,
+      "mean_iop": 0.3920890409898019,
+      "iop_at_0.5": 0.345,
+      "answer_accuracy": 0.865,
+      "grounded_accuracy": 0.295
+    },
+    "timer1_fullres": {
+      "questions": 200,
+      "missing": [],
+      "mean_iou": 0.3697628916516902,
+      "iou_at_0.3": 0.555,
+      "iou_at_0.5": 0.32,
+      "mean_iop": 0.42935063063819834,
+      "iop_at_0.5": 0.39,
+      "answer_accuracy": 0.845,
+      "grounded_accuracy": 0.31
+    },
+    "middle_half": {
+      "questions": 200,
+      "missing": [],
+      "mean_iou": 0.2042785288983991,
+      "iou_at_0.3": 0.26,
+      "iou_at_0.5": 0.115,
+      "mean_iop": 0.24749079716837066,
+      "iop_at_0.5": 0.14,
+      "answer_accuracy": 0.225,
+      "grounded_accuracy": 0.03
+    }
+  },
+  "comparisons": {
+    "timer1_fullres-timer1_7b": {
+      "mean_iou_difference": 0.033139102727285034,
+      "resamples": 10000,
+      "ci95": [
+        -0.003304146888762058,
+        0.06849477747702973
+      ],
+      "p_one_sided": 0.0367
+    },
+    "timer1_fullres-middle_half": {
+      "mean_iou_difference": 0.1654843627532912,
+      "resamples": 10000,
+      "ci95": [
+        0.12315419053059526,
+        0.20895842035955633
+      ],
+      "p_one_sided": 0.0
+    }
+  }
+}

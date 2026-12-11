@@ -26,3 +26,5 @@ Training: 3,033 examples, 0 skipped, 379 optimizer steps, 0 skipped steps, 3.26 
 - The test finished at 22:27 Eastern, after the 22:00 build window in the protocol and before the paper cutoff.
 
 Files: `predictions.json` (both arms), `scores.json`, `train-receipt.json`, `test-receipt.json`, `test-questions.json`, `test-cohort-manifest.json`, `train-manifest.json`.
+
+The adapter weights stayed on the rented machine and were deleted with it on December 11; rerunning the test needs a new training run from `lora_build.py`.
