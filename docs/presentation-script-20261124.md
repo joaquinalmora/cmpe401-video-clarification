@@ -12,7 +12,7 @@ Slides: [Finding the moment](../output/pdf/finding-the-moment-presentation-20261
 | 6 | 2:00–2:30 | Where it still fails |
 | 7 | 2:30–2:55 | Takeaways |
 
-## Narration (390 words, about 2:47 at a normal pace)
+## Narration (389 words, about 2:47 at a normal pace)
 
 **1.** Finding a video is easy. Finding the moment inside it is harder, and that is what my project is about.
 
@@ -24,6 +24,6 @@ Slides: [Finding the moment](../output/pdf/finding-the-moment-presentation-20261
 
 **5.** So I tested modern video-language models that see frames in order with their timestamps. I chose settings on validation data, froze them, and scored once on 200 new test questions. Time-R1 reached 0.32 mean overlap and answered 79.5 percent correctly, but only 28.5 percent were both right and grounded. That beats my best CLIP head by 0.10 and a fixed guess by 0.15, and both comparisons were fixed before testing and hold up statistically. On 200 more test questions, it held.
 
-**6.** It still fails in clear ways. Of its 159 correct answers, 102 did not point at the evidence, the exact gap NExT-GQA was built to expose. Its spans are about twice as long as the real evidence, and temporal questions are harder for every method. Along the way, a bug compressed every video's timeline 24-fold; a logged check caught it on development data, before any test.
+**6.** It still fails in clear ways. Of its 159 correct answers, 102 did not point at the evidence, the exact gap NExT-GQA was built to expose. Its spans are about twice as long as the real evidence; a short fine-tune on the evidence labels fixed most of that, raising overlap from 0.32 to 0.39 on new questions. Temporal questions are harder for every method.
 
 **7.** So: feedback helps when the right moment was already found. CLIP frame features showed no measurable evidence signal, and a model that sees time did much better. Inside the search loop, on 70 videos the old model never trained on, it found 50 of 140 intended moments against 35. Thank you.
