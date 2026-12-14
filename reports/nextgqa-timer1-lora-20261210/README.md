@@ -1,6 +1,6 @@
 # Fine-tuning Time-R1 on NExT-GQA grounding labels
 
-Protocol: [docs/nextgqa-timer1-lora-20261210.md](../../docs/nextgqa-timer1-lora-20261210.md), written before training. LoRA (rank 16) on Time-R1-7B's language model, trained for one pass over 3,033 questions from 519 NExT-GQA validation videos, then tested once on a fourth test cohort of 200 questions from videos in none of the earlier cohorts, the training set or development.
+I used the [protocol fixed before training](../../docs/nextgqa-timer1-lora-20261210.md) to fine-tune Time-R1-7B’s language model with rank-16 LoRA. I trained for one pass over 3,033 questions from 519 NExT-GQA validation videos. I then tested both models once on a fourth cohort of 200 questions. None of those videos appeared in the training set, development data or earlier test cohorts.
 
 | | Base Time-R1 | Fine-tuned |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ Protocol: [docs/nextgqa-timer1-lora-20261210.md](../../docs/nextgqa-timer1-lora-
 | Median predicted span (labels 4.35 s) | 7.1 s | 4.6 s |
 | Missing replies | 0 | 0 |
 
-Primary: fine-tuned minus base mean IoU +0.069 (95% CI +0.033 to +0.106, paired bootstrap over questions, 10,000 resamples, seed 401). The interval excludes zero, so the protocol's claim holds: on this cohort the fine-tune improved evidence localization. The other rows are descriptive.
+Fine-tuning improved mean IoU on this cohort by 0.069. The 95% confidence interval was +0.033 to +0.106, using 10,000 paired bootstrap resamples over questions with seed 401. The interval excludes zero, meeting the criterion I used for the primary comparison. The remaining measures are descriptive.
 
 Much of the gain matches a change in span length: the fine-tuned spans are close to the labels' length, where the base model's were wider. The fine-tuned model has seen NExT-GQA's annotation style, so it is no longer a result "without NExT-GQA grounding labels" and is not comparable with weakly supervised NExT-GQA results. One configuration, one seed, one pass.
 

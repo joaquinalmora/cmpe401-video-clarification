@@ -1,6 +1,6 @@
 # Video-language models localize NExT-GQA evidence: test result (November 24, 2026)
 
-Two open video-language models, used without NExT-GQA grounding labels, were scored once on 200 untouched NExT-GQA **test** questions: the first eligible question of each of the next 200 eligible test videos, disjoint from every earlier cohort. Settings were chosen on development data and [frozen](freeze.json) before the cohort was built. [Protocol](../../docs/nextgqa-vlm-20261124.md) · [Development results](README.md)
+I scored two open video-language models once on 200 untouched NExT-GQA **test** questions. I used the first eligible question from each of the next 200 eligible test videos. No video appeared in an earlier cohort. I used labeled development data to select prompts and frame rates with both models frozen, then [locked the settings](freeze.json) before building the cohort. [Protocol](../../docs/nextgqa-vlm-20261124.md) · [Development results](README.md)
 
 | Method (200 test questions) | Mean IoU | IoU ≥ 0.3 | IoU ≥ 0.5 | Mean IoP | IoP ≥ 0.5 | Answer accuracy | Grounded accuracy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,17 +17,19 @@ Chance answer accuracy is 20%. The video-language models choose their own answer
 
 ## Pre-registered comparisons
 
-| Comparison (mean IoU) | Difference | Paired bootstrap 95% CI | One-sided p | Holm |
-| --- | --- | --- | --- | --- |
-| Time-R1 minus learned full head | **+0.102** | [+0.062, +0.142] | < 0.0001 | significant |
-| Time-R1 minus fixed middle half | **+0.154** | [+0.110, +0.200] | < 0.0001 | significant |
-| Time-R1 minus text-and-time head (secondary) | +0.113 | [+0.071, +0.156] | < 0.0001 | — |
+The one-sided test uses the fraction of paired bootstrap differences at or below zero. The table reports the observed counts.
 
-Both co-primary comparisons survive Holm correction with lower bounds above zero. The study supports both claims: **Time-R1-7B localizes NExT-GQA evidence better than our best learned head, and better than a fixed guess.** As a descriptive comparison, Qwen2.5-VL-7B also exceeds the full head (+0.051, 95% CI +0.009 to +0.096). It is the non-primary arm and is not cited as a result.
+| Comparison (mean IoU) | Difference | Paired bootstrap 95% CI | Bootstrap differences ≤ 0 | Holm |
+| --- | --- | --- | --- | --- |
+| Time-R1 minus learned full head | **+0.102** | [+0.062, +0.142] | 0 / 10,000 | significant |
+| Time-R1 minus fixed middle half | **+0.154** | [+0.110, +0.200] | 0 / 10,000 | significant |
+| Time-R1 minus text-and-time head (secondary) | +0.113 | [+0.071, +0.156] | 0 / 10,000 | — |
+
+On this cohort, **Time-R1-7B localized the evidence more accurately than both my best learned head and the fixed guess**. Both primary comparisons passed Holm correction, and both confidence intervals had lower bounds above zero. Qwen2.5-VL-7B also exceeded the full head (+0.051, 95% CI +0.009 to +0.096). That secondary comparison was descriptive.
 
 ## What this means
 
-The earlier studies showed that frame-level CLIP features carry almost no grounding signal for NExT-GQA's causal and temporal questions, zero-shot or trained. A video-language model that sees frames in order with their real timestamps changes that. Time-R1 nearly doubles the fixed guess's mean IoU and triples its share of spans with IoU ≥ 0.5. It also answers twice as many questions correctly as CLIP (79.5% vs 40.0%). The grounding-trained Time-R1 beat its own base model, Qwen2.5-VL, on development and on test, consistent with its temporal-grounding fine-tuning.
+[The first cohort](../nextgqa-grounding-20261121/README.md) showed no clear gain from direct per-frame CLIP features beyond question text, the video-derived answer and timing. On the second cohort, Time-R1 nearly doubles the fixed guess's mean IoU and triples its share of spans with IoU ≥ 0.5. It also answers twice as many questions correctly as CLIP (79.5% vs 40.0%). The grounding-trained Time-R1 beat its own base model, Qwen2.5-VL, on development and on test, consistent with its temporal-grounding fine-tuning.
 
 ## Deviations, all before scoring
 

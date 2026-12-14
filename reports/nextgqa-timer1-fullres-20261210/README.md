@@ -11,6 +11,6 @@ Protocol: [docs/nextgqa-timer1-fullres-20261210.md](../../docs/nextgqa-timer1-fu
 | Median predicted span | 10.0 s | 10.0 s | 15.7 s |
 | Missing | 0 | 0 | 0 |
 
-Larger minus reduced frames: +0.033 mean IoU (95% CI −0.003 to +0.068, paired bootstrap over questions, 10,000 resamples, seed 401). The interval includes zero, so the reduction cost at most a few hundredths of mean IoU on this cohort, and the larger frames did not narrow the spans. Most videos are under 64 s (median 62 frames sampled), so the frame cap rarely bound; the change is mostly the pixel size. The GPU and library versions also differ from the November runs.
+Larger minus reduced frames: +0.033 mean IoU (95% CI −0.003 to +0.068, paired bootstrap over questions, 10,000 resamples, seed 401). The interval includes zero, leaving the size and direction of the effect uncertain. Median predicted span length stayed at 10.0 s. Most videos are under 64 s (median 62 frames sampled), so the frame cap rarely applied. Frame size, frame cap and GPU changed together. Library versions also differed from the November runs.
 
 Files: `predictions.json`, `scores.json` (scored with the reduced-frame run and the fixed guess from the replication), `receipt.json`.

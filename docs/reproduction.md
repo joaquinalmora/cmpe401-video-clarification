@@ -1,21 +1,55 @@
-# Core reproduction and historical workflows
+# Reproducing the video search experiments
 
-Start with [README setup](../README.md#setup-and-use). Use a disposable independent source copy, fresh output identities and appropriate current budgets for repeated science. These recipes describe historical experiments, not continuation of closed assessments. [Phase-two guide](phase2-reproduction.md) covers later experiments/reporting and shared dependencies.
+The [interactive demo](quickstart.md) uses a generated clip and preset predictions. The [recorded decision replay](../README.md#reproduce-the-decisions) uses only Python’s standard library. The [experiment index](submission-checklist.md) links the paper’s results to the study protocols, reports and fine-tuning instructions.
+
+## Run the pretrained localizer
+
+These commands use Python 3.12 from the project root. Replace the example path with the path to a local video.
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.lock.txt
+.venv/bin/python -m pip install --no-deps --no-build-isolation -e .
+.venv/bin/python run.py bootstrap
+.venv/bin/python run.py predict --video /absolute/path/to/clip.mp4 --query "A person picks up a bag"
+```
+
+Setup downloads pinned public sources and model assets. Prediction supports clips up to about 150 seconds at one frame every two seconds. Scores are not calibrated probabilities. Run `.venv/bin/python run.py test` after logic changes. [Fresh-environment check](../reports/fresh-main-environments-20261023/verification.json). Full retraining from a fresh install has not been verified.
+
+| Location | Contents |
+| --- | --- |
+| `src/clarify_video/`, `scripts/` | Pipeline, experiments and reporting |
+| `evidence_qa/` | Evidence player, NExT-GQA tools, grounding heads and the video-language-model kernel |
+| `workflow_compare/`, `workflow_recordings/` | Two-recording comparison |
+| `web/` | Local interface |
+| `reports/`, `provenance/` | Evidence and source locks |
+| `paper/`, `docs/` | Paper source, protocols and guides |
+| `data/`, `.cache/`, `vendor/`, `outputs/` | Ignored local videos, weights, upstream code and generated files |
+
+The search studies used simulated replies. Effects on real users remain unmeasured. Attribution and licenses are in [THIRD_PARTY.md](../THIRD_PARTY.md). Large assets and raw human responses stay outside Git.
+
+## Historical workflows
+
+For an independent rerun, use a separate project copy, new output paths and a new compute budget. The original evaluations are complete. The October instructions in `docs/phase2-reproduction.md` cover historical experiments, reporting and shared dependencies.
 
 ## Original localizer pilot
 
-After bootstrap, the original workflow is `run.py prepare --count 30 --seed 401`, `run.py fetch-videos`, then `run.py baseline`. **The baseline command overwrites `outputs/baseline.json` and tracked `reports/baseline_validation.json`; it has no output-directory option. Do not run it in the evidence checkout.** The sample is official validation and the released checkpoint was validation-selected; no independent test claim follows. Downloads retain failures without replacement, cap selected media at 750 MB and each clip at 45 MB; CLIP is a separate roughly 338 MB asset.
+After bootstrap, the original sequence was `run.py prepare --count 30 --seed 401`, `run.py fetch-videos` and `run.py baseline`. **Run this only in a disposable copy.** The baseline command overwrites `outputs/baseline.json` and the tracked `reports/baseline_validation.json`. It has no output-directory option.
+
+I sampled the official validation split. The released [Moment-DETR training code](https://github.com/jayleicn/moment_detr/blob/main/moment_detr/train.py) uses validation performance to select checkpoints, so I treated this as an exploratory check. Failed downloads stay in the sample without replacement. The limits were 750 MB for all selected media and 45 MB per clip, plus about 338 MB for CLIP.
 
 ## Small adaptation
 
-Historical commands, in a fresh copy/name:
+These were the pilot commands. Each run needs a new name and a fresh project copy.
 
 ```sh
 .venv/bin/python run.py analyze
 .venv/bin/python run.py train-pilot --name cpu-adaptation-NEW
 ```
 
-Defaults: 16 training/8 development sources, seed 401, five epochs, batch one, AdamW 1e-5, CPU four threads. These historical defaults are not current unattended resource authorization. Frozen encoder; upstream matching/localization/classification/saliency/auxiliary losses; demo text length up to 77 tokens. Development selects the checkpoint and may choose epoch zero. Both partitions originate in upstream TRAIN, so this is not unseen-pretraining evaluation. Original baseline predictions stay unchanged. [Pilot evidence](../reports/pilot-summary-2026-09-21.md).
+I trained on 16 source videos and used 8 more for development. I ran five epochs with seed 401, a batch size of one, AdamW at 1e-5 and four CPU threads. I kept the encoder frozen and used the original matching, localization, classification, saliency and auxiliary losses. The demo accepts up to 77 text tokens.
+
+I used the development scores to choose a checkpoint, including the original model at epoch zero as an option. Both splits came from the upstream training set, so the released model may already have seen those videos. I kept the original baseline predictions unchanged. [Pilot results](../reports/pilot-summary-2026-09-21.md)
 
 Use retained adapted weights only when present:
 
@@ -31,6 +65,6 @@ Use retained adapted weights only when present:
 .venv/bin/python scripts/run_followup.py reproduce
 ```
 
-The first command reconstructs the original never-ask model from retained candidate data and verifies its hash/probabilities. It does not improve that policy. The second restores the exact later freeze from the weight-free `reports/policy-followup-v2/freeze-record.json`. The final cached integrity check also needs retained videos. Missing assets are a reproduction limitation, not permission to recollect or rerun evaluation. [Follow-up results](../reports/policy-followup-v2/summary.md) and [implementation/recovery limits](../reports/policy-followup-v2/implementation-review.md) remain authoritative for that completed study.
+The first command reconstructs the original model that never asked a question and verifies its hash and probabilities. The second restores the later frozen policy from `reports/policy-followup-v2/freeze-record.json` without saved weights. The last check requires the original videos. If they are missing, the saved [follow-up results](../reports/policy-followup-v2/summary.md) and [recovery notes](../reports/policy-followup-v2/implementation-review.md) document what was verified. None of these steps retunes the policy.
 
-The original prepare/dev/freeze/evaluation sequence is documented in [the frozen protocol](followup-evaluation-plan.md); do not replay it against closed evidence. New independent reproduction needs separate artifacts and protocol controls. No actual participant study is part of setup; use [human-study guidance](human-review-guide.md) only for an explicitly requested task.
+The [study protocol](followup-evaluation-plan.md) documents preparation, development, model selection and evaluation. A new study needs separate controls and output files. The completed evaluation stays closed. Setup requires no participant study.

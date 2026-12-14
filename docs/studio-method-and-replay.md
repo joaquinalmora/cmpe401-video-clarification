@@ -1,6 +1,6 @@
 # How the video studio makes and records a decision
 
-The owned mechanism separates **asking**, **selecting from existing proposals**, and **searching again**. A released Moment-DETR/CLIP model supplies intervals and scores. The project implements the decision transitions, bounded model adapter, local service/workbench, process ownership and replay. The fixed-candidate question-value analysis is a separate research diagnostic; it cannot tell whether another retrieval pass will discover a missing moment.
+I built the player around three decisions. When should it ask a question, when can it select another clip from the original results, and when should it search again? The released Moment-DETR and CLIP models supply the intervals and scores. I implemented the decision rules, the model adapter with a fixed search budget, the local service and interface, the process controls and the replay system. The separate question-value analysis uses a fixed list of candidates, so it cannot tell whether another search would find a missing moment.
 
 ```mermaid
 flowchart TD
@@ -23,7 +23,7 @@ flowchart TD
     L --> M[Hash-bound trace; pure replay without a model]
 ```
 
-## The method sees predictions, not annotations
+## How the player uses a reply
 
 The engine's input is exactly query, duration, video/checkpoint SHA, backend, region and up to ten ranked interval/score objects. Initial support covers the configured clip; recovery support must equal the already recorded request. Extra fields, foreign provenance and edited stored state are refused. No target interval or future reply is accepted. The reply becomes available only after the initial result.
 
@@ -45,6 +45,6 @@ Replay verifies the event chain, exact target-free fields, provenance, legal tra
 
 Closed-run verification uses the exact archived engine and source hashes. It checks seals, cache bytes, ledger and process closure and reports any subsequent working-tree changes. It never updates an old manifest or weakens the active runtime's source check. Integrity can pass for a failed operational run; operational completion itself says nothing about accuracy.
 
-## Evidence to explain in an interview
+## Why search again?
 
-The strongest evidence is the combination of a runnable interaction, explicit control strategies, measurable resource/failure behavior and a trace that another person can replay without loading a model. The research studies explain why the system distinguishes reranking from recovering candidate support: simple controls beat several learned recipes, and candidate coverage limits what a reranker can solve. Those negative results remain in the [research findings](../README.md#findings). No SOTA, optimal routing or actual human-benefit result follows from this implementation.
+A ranking rule can only pick from the clips the model found. If none of them contains the right moment, changing their order won’t help. In [earlier experiments](related-experiments.md#earlier-studies), simple rules beat several learned alternatives. The [routing comparison](../reports/studio-routing-20261027/summary.md) records which searches helped, which failed and what each cost. The decisions can be replayed without a model. The results do not establish an optimal strategy, a lead over the best published systems or a benefit for real users.

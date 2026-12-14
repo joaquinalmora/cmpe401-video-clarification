@@ -1,6 +1,6 @@
-# Fixed studio routing comparison completed
+# Four ways to handle a search result
 
-The system completed the prospectively fixed 70-source/140-intent comparison with no failed stages, redraw or tuning. Filtering and conditional recovery each matched 83/140 annotation targets. Always-search matched 79, rescuing five filtering failures while harming nine correct filtering results. The conditional trigger searched once and gained no hit. This is a completed reused-TRAIN engineering comparison with perfect simulated categorical replies, without a positive accuracy result for the new router.
+I compared four rules on 140 intended moments from 70 reused training videos. The comparison was fixed before the run. The run finished without failed stages, resampling or tuning. The simulator always returned the correct label for each prediction (earlier, later or overlap). Filtering and conditional search both found 83 of 140 moments. The conditional rule searched again only once and gained no additional hit. Always searching found 79 moments. It corrected five mistakes that filtering made but lost nine hits.
 
 | Policy | Hits /140 | Mean IoU | Both-intent pairs /70 | Harms / rescues vs filter | Logical retrievals |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -21,7 +21,7 @@ Filtering left 56 wrong selections despite nonempty compatible support, plus one
 
 Always-search selected a crop candidate in all nine harms. Additional proposals can displace useful originals under raw scores that are uncalibrated across retrieval contexts. Its five rescues and nine harms establish the observed paired tradeoff on this cohort; they do not show that calibration alone would fix the errors. Eight source pairs lost total hits, four gained, and the complete-pair count fell from 22 to 21.
 
-## Execution and immutable accounting
+## Runtime and resource use
 
 | Scope | Observed result |
 | --- | ---: |
@@ -39,7 +39,9 @@ Always-search selected a crop candidate in all nine harms. Additional proposals 
 
 The 140 logical recovery requests shared three identical source/query/media/checkpoint/ROI requests across intent pairs, leaving 137 distinct crops. Logical per-policy requests do not sum to actual shared work and do not measure independently observed policy latency. Encoding-request counts are not a count of every internal encoder forward. Numerical threads were two, sampled tree RSS was capped at 3 GB, and physical crop encoding used one ffmpeg thread. No new fitting occurred.
 
-All 70 current initial predictions locked before a separate worker opened the exact 140 fitting annotations and simulated 42 earlier, 35 later and 63 overlap replies. Both intents remained even when replies coincided. Replies and crop plans then locked before recovery; all required crop predictions locked before scoring. The ledger is idle, activation consumed and all model/controller processes ended. Both associated sleep-prevention helpers also ended. The user supplied a fresh three-hour window; no expired stage or consumed activation was reused.
+The system locked all 70 initial predictions before a separate process read the 140 training annotations. It simulated 42 “earlier,” 35 “later” and 63 “overlap” replies. I kept both intended moments even when they produced the same reply. It locked the replies and crop plans before searching again, then locked all crop predictions before scoring.
+
+The run had a fresh three-hour window. No expired stage or previous run allocation was reused. The run log closed with no active tasks. The model and controller processes and both sleep-prevention helpers exited.
 
 The separate [media family](../studio-media-20261027/summary.md) retained 29 originals and made 41 disclosed whole-clip CFR30 trim/pad derivatives, closing at 1,281.592/1,800 charged seconds. All originals, source/query choices, targets and the historical 400-source screening/failure accounting remain preserved. No target interval intersects the three locked synthetic tails; one always-search selection does. No episode was excluded. These counts do not establish that re-encoding or padding is neutral.
 
@@ -55,4 +57,4 @@ python -I -B replay.py --output fresh-receipt.json
 
 It checks recorded decisions and identity/provenance joins without models, media, targets or quality metrics. It does not reproduce encoder tensors, authenticate authorship or establish accuracy. [Preparation/reporting instructions](../../docs/studio-routing-reproduction.md) describe local asset and current-source/path requirements for full verification.
 
-Astra recommends closing this fixed benchmark and finishing the reproducible walkthrough and systems/ML explanation. There is no automatic further compute, fit, threshold selection, pool enlargement or closed-set reuse. The failed learned family, exposed internal assessment, development and reserved confirmation remain closed. No participant/browser storage was accessed. Human benefit, held-out generalization, optimal routing and SOTA remain unestablished. All work remains local, uncommitted and unpublished.
+I kept this comparison separate from the earlier learned models, the internal assessment, development and the reserved confirmation data. The run ended without further fitting, threshold selection, additional sampling or reuse of closed datasets. It accessed no participant data or browser storage. The results cannot establish how well the rules generalize to unseen videos, whether real users benefit, or whether the routing strategy is optimal or outperforms the best published systems.

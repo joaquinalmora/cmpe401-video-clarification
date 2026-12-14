@@ -1,27 +1,29 @@
-# Video project: deliverable checklist
+# Finding the Moment
 
-Self-defined project, 40% of the course grade, due December 13, 2026. Solo, with the scope and trained component approved by the professor. The rubric gives the report 20 points, the video 15 and the repository 5 ([report plan](report-plan.md)). Open actions, owners and deadlines are in the course handoff.
+CMPE 401 self-defined project, December 2026 · Joaquin Almora
 
-| Deliverable | Current version | Remaining |
-| --- | --- | --- |
-| Report (4–6 pages, double column) | [Overleaf project](https://www.overleaf.com/project/6b06003134d533e229601a6f), source in [`paper/main.tex`](../paper/main.tex): *Finding the Moment*, 4 pages, all required sections | Owner review of claims, voice and the two newest references |
-| Three-minute video | [Slides](../output/pdf/finding-the-moment-presentation-20261124.pdf) ([source](presentation/finding-the-moment-20261124.tex)) and [script](presentation-script-20261124.md), 356 words | Owner rehearsal and recording; check the file plays |
-| Repository | This repository: [README](../README.md), reports, protocols and process tests | Owner decision on grader access (currently private); tag the submitted version |
+[Five-page paper](../output/pdf/finding-the-moment.pdf) · [Paper source](../paper/main.tex) · [Reproduction guide](reproduction.md) · [Setup and results](../README.md)
 
-## Evidence behind the report
+## Interactive search
 
-| Result | Report |
+I used a [generated example](quickstart.md) to show how a reply changes which clip plays. The [decision engine](studio-method-and-replay.md) can replay those choices without loading the model weights.
+
+| Comparison | Results and limits |
 | --- | --- |
-| Interactive system with model-free replay | [Method and replay guarantees](studio-method-and-replay.md) |
-| Routing comparison: 43 / 83 / 83 / 79 of 140 | [Routing result](../reports/studio-routing-20261027/summary.md) |
-| CLIP grounding heads, first test cohort: frames add +0.008 (CI crosses zero) | [Grounding study](../reports/nextgqa-grounding-20261121/README.md) |
-| Video-language models, second test cohort: Time-R1 0.320 mean IoU | [Test result](../reports/nextgqa-vlm-20261124/test-result.md) and [development](../reports/nextgqa-vlm-20261124/README.md) |
-| Earlier learned-feedback studies (negative, closed) | [Working report](academic-report.md) |
+| [Four rules for handling replies](../reports/studio-routing-20261027/summary.md) | I simulated replies for 140 search intents from 70 training videos [selected for distinct replies in an earlier experiment](../reports/intent-audit-20261023/summary.md). The original ranking found 43 moments, filtering and conditional search each found 83, and always searching found 79. The [candidate counts](../reports/studio-routing-20261027/summary.json) distinguish 14 ranking errors from 43 targets with no compatible hit. |
+| [Time-R1 on the same videos](../reports/timer1-loop-20261210/result.json) | Time-R1 went from 28 to 36 hits after a direction. Moment-DETR had trained on the videos. |
+| [Two systems on validation videos](../reports/qvh-val-loop-20261210/README.md) | Base Time-R1 went from 37 to 50 hits. Moment-DETR went from 24 to 35. Simulated replies depended on each system's first result. |
 
-## Preserved earlier versions
+## Evidence grounding
 
-The October 27 paper ([PDF](../output/pdf/bounded-feedback-recovery-20261027.pdf), [source](paper/bounded-feedback-recovery-20261027.tex)), slides ([PDF](../output/pdf/studio-routing-presentation-20261027.pdf)) and [script](studio-presentation-script-20261027.md) stay in the repository as earlier candidates.
+- I tested whether [adding per-frame features](../reports/nextgqa-grounding-20261121/README.md) helped locate the evidence. The [full and text-and-time heads](../reports/nextgqa-grounding-20261121/freeze.json) already used the question, timing and a video-based answer from CLIP.
+- I chose the model after [correcting a timing error on the development data](../reports/nextgqa-vlm-20261124/README.md). The [second cohort](../reports/nextgqa-vlm-20261124/test-result.md) shows the paired comparisons and [failure analysis](../reports/nextgqa-vlm-20261124/failure-analysis.json).
+- I [repeated the comparison with a fixed guess](../reports/nextgqa-timer1-replication-20261210/README.md) on a third cohort. I reused that cohort for the [comparison with the learned heads](../reports/nextgqa-timer1-replication-20261210/scores-with-heads.json) and the [larger-frame experiment](../reports/nextgqa-timer1-fullres-20261210/README.md). Time-R1 exceeded the full head by 0.083 mean IoU (95% CI 0.043 to 0.122).
+- I [compared base and fine-tuned Time-R1](../reports/nextgqa-timer1-lora-20261210/README.md) on a fourth cohort. The [training protocol](nextgqa-timer1-lora-20261210.md) specifies an 80 GB A100 in its amendment. The [training record](../reports/nextgqa-timer1-lora-20261210/train-receipt.json) shows a 40 GB A100. The [paired results](../reports/nextgqa-timer1-lora-20261210/scores.json) show a gain of 0.069 mean IoU using unrounded scores. The adapter was deleted with the rented machine. Retraining requires a separate GPU environment. The [GPU job script](../evidence_qa/vlm/pod_jobs.sh) assumes a disposable Linux workspace and replaces existing training directories.
 
-## Not required
+<details>
+<summary>October versions</summary>
 
-Actual human benefit is not measured; the [optional human-study checkpoint](checkpoint-human-review.md) is not a blocker for model and simulator claims. Every closed cohort, consumed activation and stopped study family stays closed.
+[Earlier paper](../output/pdf/bounded-feedback-recovery-20261027.pdf) · [Earlier slides](../output/pdf/studio-routing-presentation-20261027.pdf)
+
+</details>

@@ -1,6 +1,6 @@
 # Run the fixture studio from a source copy
 
-This path uses generated video and fixture predictions. It demonstrates interaction, playback and replay; it does not run or evaluate a pretrained model. No account, model weights or scientific Python environment is needed.
+I used a generated video and preset predictions to demonstrate how the player responds to a correction. The demo runs without a pretrained model, an account or a scientific Python environment. It shows playback and replay without measuring model accuracy.
 
 ## Setup
 
@@ -14,13 +14,13 @@ outputs/studio-controller/.venv/bin/python -m pip install -r requirements-studio
 PYTHONDONTWRITEBYTECODE=1 outputs/studio-controller/.venv/bin/python -B scripts/video_studio.py demo --output outputs/studio-demo-NEW --port 4018
 ```
 
-Use a fresh output name for each invocation. Open the printed `http://127.0.0.1:4018` address. Search, play the shown moment, choose “Later,” play the revised moment, then download the replay trace. The fixture shows a first interval at 4–6 seconds and a revised interval at 8–10 seconds. Stop with Ctrl-C to close the service and owned work. At least 5 GB of free space is required by the existing runtime reserve.
+Use a fresh output name each time and leave at least 5 GB of disk space free. Open the printed `http://127.0.0.1:4018` address and search for “Find the second flash.” Play the first clip (4–6 seconds), choose “Later,” then play the revised clip (8–10 seconds). Download the replay trace before pressing Ctrl-C to stop the service and its workers.
 
-The six pinned packages form the complete lightweight controller. Synthetic workers now use that same interpreter; they do not need the project model `.venv`. Real processing remains a different setup and requires its own source/input freeze, current activation and model assets. See the [full studio guide](video-studio.md).
+The controller and the demo workers use the same six pinned packages. Running the actual model requires a separate environment, model files, a fixed record of the code and inputs, and an active run configuration. See the [full studio guide](video-studio.md).
 
 ## Replay a saved trace
 
-Keep the downloaded file under a fresh directory in this project's `outputs/`. From the project root:
+In the project you used for the demo, save the downloaded file as `outputs/saved-trace.json`. Choose an unused filename if that one exists and update `--input` accordingly. Run this command from the project root with an unused output name.
 
 ```sh
 python3.12 -B scripts/video_studio_session.py replay --input outputs/saved-trace.json --output outputs/replay-NEW.json
@@ -36,9 +36,6 @@ After installing the controller above:
 outputs/studio-controller/.venv/bin/python -B tests/e2e_studio_first_use.py --python outputs/studio-controller/.venv/bin/python --output outputs/first-use-QA-NEW
 ```
 
-This creates a fresh copy of the required source directories without a model `.venv`, verifies all six package pins and absent NumPy/SciPy/Torch/TensorFlow, and exercises the actual HTTP handler over its standard-I/O transport. The artifact contains the downloaded trace, replay, worker closure and source hashes. This is not TCP/browser playback evidence.
+This check copies the required source folders without the model environment. It verifies all six package versions and confirms that NumPy, SciPy, Torch and TensorFlow are absent. It exercises the HTTP handler through standard input and output and records the downloaded trace, replay, worker shutdown and source hashes. It does not test a TCP connection or browser playback.
 
-For full browser acceptance, the [existing wrapper](video-studio.md#try-the-generated-fixture) additionally needs Node, an explicitly installed Chromium browser and Puppeteer Core. It uses a new isolated profile and never reads existing browser or participant storage. The current agent sandbox refuses localhost binding, so its first-use API proof does not substitute for that separate check. [First-use evidence and retained failure](../reports/studio-first-use-20261027/summary.md).
-
-
-The later [combined normal-Terminal acceptance](../reports/portfolio-browser-20261027/summary.md) now passes the actual TCP/browser fixture flow and recorded long-video viewer:14checks, seven inspected desktop/phone screenshots, byte-exact trace downloads/replays, clean unforced closure and0newmodelcalls. It used the current workspace; the fresh-copy install/API proof above is separate. Earlier sandbox failures remain preserved and no repeat Terminal action is pending.
+The separate [browser check](video-studio.md#try-the-generated-fixture) uses Chromium, Puppeteer Core and Node with a fresh profile. The [initial installation check](../reports/studio-first-use-20261027/receipt.json) tested the API without a network connection. A [later browser run](../reports/portfolio-browser-20261027/verification.json) verified the generated example and long-video viewer in the existing workspace. Its 14 checks included desktop and phone layouts, trace downloads, replay and clean shutdown. No model ran during these checks.

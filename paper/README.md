@@ -1,11 +1,14 @@
-# Course paper
+# Finding the Moment
 
-`main.tex` is the working copy of the course paper. It builds locally with `pdflatex main.tex` and is mirrored to the Overleaf project [CMPE 401 - Video Project Paper](https://www.overleaf.com/project/6b06003134d533e229601a6f).
+[Read the December paper](../output/pdf/finding-the-moment.pdf) · [LaTeX source](main.tex) · [Experiment reports](../docs/submission-checklist.md)
 
-Push local changes with:
+Build from this directory with a TeX installation that includes TikZ, titlesec, booktabs, microtype, fancyhdr and the Times fonts. The two passes resolve figure, table and bibliography references.
 
 ```sh
-olcli push . --project 6b06003134d533e229601a6f
+pdflatex -halt-on-error main.tex
+pdflatex -halt-on-error main.tex
 ```
 
-Pull edits made on Overleaf with `olcli pull 6b06003134d533e229601a6f .` before editing locally. Dated snapshots of earlier versions are in `docs/paper/`.
+The build produces `main.pdf` in this directory. The [submission copy](../output/pdf/finding-the-moment.pdf) is named `finding-the-moment.pdf`.
+
+The [slide source](../docs/presentation/finding-the-moment-20261124.tex) builds with pdfLaTeX. Earlier paper sources in `docs/paper/` predate the December experiments.
