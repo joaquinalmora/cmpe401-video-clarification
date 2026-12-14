@@ -1,29 +1,37 @@
-# Three-minute talk script
+# Finding the moment
 
-Slides: [Finding the moment](../output/pdf/finding-the-moment-presentation-20261124.pdf) ([source](presentation/finding-the-moment-20261124.tex)). Paper: [Overleaf project](https://www.overleaf.com/project/6b06003134d533e229601a6f). The October talk and its script are kept in [`studio-presentation-script-20261027.md`](studio-presentation-script-20261027.md).
+[Slides](../output/pdf/finding-the-moment-presentation-20261124.pdf) · [Slide source](presentation/finding-the-moment-20261124.tex) · [Paper](../output/pdf/finding-the-moment.pdf)
 
-| Slide | Time | Topic |
-| --- | --- | --- |
-| 1 | 0:00–0:10 | Title |
-| 2 | 0:10–0:25 | Search, play, correct |
-| 3 | 0:25–0:50 | Choose again or search again |
-| 4 | 0:50–1:25 | Can CLIP find the evidence? |
-| 5 | 1:25–2:00 | A video-language model does better |
-| 6 | 2:00–2:30 | Where it still fails |
-| 7 | 2:30–2:55 | Takeaways |
+## Narration
 
-## Narration (382 words, about 2:45 at a normal pace)
+### 1. Finding the moment · 0:00–0:15
 
-**1.** Finding a video is easy. Finding the moment inside it is harder, and that is what my project is about.
+A model answered 159 video questions correctly. Only 57 of those answers pointed to enough evidence. I wanted to know if the model could also show where the answer came from.
 
-**2.** I built a local video-search tool. You describe a moment, watch what it found, and reply earlier, later, overlaps or unsure. Every decision is recorded and replays without loading a model.
+### 2. Find the second flash · 0:15–0:40
 
-**3.** A reply raises a question: should the system choose again from what it already found, or search again? On a fixed set of 140 search intents, one reply nearly doubled correct results, from 43 to 83. Searching again only when nothing fit tied that. Always searching was worse: it rescued five results but broke nine.
+I built a search tool that accepts one correction. This demo uses a generated clip and preset predictions. I want the second flash. The player takes me to the first one. I click Later. None of the original results fit, so the tool searches the last six seconds and finds the second flash.
 
-**4.** That made me ask about the search model itself. It uses CLIP, which looks at one frame at a time. NExT-GQA asks questions like "why did the boy fall", and labels where the evidence is. I trained small heads on CLIP features and tested them once on 200 held-out questions. Adding the frames gave essentially nothing: plus 0.008 in overlap, with a confidence interval that crosses zero. The heads had learned when evidence usually happens, not what it looks like.
+### 3. When does a second search help? · 0:40–1:05
 
-**5.** So I tested modern video-language models that see frames in order with their timestamps. I chose settings on validation data, froze them, and scored once on 200 new test questions. Time-R1 reached 0.32 mean overlap and answered 79.5 percent correctly, but only 28.5 percent were both right and grounded. That beats my best CLIP head by 0.10 and a fixed guess by 0.15, and both comparisons were fixed before testing and hold up statistically. On 200 more test questions, it held.
+When does it help to search again? I tested this on 70 training videos with two intended moments each. I simulated replies from the labels. Filtering the original list raised correct results from 43 to 83. Searching again every time fixed five mistakes but turned nine correct results into misses. Sometimes a new prediction outranks a good one.
 
-**6.** It still fails in clear ways. Of its 159 correct answers, 102 did not point at the evidence, the exact gap NExT-GQA was built to expose. Its spans are about twice as long as the real evidence; a short fine-tune on the evidence labels fixed most of that, and overlap rose from 0.32 to 0.39 on new questions. Temporal questions are harder for every method.
+### 4. What do frames add? · 1:05–1:36
 
-**7.** So: feedback helps when the right moment was already found. CLIP frame features showed no measurable evidence signal, and a model that sees time did much better. Inside the search loop, on 70 videos the old model never trained on, it found 50 of 140 intended moments against 35. Thank you.
+Next I asked whether the model could find the evidence for an answer. I trained two small networks. Both saw the question, timing and an answer CLIP picked using the video. One also got individual frame features. I measured how much the predicted and labeled intervals overlapped, divided by the total time covered by either one. Adding the frame features gave no clear improvement.
+
+### 5. Answering and grounding · 1:36–2:04
+
+On 200 new questions, the video-language model Time-R1 beat both the best CLIP network and a fixed guess on average overlap. It answered nearly 80 percent correctly. To count as grounded, at least half the predicted interval also had to fall inside a labeled interval. Only 28 and a half percent passed both checks.
+
+### 6. Fine-tuning · 2:04–2:31
+
+Time-R1 often picked too long a clip. I fine-tuned it on labeled examples and compared both versions on another 200 questions. The median prediction shrank from seven seconds to under five, close to the labels. Grounded accuracy rose from 27 to 44 and a half percent.
+
+### 7. Back to search · 2:31–2:55
+
+Back in the search tool, the base Time-R1 system found 50 moments on validation videos, compared with 35 for Moment-DETR. Most of that lead was there before the simulated reply. That makes the first result worth improving. How well could real users correct it?
+
+---
+
+I used OpenAI ChatGPT and Codex, Anthropic Claude and Grammarly to review and edit my writing. Codex also checked the reported results and helped prepare the slides and narration. The [project guide](../README.md) links the experiments and the generated demo.

@@ -1,10 +1,10 @@
 # Fixed studio routing: preparation and reproduction
 
-This guide describes the new 70-source/140-intent engineering comparison. It does not authorize a fresh execution or reopen any closed evaluation. The [handoff](../../HANDOFF.md) records the current state. Keep the [routing design](studio-routing-benchmark-design-20261026.md) and [media protocol](studio-media-canonicalization-20261026.md) unchanged as prospective evidence.
+This guide describes the new 70-source/140-intent engineering comparison. It does not authorize a fresh execution or reopen any closed evaluation. The handoff (outside this repository, `../../HANDOFF.md`) records the current state. Keep the [routing design](studio-routing-benchmark-design-20261026.md) and [media protocol](studio-media-canonicalization-20261026.md) unchanged as prospective evidence.
 
 ## Dependencies and layout
 
-Keep all three projects as siblings with their shared parent files, following [shared reproduction](../../SHARED-REPRODUCTION.md). The controller needs the documented studio control environment, including psutil. The model worker needs the video main lock, the separate `requirements-studio-batch.lock.txt` supplement and pinned Moment-DETR/CLIP assets. Media preparation also needs ffmpeg/ffprobe with libx264; preparation records each executable's hash and version. These tools and model assets are not supplied by the source ZIP.
+Keep all three projects as siblings with their shared parent files, following shared reproduction (outside this repository, `../../SHARED-REPRODUCTION.md`). The controller needs the documented studio control environment, including psutil. The model worker needs the video main lock, the separate `requirements-studio-batch.lock.txt` supplement and pinned Moment-DETR/CLIP assets. Media preparation also needs ffmpeg/ffprobe with libx264; preparation records each executable's hash and version. These tools and model assets are not supplied by the source ZIP.
 
 The production cohort is the existing, hash-bound fitting population. Its original-media normalization is `outputs/studio-fit-media-main-20261026/manifest.json`. It binds historical metadata, selected prediction files and original media. The canonicalizer accepts that exact production path. The batch additionally requires the fixed numerical parent's fitting metadata and fitting supervision. Copying source alone does not restore those ignored inputs. Do not fabricate replacements, use development/confirmation data or reset old activations to reproduce a historical run.
 
@@ -58,7 +58,7 @@ Padding diagnostics use the prelocked original video extent to describe positive
 The new canonical/batch verifiers require their exact current source and local paths. They are not portable historical-archive verifiers. The separate [studio archive verifier](studio-method-and-replay.md) supports its documented closed-session archives; prediction-only [natural traces](../reports/video-studio-natural-20261026/traces/README.md) support standard-library replay without media or models. Neither reproduces model tensors, authenticates a person or establishes held-out/human benefit.
 
 
-## Current completed evidence and paper build
+## October results and paper build
 
 The [completed comparison](../reports/studio-routing-20261027/summary.md) closes both real stages and preserves all 140 intents. Its self-contained `reports/studio-routing-20261027/replay/` directory includes all nine required files in the source candidate, including plain `records.json`; ZIP compression is optional for transport. From the project root, with Python3.12:
 
@@ -69,7 +69,7 @@ python3.12 -I -B reports/studio-routing-20261027/replay/replay.py --output outpu
 
 This needs no installed packages, media, model weights or labels. The [actual empty-environment receipt](../reports/studio-routing-20261027/portable-replay.json) records all 560 replays and absent numerical packages. The older four-trace natural illustration remains a separate preserved example.
 
-The current paper uses TeX Live with `flushend` from the 2025-or-later distribution; the verified host uses TeX Live2026. The slides use the existing Beamer/lmodern style and the included generated-fixture screenshot. From this directory, use fresh build directories:
+The October paper uses TeX Live with `flushend` from the 2025-or-later distribution; the verified host uses TeX Live2026. The slides use the existing Beamer/lmodern style and the included generated-fixture screenshot. From this directory, use fresh build directories:
 
 ```sh
 mkdir outputs/paper-rebuild-NEW
@@ -80,4 +80,4 @@ pdflatex -interaction=nonstopmode -halt-on-error -output-directory outputs/slide
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory outputs/slides-rebuild-NEW docs/presentation/studio-routing-20261027.tex
 ```
 
-The [paper receipt](../reports/paper-review-studio-20261027.json) and [slide receipt](../reports/presentation-review-studio-20261027.json) record six pages each, resolved references, no box warnings and every rendered page inspected. [Narration](studio-presentation-script-20261027.md) contains 370 words; only a timed spoken rehearsal can establish delivery duration. These are local review candidates, with authorship review and recording unfinished.
+The [paper receipt](../reports/paper-review-studio-20261027.json) and [slide receipt](../reports/presentation-review-studio-20261027.json) record six pages each, resolved references, no box warnings and every rendered page inspected. The October narration (`docs/studio-presentation-script-20261027.md`) has 370 words. Its delivery time was unverified, and the recording and authorship review were still pending at that stage.

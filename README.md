@@ -35,4 +35,4 @@ python3.12 -I -B reports/studio-routing-20261027/replay/replay.py --output outpu
 
 ## AI assistance
 
-I used [ChatGPT and Codex](https://openai.com/), [Claude](https://claude.ai/) and [Grammarly](https://www.grammarly.com/) to review and edit my writing. Astra, an AI assistant, selected the two-target study design and reviewed protocols. I also used AI tools to write and debug code, run experiments and interpret results. Codex checked numerical claims against saved results, drafted revisions to the paper, helped revise the slides and narration, and drew the example timeline from the demo code.
+I used AI assistance throughout this project, including [ChatGPT and Codex](https://openai.com/), [Claude](https://claude.ai/) and [Grammarly](https://www.grammarly.com/), to help write and debug code, run experiments, and review and edit the paper, the slides and the narration.

@@ -1,6 +1,6 @@
 # Explaining the project in an interview
 
-Use this as an authorship review aid, then explain the implementation in your own words. The [résumé draft](portfolio-description.md), [method](studio-method-and-replay.md), [verified comparison](../reports/studio-routing-20261027/summary.md) and [reproduction guide](studio-routing-reproduction.md) contain the supporting evidence.
+Use this as an authorship review aid, then explain the implementation in your own words. The [résumé draft](portfolio-description.md), [method](../docs/studio-method-and-replay.md), [verified comparison](../reports/studio-routing-20261027/summary.md) and [reproduction guide](../docs/studio-routing-reproduction.md) contain the supporting evidence.
 
 ## What did you build?
 

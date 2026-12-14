@@ -1,6 +1,6 @@
-# Video project — next work
+# October research roadmap
 
-For the December hand-in, use the [submission to-do](../../HANDOFF.md#submission-to-do). This roadmap tracks research extensions. Operational rules and cross-project status are in [the course handoff](../../HANDOFF.md). Milestones, gates and dates are in the [portfolio timeline](portfolio-timeline-20261027.md). Results are in the [README findings](../README.md#findings) and `reports/`. Earlier versions of this file, with dated narratives of closed studies, are in git history.
+This October 27 snapshot predates the December grounding studies. The [December paper, presentation and results](submission-checklist.md) supersede its submission plan. The remaining research proposals below describe the original plan.
 
 ## Where the project stands (October 27)
 
@@ -11,7 +11,7 @@ For the December hand-in, use the [submission to-do](../../HANDOFF.md#submission
 | M2 and M3 long-video path, generated real-model run | Done | [operational run](../reports/long-video-operational-20261027/summary.md) |
 | M4 natural-video study (Ego4D NLQ) | **Prepared; waiting on access** | [proposal](long-video-natural-study-proposal-20261027.md), [study path](nlq-study-path.md), [harness design](nlq-execution-harness-design-20261027.md), [harness](../reports/nlq-harness-20261027/summary.md), [real-model smoke runs](../reports/nlq-harness-smoke-20261027/summary.md) |
 | M5 replay and comparison views | Done for available evidence | [replay](long-video-replay.md), [policy comparison](../reports/policy-comparison-20261027/summary.md) |
-| M6 paper, talk and final package | Next after M4 (or its feasibility closure) | [current paper](../output/pdf/bounded-feedback-recovery-20261027.pdf), [slides](../output/pdf/studio-routing-presentation-20261027.pdf), [narration](studio-presentation-script-20261027.md) |
+| M6 paper, talk and final package | Next after M4 (or its feasibility closure) | [October paper](../output/pdf/bounded-feedback-recovery-20261027.pdf), [slides](../output/pdf/studio-routing-presentation-20261027.pdf), [narration](studio-presentation-script-20261027.md) |
 
 ## Optional research continuation
 

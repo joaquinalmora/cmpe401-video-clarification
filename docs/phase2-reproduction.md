@@ -1,6 +1,6 @@
 # Phase2 reproduction and review
 
-The [portable weight-free recipe record](../reports/phase2-recipes-20261015.json) retains frozen model/method hashes, sampling configurations, exclusions, resource ceilings and metric scope. The [main README](../README.md) records public asset setup and local prediction; the [core reproduction guide](reproduction.md) retains adaptation/policy restoration recipes. Original sources/licenses remain in THIRD_PARTY.md and provenance.
+The [portable weight-free recipe record](../reports/phase2-recipes-20261015.json) retains frozen model/method hashes, sampling configurations, exclusions, resource ceilings and metric scope. The [localizer setup guide](reproduction.md#run-the-pretrained-localizer) records public asset setup and local prediction; the [core reproduction guide](reproduction.md) retains adaptation/policy restoration recipes. Original sources/licenses remain in THIRD_PARTY.md and provenance.
 
 ## Cached-only candidate reports
 

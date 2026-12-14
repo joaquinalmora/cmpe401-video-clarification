@@ -27,7 +27,7 @@ Verify retained local evidence with `.venv/bin/python scripts/run_followup.py re
 
 ## Next work
 
-The ordered remaining work and completion criteria are in [the roadmap](roadmap.md). Update September 26: recovery fixes and fresh-review preparation are complete in a separate implementation. See [the new checkpoint](checkpoint-human-review.md); the work below records the remaining scope at this historical checkpoint.
+The ordered remaining work and completion criteria are in [the roadmap](../docs/roadmap.md). Update September 26: recovery fixes and fresh-review preparation are complete in a separate implementation. See [the new checkpoint](../docs/checkpoint-human-review.md); the work below records the remaining scope at this historical checkpoint.
 
 1. Fix the documented collection-recovery limits before another long run; preserve this frozen implementation/evidence for reproduction.
 2. Design and prepare a fresh human review, improve preview coverage, and include the fixed-gap baseline. Keep none/uncertain options and the single-target/all-matches distinction. Do not disclose aggregate correctness before review or reuse these sources as a fresh test.

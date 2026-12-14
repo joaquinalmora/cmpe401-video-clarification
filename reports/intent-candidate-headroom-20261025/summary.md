@@ -17,7 +17,7 @@ The answer distribution is59earlier/85overlap/44later. The historical screening 
 
 ## Verification and resources
 
-[19 synthetic process checks](e2e.json) passed after a recorded missing-runner RED. The first attempted video-environment fixture exposed its missing `psutil`; the accepted [shared dependency layout](../../../SHARED-REPRODUCTION.md) supplies the time-series Python for supervision, without environment edits. Model/feature imports were actively forbidden in the process E2E. The production worker uses standard-library scoring only. The required62 project regressions passed with bytecode disabled and two numerical threads.
+[19 synthetic process checks](e2e.json) passed after a recorded missing-runner RED. The first attempted video-environment fixture exposed its missing `psutil`; the accepted shared dependency layout (outside this repository, `../../../SHARED-REPRODUCTION.md`) supplies the time-series Python for supervision, without environment edits. Model/feature imports were actively forbidden in the process E2E. The production worker uses standard-library scoring only. The required62 project regressions passed with bytecode disabled and two numerical threads.
 
 [Independent reconstruction](independent-verification.json) recomputed all752 episode-method selections, intervals, IoUs and hit flags, all aggregate/pair/answer/error counts,12source/2input/98parent bindings, the closed ledger and both ended process identities. It imports no project audit/scoring implementation. [Source](independent_reconstruction.py) requires the retained ignored local run and writes a fresh verification receipt; preserve the existing receipt before independent reproduction.
 

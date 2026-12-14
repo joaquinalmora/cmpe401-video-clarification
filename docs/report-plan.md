@@ -1,4 +1,6 @@
-# Academic report and submission plan
+# Historical report plan
+
+The [December paper, slides and supporting results](submission-checklist.md) supersede this planning document. The timeline below records the earlier requirements and drafts.
 
 ## Recorded course requirements
 

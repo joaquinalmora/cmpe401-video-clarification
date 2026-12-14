@@ -144,7 +144,7 @@ Model weights remain local and ignored. `freeze-record.json` preserves the freez
 
 Read-only implementation review found no source or target-feature leakage, but identified abrupt-interruption and terminal-budget-stop recovery limits. They did not occur in this completed run. They are documented in `implementation-review.md` and should be addressed before another long collection; verified restart support is limited to normal boundary pauses and handled download failures.
 
-Interpretation: the frozen policy has an ideal-answer gain over direct answering on new policy-evaluation sources, while the simple fixed-gap rule remains stronger on the chosen utility. These official-training sources may have been seen by the released localizer. Human benefit remains unmeasured. The next empirical step is a fresh human comparison, not an assumption that a more complex learned policy is better. See `docs/checkpoint-policy-followup.md` for restart context and remaining work.
+Interpretation: the frozen policy has an ideal-answer gain over direct answering on new policy-evaluation sources, while the simple fixed-gap rule remains stronger on the chosen utility. These official-training sources may have been seen by the released localizer. Human benefit remains unmeasured. The next empirical step is a fresh human comparison, not an assumption that a more complex learned policy is better. See `archive/checkpoint-policy-followup.md` for restart context and remaining work.
 
 
 ## September 26 — durable recovery and fresh human-review preparation

@@ -27,7 +27,7 @@ The first setup attempt extracted features but stopped when the upstream data lo
 
 ## What the results establish—and their limits
 
-The training/inference/checkpoint path is feasible at this scale. **The 8/8 result is not evidence of 100% generalization.** This development set is tiny, selects the checkpoint, and comes from data used to train the released model originally. It is separate from our adaptation updates, not from the model's complete training history. The original 30-query validation baseline also is not independent final test performance because the released checkpoint was selected using validation.
+The training/inference/checkpoint path is feasible at this scale. **The 8/8 result is not evidence of 100% generalization.** This development set is tiny, selects the checkpoint, and comes from data used to train the released model originally. I left these videos out of the adaptation updates, but the original model had already trained on them. The original 30-query validation baseline also is not independent final test performance because the released checkpoint was selected using validation.
 
 Six reference-exposed, sampled-frame assistant inspections suggest a mixture of ranking errors, boundary errors, and multi-interval effects. These inspections are not human ambiguity annotations. Some already-specific requests fail, so failure alone is not a reason to ask a question. See [the diagnostic review](diagnostic-review.md).
 

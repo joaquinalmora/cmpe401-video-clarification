@@ -17,7 +17,7 @@ Execution used CPU with four PyTorch threads on the local Apple M4, Python 3.12 
 
 Five examples have a suitable candidate in the top three even though the first result misses. These are candidates for inspecting whether a choice interaction could help. **That is an oracle candidate-coverage observation, not a measured benefit from a question or a human answer.** Eleven examples have no top-three candidate reaching the overlap threshold; merely choosing among those candidates cannot produce a threshold-level correct result.
 
-The dataset annotations can contain multiple valid moments. A hit means overlap with any reference, not necessarily the only intended target of an interactive user. We have not independently checked every reference or determined which requests are genuinely ambiguous.
+The dataset annotations can contain multiple valid moments. A hit means overlap with any reference, not necessarily the only intended target of an interactive user. I have not independently checked every reference or determined which requests are genuinely ambiguous.
 
 ## Protocol and limits
 

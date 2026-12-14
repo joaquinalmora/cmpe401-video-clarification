@@ -21,4 +21,4 @@ Worker time 24.513 seconds, peak sampled process-tree RSS 391.873 MB, CPU 2. Ful
 
 The explanatory conclusion is narrow: the adapter's response path is trainable on at least one fixed pair, but the tested schedule neither fully memorizes this tiny cohort nor establishes generalization. The prior 94 TRAIN / 38 development study remains negative (30.7% versus 63.2% filtering), and confirmation stays closed. The diagnostic stops after this report.
 
-[Verification](verification.json) · [Independent Astra reconstruction](independent-review.json) · [Prospective protocol](../../docs/intent-train-diagnostic-20261023.md) · [Original failed comparison](../intent-learning-20261023/summary.md) · [Current handoff](../../../HANDOFF.md)
+[Verification](verification.json) · [Independent Astra reconstruction](independent-review.json) · [Prospective protocol](../../docs/intent-train-diagnostic-20261023.md) · [Original failed comparison](../intent-learning-20261023/summary.md) · [Current project summary](../../docs/submission-checklist.md)

@@ -16,4 +16,4 @@ Charged family time was **1,528.120 /2,400 seconds**:600seconds conservative set
 
 This establishes support and remaining errors for the conditional simulator study. It does not establish learned benefit, human benefit, natural-query prevalence or statistical power. The cheap-only prospective20%remaining-error target is70.526% success; a stronger matched adaptation control can raise that target. The next useful step is Astra's review and a separately implemented/tested/frozen matched learned-feedback versus answer-zeroed-anchor comparison. Confirmation remains closed. Existing negative branches and historical final assessments are unchanged.
 
-[Machine-readable verification](verification.json) · [Execution amendment](../../docs/intent-audit-scoped-execution-20261023.md) · [Current handoff](../../../HANDOFF.md)
+[Machine-readable verification](verification.json) · [Execution amendment](../../docs/intent-audit-scoped-execution-20261023.md) · [Current project summary](../../docs/submission-checklist.md)

@@ -39,4 +39,4 @@ All participant cases expose alternatives after the initial judgment, including 
 - One synthetic QA record selected “None”; it is archived under ignored `outputs/fresh-retrieval-v1/` and rejected by human analysis. No fresh-pilot human answers have been entered by the assistant.
 - Prior raw exports and experiments are unchanged. No training or automatic label acceptance happened in this run.
 
-See `docs/automatic-policy-training-plan.md` for the next training stage and its gate.
+See `archive/automatic-policy-training-plan.md` for the next training stage and its gate.

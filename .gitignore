@@ -25,3 +25,6 @@ tmp/pdfs/
 reports/**/*human*
 reports/**/*participant*
 reports/**/*response*
+
+# Exclude the optional pitch card and private delivery notes.
+/docs/pitch-card-20261130/

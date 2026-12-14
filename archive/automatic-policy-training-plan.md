@@ -1,6 +1,6 @@
 # Automatic policy training — protocol and run status
 
-**Latest checkpoint — September 25:** the original coefficients now have a separately developed threshold and a completed frozen evaluation. Learned: 93/100 ideal-answer matches with 26 questions; direct: 83/100; fixed gap: 96/100 with 45 questions and higher prespecified utility. See `docs/checkpoint-policy-followup.md` and `reports/policy-followup-v2/summary.md`. The original no-rescue pilot below remains unchanged. Human benefit is still unmeasured.
+**Latest checkpoint — September 25:** the original coefficients now have a separately developed threshold and a completed frozen evaluation. Learned: 93/100 ideal-answer matches with 26 questions; direct: 83/100; fixed gap: 96/100 with 45 questions and higher prespecified utility. See `archive/checkpoint-policy-followup.md` and `reports/policy-followup-v2/summary.md`. The original no-rescue pilot below remains unchanged. Human benefit is still unmeasured.
 
 The video localizer already has an automated fine-tuning pipeline; the earlier CPU pilot completed 80 updates. The automatic ask/skip data and training commands are now implemented. The first fixed batch and policy fit are complete. The development set contained no rescue opportunities and selected never asking; the measured outcome appears at the end of this document. Saving review answers does not trigger background training.
 

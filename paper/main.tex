@@ -140,7 +140,7 @@ Prior only & 64 & 10 & $10^{-4}$ & 0.7\\
 I maximized mean out-of-fold IoU (Table~\ref{tab:settings}). I tested widths of 64 and 128, weight decay of $10^{-4}$ and $10^{-3}$, 5, 10, 20 or 40 epochs, and thresholds $\tau$ of 0.3, 0.5 and 0.7. Starting at the most likely window, I extended the prediction in each direction while the probability remained at least $\tau$ times the peak. I refit each head on all 3,033 training questions.
 
 \newpage
-\paragraph{Video-language models.} I ran Qwen2.5-VL-7B-Instruct and Time-R1-7B in float16 on two 16\,GB T4 GPUs. Each model received up to 128 frames at $224\times168$ pixels, the video duration, the question and the lettered options. I reduced the rate for longer clips. I used labeled development data to select prompts and frame rates with both models frozen.
+\paragraph{Video-language models.} I ran Qwen2.5-VL-7B-Instruct and Time-R1-7B in float16 on two 16\,GB T4 GPUs. Each model received up to 128 frames at $224\times168$ pixels, the video duration, the question and the lettered options. I reduced the rate for longer clips. I used labeled development data to select prompts and frame rates with both models frozen. Cohort four's base-versus-LoRA comparison instead ran on the rented A100 used for fine-tuning.
 
 I decoded greedily for up to 256 tokens, reading the answer letter and times from the last parseable JSON object. Invalid letters, unparseable replies and intervals empty after clipping to the video counted as missing.
 
@@ -177,12 +177,12 @@ Searching after every reply corrected five filtering errors but introduced nine,
 
 Filtering required 140 requests and always searching 280. Sharing identical requests across rules and intents left 70 initial calls and 137 distinct crop calls. Sampled peak memory was 1.58\,GB. All 560 recorded decisions replayed in standard Python without model assets.
 
-\paragraph{Changing the localizer.} On the same training videos, Time-R1 found 28 targets initially and 36 after a directional search, compared with 83 for Moment-DETR filtering (difference $-47$ hits, 95\% CI $-59$ to $-35$). Searching after every reply corrected 15 initial errors and introduced three, for 40 hits. Moment-DETR had trained on these videos, which favours it in this comparison.
+\paragraph{Changing the localizer.} On the same training videos, Time-R1 found 28 targets initially and 36 after a directional search, compared with 83 for Moment-DETR filtering (difference $-47$ hits, 95\% CI $-59$ to $-35$). Searching after every reply corrected 15 initial errors and introduced three, for 40 hits. Moment-DETR had trained on these videos, which favours it in this comparison. The directional rule's choice to keep the result after \emph{overlap} was also chosen after observing always-search's crop losses on these same videos, a second reason to treat this comparison as exploratory.
 
 \paragraph{Validation videos.} On 140 new intents, base Time-R1 led by 13 hits before feedback (37 versus 24) and 15 afterward (50 versus 35, 95\% CI for the difference $+2$ to $+28$). Feedback added 13 hits for Time-R1 and 11 for Moment-DETR. Neither lost a hit. Searching after every reply yielded 54 and 36 hits, respectively, in a secondary comparison. These counts compare complete systems because the first predictions, replies and search rules can all differ.
 
 \subsection{What do frame features add?}
-In the pilot, CLIP and a whole-video guess each had zero hits in eight trials, including one decoding failure. On 38 readable development videos, CLIP answered 20 of 38 questions correctly (53\%, chance 20\%) but scored 0.134 mIoU versus 0.205 for the middle half.
+In the pilot, CLIP and a whole-video guess each had zero hits in eight trials; one CLIP trial also failed to decode. On 38 readable development videos, CLIP answered 20 of 38 questions correctly (53\%, chance 20\%) but scored 0.134 mIoU versus 0.205 for the middle half.
 
 \begin{table}[!b]
 \centering\small
@@ -312,7 +312,7 @@ The shorter predictions approached the 4.35\,s median of the longest reference p
 
 \paragraph{Question type.} On the 108 causal and 92 temporal questions in cohort two, Time-R1 scored 0.339 and 0.298 mIoU, respectively. Qwen scored 0.300 and 0.235, and the full head scored 0.253 and 0.178. All three scored lower on temporal questions. This breakdown is descriptive.
 
-\paragraph{Span length.} On cohort two, median video duration was 34.5\,s and the median longest reference was 4.3\,s. Median predictions lasted 10.0\,s for Time-R1, 5.0\,s for Qwen and 12.0\,s for the full head. A prediction twice as long as the reference can achieve at most 0.5 IoU, even with perfect containment.
+\paragraph{Span length.} On cohort two, median video duration was 34.5\,s and the median longest reference was 4.35\,s. Median predictions lasted 10.0\,s for Time-R1, 5.0\,s for Qwen and 12.0\,s for the full head. A prediction twice as long as the reference can achieve at most 0.5 IoU, even with perfect containment.
 
 \section{Discussion and Limitations}
 \paragraph{What should trigger another search?} The conditional rule detects an empty candidate set, yet almost every miss left a plausible alternative. I would test whether calibrating full-video and crop scores on a common scale can prevent a poor crop prediction from displacing a correct original. The nine losses motivate the test, but the study cannot establish whether calibration would have prevented them.
@@ -338,7 +338,7 @@ Filtering found 83 of 140 targets on the reused videos, four more than searching
 
 Without feedback, Time-R1's advantage over a fixed interval replicated on a separate cohort. Fine-tuning improved mean IoU and grounded accuracy, yet fewer than half of the questions had both a correct answer and sufficient evidence overlap. The next question for the player is whether viewers can give a useful direction when the first clip misses the event entirely.
 
-\paragraph{AI assistance.} I used \href{https://openai.com/}{OpenAI ChatGPT and Codex}, \href{https://claude.ai/}{Anthropic Claude} and \href{https://www.grammarly.com/}{Grammarly} to review and edit my writing. Astra, an AI assistant, selected the two-target study design and reviewed protocols. I also used AI tools to write and debug code, run experiments and interpret results. Codex checked numerical claims against saved results, drafted revisions to this paper and helped revise the slides and narration.
+\paragraph{AI assistance.} I used AI assistance throughout this project, including \href{https://openai.com/}{OpenAI ChatGPT and Codex}, \href{https://claude.ai/}{Anthropic Claude} and \href{https://www.grammarly.com/}{Grammarly}, to help write and debug code, run experiments, and review and edit this paper, the slides and the narration.
 
 \begin{thebibliography}{10}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
 \bibitem{bai2025} S. Bai et~al.\ Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025.

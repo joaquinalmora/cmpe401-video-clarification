@@ -1,6 +1,6 @@
 # Résumé project timeline: October 27–December 13, 2026
 
-**Superseded on November 24, 2026.** All experiments are finished; the current state and remaining steps are in the [course handoff](../../HANDOFF.md). This plan is kept as the record that reports below cite.
+**Superseded on November 24, 2026.** All experiments are finished; the current state and remaining steps are in the course handoff (outside this repository, `../../HANDOFF.md`). This plan is kept as the record that reports below cite.
 
 This is the active delivery plan for the user's broader goal: a distinctive video project that demonstrates **ML/research engineering and software/systems engineering equally**. A completed experiment or paper draft is a milestone, not the end of this plan. The recorded course deadline is December 13. Target dates below are estimates, not measured work durations or a guarantee of unattended execution.
 
@@ -10,7 +10,7 @@ This is the active delivery plan for the user's broader goal: a distinctive vide
 
 The local studio retrieves a playable moment from a video of at most 150 seconds, accepts one categorical reply, and filters or performs one bounded crop search. The project owns session/routing logic, the model adapter, supervision, provenance, API/workbench and replay around attributed Moment-DETR/CLIP components. [Architecture](studio-method-and-replay.md), [runtime limits](video-studio.md).
 
-The [fixed 70-source/140-intent comparison](../reports/studio-routing-20261027/summary.md) completed 207 cold requests. Original/filter/conditional/always-search scored 43/83/83/79 hits. Conditional searched once, leaving 56 errors with compatible originals untouched; always-search rescued five and harmed nine. These are reused fitting sources and perfect simulated replies. The [1,051-file checkpoint](../../outputs/cmpe401-studio-routing-complete-20261027/REVIEW.md) and its six-page paper/slides are preserved dated candidates; this new plan postdates that snapshot.
+The [fixed 70-source/140-intent comparison](../reports/studio-routing-20261027/summary.md) completed 207 cold requests. Original/filter/conditional/always-search scored 43/83/83/79 hits. Conditional searched once, leaving 56 errors with compatible originals untouched; always-search rescued five and harmed nine. These are reused fitting sources and perfect simulated replies. The 1,051-file checkpoint (outside this repository, `../../outputs/cmpe401-studio-routing-complete-20261027/REVIEW.md`) and its six-page paper/slides are preserved dated candidates; this new plan postdates that snapshot.
 
 ## Milestones and progression
 
@@ -36,7 +36,7 @@ This adds a testable capability and a coherent ML/systems question: how much loc
 
 This direction is preferred over another confidence/router grid on the exposed 70-source cohort. That comparison already shows the empty-compatible trigger's limitation, but does not supply calibrated confidence or a trustworthy new tuning/evaluation population. Do not resurrect the failed learned readout or relabel its assessment as fresh data. Astra's October 27 planning review recommends this direction and staged 300/600-second scope; this is direction approval, not approval of a not-yet-written empirical protocol or execution.
 
-**Before building the new path:** read `docs/experiment-plan.md`, `src/clarify_video/studio_model.py`, `studio_runtime.py`, `studio_session.py` and the current tests. The current model/runtime caps are deliberate. Keep the old short-video engine and frozen experiments intact; do not implement long-video support by loosening their guards. Choose the coordinator's small interface and separate versioned trace/resource contract during design review.
+**Before building the new path:** read `archive/experiment-plan.md`, `src/clarify_video/studio_model.py`, `studio_runtime.py`, `studio_session.py` and the current tests. The current model/runtime caps are deliberate. Keep the old short-video engine and frozen experiments intact; do not implement long-video support by loosening their guards. Choose the coordinator's small interface and separate versioned trace/resource contract during design review.
 
 ## Research gates and useful failure paths
 
@@ -49,8 +49,8 @@ This direction is preferred over another confidence/router grid on the exposed 7
 
 **Scope change — October 27 (user request).** The user asked to make the two instructor-defined projects résumé-worthy alongside the video flagship and confirmed the laptop was available. Two bounded tracks were added. Neither reopens a closed set, refits a model or reselects a course candidate:
 
-- **Time series → `sealedbench`**, a reusable leakage-resistant evaluation harness. No compute needed. Verified October 27 ([report](../../time-series-benchmark/reports/sealedbench-20261027/summary.md)).
-- **YOLO → edge deployment study**, which measures the frozen candidate's accuracy, latency and memory across PyTorch, ONNX Runtime and Core ML. It has an independently reviewed protocol ([protocol](../../yolo-detection/docs/edge-deployment-study-20261027.md)) and a single-use activation.
+- **Time series → `sealedbench`**, a reusable leakage-resistant evaluation harness. No compute needed. Verified October 27 (external report, `../../time-series-benchmark/reports/sealedbench-20261027/summary.md`).
+- **YOLO → edge deployment study**, which measures the frozen candidate's accuracy, latency and memory across PyTorch, ONNX Runtime and Core ML. It has an independently reviewed protocol (external file, `../../yolo-detection/docs/edge-deployment-study-20261027.md`) and a single-use activation.
 
 The November 30 feature cutoff applies to the video system. These tracks follow the same rule: after November 30, stabilize and do not add new branches. Ego4D work takes compute priority when access arrives.
 
@@ -68,4 +68,4 @@ There is no background schedule or automatic future model run created by this do
 
 ## Immediate next task
 
-M4 waits only on Ego4D access; the [roadmap](roadmap.md) and [handoff](../../HANDOFF.md) give the exact access-day sequence and the user-fixed 4 h maximum. Until then, ready work is in the instructor-project [upgrade options](../../time-series-benchmark/docs/submission-checklist.md) and [YOLO options](../../yolo-detection/docs/submission-checklist.md). The paper and talk are not refreshed until M4 has a result or a feasibility closure.
+M4 waits only on Ego4D access; the [roadmap](roadmap.md) and handoff (outside this repository, `../../HANDOFF.md`) give the exact access-day sequence and the user-fixed 4 h maximum. Until then, ready work is in the instructor-project upgrade options (outside this repository, `../../time-series-benchmark/docs/submission-checklist.md`) and YOLO options (outside this repository, `../../yolo-detection/docs/submission-checklist.md`). The paper and talk are not refreshed until M4 has a result or a feasibility closure.

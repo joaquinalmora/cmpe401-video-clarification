@@ -1,6 +1,6 @@
 # Video studio: verified runtime milestone
 
-October26,2026. The [portfolio objective](../../docs/portfolio-objective-20261026.md) targets a distinctive system for both ML and software engineering. This stage implemented a separate local studio connecting retrieval, one optional reply, bounded recovery, playback controls and replay. It preserved every closed scientific cohort and all historical negative findings. The backend is operationally verified; actual browser/TCP acceptance remains unfinished.
+October 26, 2026. My goal was to combine machine learning and software engineering in one working system. This stage implemented a separate local studio connecting retrieval, one optional reply, bounded recovery, playback controls and replay. It preserved every closed scientific cohort and all historical negative findings. The backend is operationally verified; actual browser/TCP acceptance remains unfinished.
 
 ## Implemented behavior
 

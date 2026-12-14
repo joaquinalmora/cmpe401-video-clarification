@@ -54,7 +54,7 @@ PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 \
   --output outputs/question-value-audit-new-QA
 ```
 
-The controller requires `psutil`; the worker uses the video Python environment. Follow the [shared reproduction contract](../../../SHARED-REPRODUCTION.md). A copied ordinary source archive supports synthetic reproduction and public-table inspection; it does not establish complete scientific asset reproduction. Never replay the consumed real activation.
+The controller requires `psutil`; the worker uses the video Python environment. Follow the shared reproduction contract (outside this repository, `../../../SHARED-REPRODUCTION.md`). A copied ordinary source archive supports synthetic reproduction and public-table inspection; it does not establish complete scientific asset reproduction. Never replay the consumed real activation.
 
 The source exporter now preserves compressed CSV report evidence byte-for-byte; [nine synthetic packaging checks](export-e2e.json) passed after a meaningful failing compressed-table export. Arbitrary compressed formats, participant-related reports and operational data remain excluded. Historical exports remain unchanged.
 

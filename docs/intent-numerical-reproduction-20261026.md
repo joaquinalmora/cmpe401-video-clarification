@@ -1,6 +1,6 @@
 # Numerical mechanism reproduction — October 26, 2026
 
-Use the [shared layout contract](../../SHARED-REPRODUCTION.md). The three projects remain siblings; the controller uses the time-series Python environment with `psutil`, while numerical workers use the video environment. The scientific wrappers use Darwin's scoped process API and `caffeinate`; cross-platform execution of those wrappers is unverified. The mathematical solver process fixtures do not require models, media or participant data.
+The historical wrapper requires a shared workspace with the video, YOLO and time-series projects as sibling directories. The original parent-level helpers are outside this repository. In that workspace, the controller uses the time-series Python environment with `psutil`, while numerical workers use the video environment. The scientific wrappers use Darwin's scoped process API and `caffeinate`; cross-platform execution of those wrappers is unverified. The mathematical solver process fixtures do not require models, media or participant data.
 
 ## Dependencies and synthetic verification
 

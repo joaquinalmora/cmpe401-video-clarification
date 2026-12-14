@@ -1,6 +1,6 @@
 # Historical experiment plan — September 2026
 
-This is the original planning record. Its pending steps and proposed human input describe September, not current work. General continuation follows [the course handoff](../../HANDOFF.md) and [current roadmap](roadmap.md); measured outcomes are indexed by [the README](../README.md). Later source-bound protocols and historical results remain unchanged.
+This is the original planning record. Its pending steps and proposed human input describe September, not current work. General continuation follows the course handoff (outside this repository, `../../HANDOFF.md`) and [current roadmap](../docs/roadmap.md); measured outcomes are indexed by [the README](../README.md). Later source-bound protocols and historical results remain unchanged.
 
 Working choice: video localization with one clarification question. Professor feedback, as reported September 19: both ideas were acceptable to investigate, video was more impressive, and feasibility should be checked before taking on a difficult scope. Final experimental scope remains to be settled from the pilot.
 
@@ -52,4 +52,4 @@ Next human input: a brief review of several clips and the professor's pilot dead
 
 The draft reviews are complete and the model-candidate pilot is built on six source videos disjoint from prior adaptation/review and official-validation sources. See `reports/fresh-retrieval-v1/summary.md`. It uses unchanged original queries, reference-hidden first-result judgments, and automatic thumbnail choices. All six initial results meet reference IoU ≥ 0.5, so this batch cannot establish rescue gains; it remains useful for flow and unnecessary-question checks.
 
-The next automated training-data stage is specified in `docs/automatic-policy-training-plan.md`. It is planned, not running: generate a larger official-training-only batch with explicit source exclusions, audit a small sample, then fit the small policy if repairable and non-repairable examples are present. The six fresh pilot sources must remain excluded from policy fitting/tuning. First-round/retry human answers remain qualitative protocol feedback.
+The next automated training-data stage is specified in `archive/automatic-policy-training-plan.md`. It is planned, not running: generate a larger official-training-only batch with explicit source exclusions, audit a small sample, then fit the small policy if repairable and non-repairable examples are present. The six fresh pilot sources must remain excluded from policy fitting/tuning. First-round/retry human answers remain qualitative protocol feedback.
