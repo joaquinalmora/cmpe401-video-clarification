@@ -18,9 +18,9 @@ I fine-tuned Time-R1 on validation labels and tested it on a separate fourth coh
 
 The [quickstart](docs/quickstart.md) uses a generated clip and preset predictions. Search for “Find the second flash.” The player shows 4–6 seconds. Choose “Later” to move to 8–10 seconds. The demo requires macOS, Python 3.12 and ffmpeg with libx264.
 
-| First result | After “Later” |
-| --- | --- |
-| ![First flash at 4–6 seconds](reports/studio-browser-fix-20261026/desktop-initial.png) | ![Second flash at 8–10 seconds](reports/studio-browser-fix-20261026/desktop-recovered.png) |
+Two moments match [QVHighlights query 2506](reports/qvh-val-loop-20261210/cohort-plan.json#L1084-L1101). Time-R1 found the first one. After a simulated “Later” reply, it searched the rest of the video and [found the intended moment](reports/qvh-val-loop-20261210/episodes.json#L374-L377).
+
+![Woman rides in the car with headwrap and scarf. On a 150-second video, the simulated reply “Later” moved the result from 15–30 s to 75–90 s, inside the 74–94 s target.](assets/qvh-2506.svg)
 
 ## Reproduce the decisions
 

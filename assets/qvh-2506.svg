@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="344" viewBox="0 0 860 344"
+     font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#172538">
+  <rect width="860" height="344" fill="white"/>
+  <text x="32" y="48" font-size="26" font-weight="bold">“Woman rides in the car with headwrap and scarf.”</text>
+  <path d="M32 70H828" stroke="#c9d3dd"/>
+  <text x="542.8" y="102" text-anchor="middle" fill="#075f55" font-weight="bold">Target 74–94 s</text>
+  <rect x="500.8" y="114" width="84" height="173" fill="#d2f3e9"/>
+  <path d="M500.8 114V287 M584.8 114V287" stroke="#248072" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <text x="32" y="140" font-weight="bold">First result</text>
+  <text x="32" y="166" fill="#ac410b">15–30 s</text>
+  <rect x="190" y="138" width="630" height="10" rx="5" fill="#dce3ea"/>
+  <rect x="253" y="130" width="63" height="26" rx="4" fill="#ac410b"/>
+  <text x="392.65" y="195" text-anchor="middle" font-size="19"><tspan font-weight="bold">“Later”</tspan> (simulated)</text>
+  <path d="M284.5 164V199q0 12 12 12H524.5q12 0 12 12V233" fill="none" stroke="#34485d" stroke-width="3"/>
+  <path d="M536.5 239l-8 -13h16Z" fill="#34485d"/>
+
+  <text x="32" y="257" font-weight="bold">New result</text>
+  <text x="32" y="283" fill="#076b5c">75–90 s</text>
+  <rect x="190" y="255" width="630" height="10" rx="5" fill="#dce3ea"/>
+  <rect x="505" y="247" width="63" height="26" rx="4" fill="#076b5c"/>
+  <g text-anchor="middle" font-size="18" fill="#47596d">
+    <text x="190" y="318">0 s</text>
+    <text x="316" y="318">30 s</text>
+    <text x="442" y="318">60 s</text>
+    <text x="568" y="318">90 s</text>
+    <text x="694" y="318">120 s</text>
+    <text x="820" y="318">150 s</text>
+  </g>
+</svg>
